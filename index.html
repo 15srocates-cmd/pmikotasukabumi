@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Aksi Kemanusiaan — PMI Kota Sukabumi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header & Filters (Tanpa Banner Cuaca & Tanpa Tombol Darurat) -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="pmi-cross" aria-hidden="true">+</div>
+        <div class="brand-text">
+          <h1>Dashboard Aksi Kemanusiaan PMI Kota Sukabumi</h1>
+          <p>Transparansi Layanan Publik Non-Donor Darah (2023–2026)</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <select id="filterYear" class="filter-select" aria-label="Filter Tahun">
+          <option value="all">Semua Tahun</option>
+          <option value="2026">Tahun 2026</option>
+          <option value="2025">Tahun 2025</option>
+          <option value="2024">Tahun 2024</option>
+          <option value="2023">Tahun 2023</option>
+        </select>
+
+        <select id="filterCategory" class="filter-select" aria-label="Filter Kategori">
+          <option value="all">Semua Layanan</option>
+          <option value="Kebencanaan & ERU">Kebencanaan & ERU</option>
+          <option value="Distribusi Air Bersih">Distribusi Air Bersih</option>
+          <option value="Ambulans & Siaga Medis">Ambulans & Siaga Medis</option>
+          <option value="Fogging & Lingkungan">Fogging & Lingkungan</option>
+          <option value="Sosial & Kemanusiaan">Sosial & Kemanusiaan</option>
+          <option value="Relawan & Edukasi">Relawan & Edukasi</option>
+        </select>
+
+        <select id="filterKecamatan" class="filter-select" aria-label="Filter Kecamatan">
+          <option value="all">Semua Wilayah</option>
+          <option value="Cikole">Kec. Cikole</option>
+          <option value="Citamiang">Kec. Citamiang</option>
+          <option value="Gunungpuyuh">Kec. Gunungpuyuh</option>
+          <option value="Lembursitu">Kec. Lembursitu</option>
+          <option value="Baros">Kec. Baros</option>
+          <option value="Cibeureum">Kec. Cibeureum</option>
+          <option value="Warudoyong">Kec. Warudoyong</option>
+          <option value="Luar Kota / TDB">Luar Kota / TDB</option>
+        </select>
+
+        <button id="btnReset" class="btn-reset" type="button">Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Row 1: KPI Cards -->
+    <section class="kpi-grid" aria-label="Ringkasan Dampak">
+      <div class="kpi-card">
+        <div>
+          <div class="kpi-label">Total Aksi Dilaporkan</div>
+          <div class="kpi-value" id="kpiTotal">0</div>
+          <div class="kpi-sub" id="kpiTotalSub">Kegiatan operasional terverifikasi</div>
+        </div>
+        <div class="kpi-icon red">🚨</div>
+      </div>
+
+      <div class="kpi-card">
+        <div>
+          <div class="kpi-label">Air Bersih Tersalurkan</div>
+          <div class="kpi-value" id="kpiLiters">0 L</div>
+          <div class="kpi-sub" id="kpiLitersSub">Operasi tangki penanganan kekeringan</div>
+        </div>
+        <div class="kpi-icon blue">💧</div>
+      </div>
+
+      <div class="kpi-card">
+        <div>
+          <div class="kpi-label">Penerima Manfaat</div>
+          <div class="kpi-value" id="kpiJiwa">0</div>
+          <div class="kpi-sub" id="kpiKkSub">0 KK tercatat terbantu</div>
+        </div>
+        <div class="kpi-icon amber">🤝</div>
+      </div>
+
+      <div class="kpi-card">
+        <div>
+          <div class="kpi-label">Layanan Medis & ERU</div>
+          <div class="kpi-value" id="kpiMedis">0</div>
+          <div class="kpi-sub" id="kpiMedisSub">Ambulans, PP, & respons darurat</div>
+        </div>
+        <div class="kpi-icon green">🚑</div>
+      </div>
+    </section>
+
+    <!-- Row 2: Interactive Map + Charts -->
+    <section class="main-grid">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Peta Sebaran Aksi Kemanusiaan Kota Sukabumi</h2>
+            <p class="card-subtitle">Klik titik lokasi untuk melihat detail laporan kegiatan</p>
+          </div>
+          <span class="metric-pill" id="mapCountBadge">0 titik tampil</span>
+        </div>
+        <div id="map"></div>
+        <div class="map-legend">
+          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-bencana)"></i>Kebencanaan & ERU</span>
+          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-air)"></i>Air Bersih</span>
+          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-medis)"></i>Ambulans & Siaga Medis</span>
+          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-fogging)"></i>Fogging & Lingkungan</span>
+          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-sosial)"></i>Sosial & Kemanusiaan</span>
+          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-relawan)"></i>Relawan & Edukasi</span>
+        </div>
+      </div>
+
+      <div class="charts-stack">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Tren Kegiatan Bulanan</h2>
+              <p class="card-subtitle">Pola aktivitas operasional per bulan</p>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="trendChart"></canvas>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Komposisi Jenis Layanan</h2>
+              <p class="card-subtitle">Proporsi kegiatan di luar donor darah</p>
+            </div>
+          </div>
+          <div class="chart-box">
+            <canvas id="categoryChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 3: Kecamatan Breakdown + Live Activity Feed -->
+    <section class="secondary-grid">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Sebaran per Wilayah / Kecamatan</h2>
+            <p class="card-subtitle">Cakupan 7 kecamatan Kota Sukabumi & dukungan TDB</p>
+          </div>
+        </div>
+        <div class="chart-box-tall">
+          <canvas id="kecamatanChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Linimasa Laporan Kegiatan Terbaru</h2>
+            <p class="card-subtitle">Bersumber dari rekap Laporan Kegiatan Posko PMI</p>
+          </div>
+          <input type="search" id="searchFeed" class="search-input" placeholder="Cari lokasi, kejadian, atau kegiatan..." />
+        </div>
+
+        <div class="feed-list" id="feedList"></div>
+
+        <div class="feed-footer">
+          <span id="feedStatus">Menampilkan 0 dari 0 kegiatan</span>
+          <button id="btnLoadMore" class="btn-load-more" type="button">Muat Lebih Banyak</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    PMI Kota Sukabumi • Markas Jl. Arif Rahman Hakim No. 51, Kel. Benteng, Kec. Warudoyong • Data bersumber dari rekap Laporan Kegiatan Posko 2023–2026
+  </footer>
+
+  <!-- Modal Detail Kegiatan -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <div class="modal-header">
+        <div>
+          <span class="badge" id="detailBadge">Kategori</span>
+          <h2 id="detailTitle" style="font-size: 1.08rem; margin-top: 8px;">Judul Kegiatan</h2>
+        </div>
+        <button class="modal-close" type="button" id="closeDetailModal" aria-label="Tutup">&times;</button>
+      </div>
+      <div id="detailBody" style="font-size: 0.88rem; color: #334155; display: flex; flex-direction: column; gap: 10px;"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAX51Dr3Tg6Pn2AjkJNMZ1FZI4iIozFx4Q&callback=initGoogleMap" async defer></script>
+</body>
+</html>
