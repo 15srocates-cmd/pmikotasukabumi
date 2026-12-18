@@ -10,9 +10,11 @@
     "Relawan & Edukasi": "#7c3aed",
   };
 
+  const ALL_CATEGORIES = Object.keys(CAT_COLORS);
+
   const state = {
     year: "all",
-    category: "all",
+    categories: new Set(ALL_CATEGORIES),
     kecamatan: "all",
     search: "",
     visibleFeed: 15,
@@ -20,23 +22,15 @@
 
   // DOM refs
   const elYear = document.getElementById("filterYear");
-  const elCat = document.getElementById("filterCategory");
   const elKec = document.getElementById("filterKecamatan");
   const elSearch = document.getElementById("searchFeed");
   const elReset = document.getElementById("btnReset");
   const elFeedList = document.getElementById("feedList");
   const elFeedStatus = document.getElementById("feedStatus");
   const elLoadMore = document.getElementById("btnLoadMore");
-
-  const KEC_COLORS = {
-    Cikole: "#ef4444",
-    Citamiang: "#f59e0b",
-    Gunungpuyuh: "#8b5cf6",
-    Lembursitu: "#0ea5e9",
-    Baros: "#10b981",
-    Cibeureum: "#14b8a6",
-    Warudoyong: "#ec4899",
-  };
+  const elCheckboxes = Array.from(document.querySelectorAll("#serviceCheckboxes input[type='checkbox']"));
+  const elCheckAll = document.getElementById("btnCheckAll");
+  const elUncheckAll = document.getElementById("btnUncheckAll");
 
   // Google Maps state
   let map = null;
@@ -44,12 +38,35 @@
   let markers = [];
   const markerById = new Map();
   let latestItems = [];
+  let latestKelCounts = {};
   let showBoundaries = true;
   const elToggleKel = document.getElementById("toggleKelurahan");
   const elHoverKel = document.getElementById("hoverKelBadge");
 
   function normalizeKec(name) {
     return String(name || "").toLowerCase().replace(/\s+/g, "");
+  }
+
+  function normalizeKel(name) {
+    return String(name || "").toLowerCase().replace(/\s+/g, "");
+  }
+
+  // Choropleth color scale based on number of services in each kelurahan
+  function getChoroplethStyle(count) {
+    if (count >= 25) return { fillColor: "#b91c1c", fillOpacity: 0.62 };
+    if (count >= 10) return { fillColor: "#f97316", fillOpacity: 0.54 };
+    if (count >= 4) return { fillColor: "#fdba74", fillOpacity: 0.48 };
+    if (count >= 1) return { fillColor: "#fef08a", fillOpacity: 0.42 };
+    return { fillColor: "#e2e8f0", fillOpacity: 0.18 };
+  }
+
+  function computeKelurahanCounts(items) {
+    const counts = {};
+    items.forEach((x) => {
+      const k = normalizeKel(x.kelurahan);
+      if (k) counts[k] = (counts[k] || 0) + 1;
+    });
+    return counts;
   }
 
   function applyBoundaryStyle() {
@@ -61,16 +78,18 @@
         return { visible: false };
       }
       const kecRaw = feature.getProperty("kecamatan") || "";
+      const kelRaw = feature.getProperty("kelurahan") || "";
       const kecNorm = normalizeKec(kecRaw);
-      const baseColor = KEC_COLORS[kecRaw] || KEC_COLORS[Object.keys(KEC_COLORS).find((k) => normalizeKec(k) === kecNorm)] || "#475569";
+      const count = latestKelCounts[normalizeKel(kelRaw)] || 0;
+      const ch = getChoroplethStyle(count);
 
       if (selectedKec) {
         const isMatch = kecNorm === selectedKec;
         return {
           visible: true,
-          fillColor: isMatch ? "#c8102e" : baseColor,
-          fillOpacity: isMatch ? 0.24 : 0.04,
-          strokeColor: isMatch ? "#c8102e" : "#64748b",
+          fillColor: ch.fillColor,
+          fillOpacity: isMatch ? Math.max(ch.fillOpacity, 0.35) : 0.05,
+          strokeColor: isMatch ? "#991b1b" : "#94a3b8",
           strokeWeight: isMatch ? 2.2 : 1,
           strokeOpacity: isMatch ? 0.95 : 0.35,
           zIndex: isMatch ? 2 : 1,
@@ -79,11 +98,11 @@
 
       return {
         visible: true,
-        fillColor: baseColor,
-        fillOpacity: 0.13,
+        fillColor: ch.fillColor,
+        fillOpacity: ch.fillOpacity,
         strokeColor: "#334155",
         strokeWeight: 1.3,
-        strokeOpacity: 0.72,
+        strokeOpacity: 0.78,
         zIndex: 1,
       };
     });
@@ -115,15 +134,15 @@
 
       map.data.addListener("mouseover", (event) => {
         map.data.overrideStyle(event.feature, {
-          fillOpacity: 0.32,
-          strokeColor: "#c8102e",
-          strokeWeight: 2.5,
+          strokeColor: "#991b1b",
+          strokeWeight: 2.6,
           strokeOpacity: 1,
         });
         if (elHoverKel) {
           const kel = event.feature.getProperty("kelurahan") || "";
           const kec = event.feature.getProperty("kecamatan") || "";
-          elHoverKel.textContent = `Kel. ${kel} • Kec. ${kec}`;
+          const cnt = latestKelCounts[normalizeKel(kel)] || 0;
+          elHoverKel.textContent = `Kel. ${kel} (${kec}) • ${fmtNum(cnt)} layanan`;
           elHoverKel.style.display = "inline-block";
         }
       });
@@ -137,20 +156,17 @@
         const kel = event.feature.getProperty("kelurahan") || "";
         const kec = event.feature.getProperty("kecamatan") || "";
         const kecNorm = normalizeKec(kec);
-        const kelLower = kel.toLowerCase();
+        const kelCount = latestKelCounts[normalizeKel(kel)] || 0;
         const kecCount = latestItems.filter((x) => normalizeKec(x.kecamatan) === kecNorm).length;
-        const kelCount = latestItems.filter(
-          (x) => (x.location || "").toLowerCase().includes(kelLower) || (x.summary || "").toLowerCase().includes(kelLower)
-        ).length;
 
         infoWindow.setContent(`
-          <div style="font-family: Inter, sans-serif; min-width: 190px; padding: 2px;">
+          <div style="font-family: Inter, sans-serif; min-width: 195px; padding: 2px;">
             <div style="font-size:11px; font-weight:700; color:#c8102e; text-transform:uppercase; letter-spacing:0.04em;">Batas Administrasi</div>
             <div style="font-size:14px; font-weight:800; color:#0f172a; margin:2px 0;">Kel. ${escapeHtml(kel)}</div>
             <div style="font-size:12px; color:#475569; margin-bottom:6px;">Kecamatan ${escapeHtml(kec)}, Kota Sukabumi</div>
             <div style="font-size:11.5px; color:#334155; background:#f8fafc; border:1px solid #e2e8f0; border-radius:6px; padding:5px 8px;">
-              Aksi di Kec. ${escapeHtml(kec)}: <strong>${fmtNum(kecCount)}</strong><br/>
-              Tercatat menyebut Kel. ${escapeHtml(kel)}: <strong>${fmtNum(kelCount)}</strong>
+              Layanan di Kel. ${escapeHtml(kel)}: <strong>${fmtNum(kelCount)}</strong><br/>
+              Total Kec. ${escapeHtml(kec)}: <strong>${fmtNum(kecCount)}</strong>
             </div>
           </div>
         `);
@@ -192,17 +208,31 @@
       .replace(/"/g, "&quot;");
   }
 
-  function getFilteredData() {
+  function getBaseFilteredData() {
     const q = state.search.trim().toLowerCase();
     return RAW_DATA.filter((item) => {
       if (state.year !== "all" && String(item.year) !== state.year) return false;
-      if (state.category !== "all" && item.category !== state.category) return false;
       if (state.kecamatan !== "all" && item.kecamatan !== state.kecamatan) return false;
       if (q) {
-        const hay = `${item.title} ${item.location} ${item.kecamatan} ${item.category} ${item.summary}`.toLowerCase();
+        const hay = `${item.title} ${item.location} ${item.kelurahan || ""} ${item.kecamatan} ${item.category} ${item.summary}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
+    });
+  }
+
+  function getFilteredData() {
+    return getBaseFilteredData().filter((item) => state.categories.has(item.category));
+  }
+
+  function updateCheckboxCounts(baseItems) {
+    const counts = {};
+    baseItems.forEach((x) => {
+      counts[x.category] = (counts[x.category] || 0) + 1;
+    });
+    document.querySelectorAll("[data-count-for]").forEach((el) => {
+      const cat = el.getAttribute("data-count-for");
+      el.textContent = fmtNum(counts[cat] || 0);
     });
   }
 
@@ -451,7 +481,11 @@
   }
 
   function updateAll() {
-    const items = getFilteredData();
+    const baseItems = getBaseFilteredData();
+    updateCheckboxCounts(baseItems);
+    const items = baseItems.filter((item) => state.categories.has(item.category));
+    latestItems = items;
+    latestKelCounts = computeKelurahanCounts(items);
     renderKPIs(items);
     applyBoundaryStyle();
     renderMap(items);
@@ -466,11 +500,32 @@
     updateAll();
   });
 
-  elCat.addEventListener("change", () => {
-    state.category = elCat.value;
-    state.visibleFeed = 15;
-    updateAll();
+  elCheckboxes.forEach((cb) => {
+    cb.addEventListener("change", () => {
+      if (cb.checked) state.categories.add(cb.value);
+      else state.categories.delete(cb.value);
+      state.visibleFeed = 15;
+      updateAll();
+    });
   });
+
+  if (elCheckAll) {
+    elCheckAll.addEventListener("click", () => {
+      state.categories = new Set(ALL_CATEGORIES);
+      elCheckboxes.forEach((cb) => (cb.checked = true));
+      state.visibleFeed = 15;
+      updateAll();
+    });
+  }
+
+  if (elUncheckAll) {
+    elUncheckAll.addEventListener("click", () => {
+      state.categories.clear();
+      elCheckboxes.forEach((cb) => (cb.checked = false));
+      state.visibleFeed = 15;
+      updateAll();
+    });
+  }
 
   elKec.addEventListener("change", () => {
     state.kecamatan = elKec.value;
@@ -486,12 +541,12 @@
 
   elReset.addEventListener("click", () => {
     state.year = "all";
-    state.category = "all";
+    state.categories = new Set(ALL_CATEGORIES);
     state.kecamatan = "all";
     state.search = "";
     state.visibleFeed = 15;
     elYear.value = "all";
-    elCat.value = "all";
+    elCheckboxes.forEach((cb) => (cb.checked = true));
     elKec.value = "all";
     elSearch.value = "";
     if (map) {

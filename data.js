@@ -1,4 +1,4 @@
-// Auto-generated from WhatsApp Chat with INFORMASI PMI KOTA.txt
+// Auto-generated from WhatsApp Chat with INFORMASI PMI KOTA.txt (enriched with 33 Kelurahan)
 window.PMI_DATA = [
   {
     "id": 368,
@@ -9,12 +9,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.91363,
-    "lng": 106.93129,
+    "lat": -6.91299,
+    "lng": 106.93741,
     "liters": 0,
     "kk": 5,
     "jiwa": 10,
-    "summary": "NAMA KEGIATAN • Respon Kejadian Bencana Hidrometeorologi di wilayah Kota sukabumi • Dinar Mochamad J • Relawan • Nur Iman • Aris Lugia • SUMBER INFORMASI • Wa Grup tanggap bencana • Pusdalops BPBD • KRONOLOGI KEJADIAN • kota sukabumi di guyur hujan dengan inte"
+    "summary": "NAMA KEGIATAN • Respon Kejadian Bencana Hidrometeorologi di wilayah Kota sukabumi • Dinar Mochamad J • Relawan • Nur Iman • Aris Lugia • SUMBER INFORMASI • Wa Grup tanggap bencana • Pusdalops BPBD • KRONOLOGI KEJADIAN • kota sukabumi di guyur hujan dengan inte",
+    "kelurahan": "Cikole"
   },
   {
     "id": 367,
@@ -25,12 +26,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Aula Pertemuan BMT Ibadurahman Kota Sukabumi",
-    "lat": -6.91959,
-    "lng": 106.90769,
+    "lat": -6.92275,
+    "lng": 106.91499,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Aula Pertemuan BMT Ibadurahman Kota Sukabumi • NAMA KEGIATAN • Rangkaian Hari disabilitas International Tingkat Kota sukabumi • WAKTU • Kamis 10 Desember 2026 • Pukul 08.00 - 13.00 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Aula Pertemuan BMT Ibadurahman Kota Sukabumi • NAMA KEGIATAN • Rangkaian Hari disabilitas International Tingkat Kota sukabumi • WAKTU • Kamis 10 Desember 2026 • Pukul 08.00 - 13.00 WIB • GIAT PMI",
+    "kelurahan": "Benteng"
   },
   {
     "id": 365,
@@ -41,12 +43,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "SDN Benteng 3 Kota Sukabumi",
-    "lat": -6.92652,
-    "lng": 106.90515,
+    "lat": -6.92369,
+    "lng": 106.91554,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SDN Benteng 3 Kota Sukabumi • NAMA KEGIATAN • In House Training SDN Benteng 3 Kota Sukabumi • WAKTU • Rabu , 9 Desember 2026 pukul 08.00 - 09.00 WIB • GIAT • penyampaian materi SPAB • Penyampaian Materi dampak perubahan Iklim"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SDN Benteng 3 Kota Sukabumi • NAMA KEGIATAN • In House Training SDN Benteng 3 Kota Sukabumi • WAKTU • Rabu , 9 Desember 2026 pukul 08.00 - 09.00 WIB • GIAT • penyampaian materi SPAB • Penyampaian Materi dampak perubahan Iklim",
+    "kelurahan": "Benteng"
   },
   {
     "id": 366,
@@ -57,12 +60,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Laboratorium Terpadu LT 3 Kampus Universitas Muhammadiyah Sukabumi",
-    "lat": -6.92149,
-    "lng": 106.91263,
+    "lat": -6.92367,
+    "lng": 106.91535,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Laboratorium Terpadu LT 3 Kampus Universitas Muhammadiyah Sukabumi • NAMA KEGIATAN • Sosialisasi Platform Wargasiaga.com • WAKTU • Rabu , 9 Desember 2026 pukul 09.30 - 11.00 WIB • GIAT • penyampaian aplikasi Wargasiaga.com"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Laboratorium Terpadu LT 3 Kampus Universitas Muhammadiyah Sukabumi • NAMA KEGIATAN • Sosialisasi Platform Wargasiaga.com • WAKTU • Rabu , 9 Desember 2026 pukul 09.30 - 11.00 WIB • GIAT • penyampaian aplikasi Wargasiaga.com",
+    "kelurahan": "Benteng"
   },
   {
     "id": 363,
@@ -73,12 +77,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.93243,
-    "lng": 106.91323,
+    "lat": -6.93392,
+    "lng": 106.92354,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Pak Acus Pengurus PMI Kecamatan Warudoyong • LOKASI PENJEMPUTAN • IGD RSI Assyifa • TUJUAN PENGANTARAN • Jl Benteng rw 02 • PENERIMA MANFAAT • 1 jiwa • WAKTU • Rabu , 11 November 2026 Pukul 08.00 - 09.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Pak Acus Pengurus PMI Kecamatan Warudoyong • LOKASI PENJEMPUTAN • IGD RSI Assyifa • TUJUAN PENGANTARAN • Jl Benteng rw 02 • PENERIMA MANFAAT • 1 jiwa • WAKTU • Rabu , 11 November 2026 Pukul 08.00 - 09.00 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 364,
@@ -89,12 +94,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Markas PMI Kota Sukabumi",
-    "lat": -6.93037,
-    "lng": 106.92036,
+    "lat": -6.92385,
+    "lng": 106.91809,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Markas PMI Kota Sukabumi • NAMA KEGIATAN • Fun Deep Learning SDIT Al Huda • WAKTU • Rabu , 11 November 2026 pukul 10.00 - 11.30 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Markas PMI Kota Sukabumi • NAMA KEGIATAN • Fun Deep Learning SDIT Al Huda • WAKTU • Rabu , 11 November 2026 pukul 10.00 - 11.30 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 361,
@@ -105,12 +111,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Markas PMI Kota Sukabymi",
-    "lat": -6.93203,
-    "lng": 106.91813,
+    "lat": -6.92392,
+    "lng": 106.91676,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Markas PMI Kota Sukabymi • NAMA KEGIATAN • Sosialisasi SPAB Bagi Siswa/i RA Al Junaediyah • WAKTU • Selasa , 3 November 2026 pukul 08.30 - 10.00 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Markas PMI Kota Sukabymi • NAMA KEGIATAN • Sosialisasi SPAB Bagi Siswa/i RA Al Junaediyah • WAKTU • Selasa , 3 November 2026 pukul 08.30 - 10.00 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 362,
@@ -121,12 +128,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "PASD Jatinangor (Gudang WASH Jatinangor)",
-    "lat": -6.93108,
-    "lng": 106.91095,
+    "lat": -6.92202,
+    "lng": 106.91516,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "DUKUNGAN KOTA SUKABUMI PERSONIL PMI PEMBUATAN ALAT FILTRASI PENGOLAHAN AIR HYDRO FLO 1.0 DAN 4.0 • LOKASI GIAT • PASD Jatinangor (Gudang WASH Jatinangor) • NAMA KEGIATAN • WAKTU : 2-3 November 2026 • KEGIATAN PERSONIL PMI KOTA SUKABUMI"
+    "summary": "DUKUNGAN KOTA SUKABUMI PERSONIL PMI PEMBUATAN ALAT FILTRASI PENGOLAHAN AIR HYDRO FLO 1.0 DAN 4.0 • LOKASI GIAT • PASD Jatinangor (Gudang WASH Jatinangor) • NAMA KEGIATAN • WAKTU : 2-3 November 2026 • KEGIATAN PERSONIL PMI KOTA SUKABUMI",
+    "kelurahan": "Benteng"
   },
   {
     "id": 360,
@@ -137,12 +145,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Kabupaten Bekasi",
-    "lat": -6.93185,
-    "lng": 106.92276,
+    "lat": -6.92397,
+    "lng": 106.91571,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PERSONIL PMI KOTA SUKABUMI DALAM PENUGASAN PUSAT • LOKASI GIAT • Kabupaten Bekasi • Kabupaten Sumedang • Kota Cirebon • NAMA KEGIATAN • Emergency Need Assesment Operasi Kekeringan di wilayah Jawa Barat (Penugasan Markas Pusat PMI oleh Bidang Pusat data dan inf"
+    "summary": "PERSONIL PMI KOTA SUKABUMI DALAM PENUGASAN PUSAT • LOKASI GIAT • Kabupaten Bekasi • Kabupaten Sumedang • Kota Cirebon • NAMA KEGIATAN • Emergency Need Assesment Operasi Kekeringan di wilayah Jawa Barat (Penugasan Markas Pusat PMI oleh Bidang Pusat data dan inf",
+    "kelurahan": "Benteng"
   },
   {
     "id": 359,
@@ -153,12 +162,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "RW 05 Kel Cikundul",
-    "lat": -6.95858,
-    "lng": 106.90957,
+    "lat": -6.97096,
+    "lng": 106.91578,
     "liters": 5000,
     "kk": 70,
     "jiwa": 300,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 05 Kel Cikundul • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 25 Oktober 2026 • Pukul 11.00 - 15.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 05 Kel Cikundul • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 25 Oktober 2026 • Pukul 11.00 - 15.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 358,
@@ -169,12 +179,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "RW 12 Kel Lembursitu",
-    "lat": -6.97099,
-    "lng": 106.90349,
+    "lat": -6.96095,
+    "lng": 106.88593,
     "liters": 5000,
     "kk": 160,
     "jiwa": 640,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 12 Kel Lembursitu • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 23 Oktober 2026 • Pukul 16.00 - 18.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 12 Kel Lembursitu • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 23 Oktober 2026 • Pukul 16.00 - 18.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 357,
@@ -185,12 +196,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Villa Bumi Mandiri",
-    "lat": -6.92492,
-    "lng": 106.91083,
+    "lat": -6.9235,
+    "lng": 106.91302,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Villa Bumi Mandiri • NAMA KEGIATAN • SUPER CAMP PASIM • WAKTU • Rabu - Kamis / 21 - 22 Oktober 2026 • GIAT PMI • Stand by Ambulans dan Tim pp • PERSONIL • Staf Pengarah • Dinar Mochamad • Aris Lugia"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Villa Bumi Mandiri • NAMA KEGIATAN • SUPER CAMP PASIM • WAKTU • Rabu - Kamis / 21 - 22 Oktober 2026 • GIAT PMI • Stand by Ambulans dan Tim pp • PERSONIL • Staf Pengarah • Dinar Mochamad • Aris Lugia",
+    "kelurahan": "Benteng"
   },
   {
     "id": 356,
@@ -201,12 +213,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "RA Zahara Perum Tanjung Sari",
-    "lat": -6.92347,
-    "lng": 106.91606,
+    "lat": -6.9233,
+    "lng": 106.91527,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RA Zahara Perum Tanjung Sari • NAMA KEGIATAN • Kunjungan Sosialisasi SPAB • WAKTU • Selasa , 20 Oktober 2026 pukul 08.30 - 11.00 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RA Zahara Perum Tanjung Sari • NAMA KEGIATAN • Kunjungan Sosialisasi SPAB • WAKTU • Selasa , 20 Oktober 2026 pukul 08.30 - 11.00 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 355,
@@ -217,12 +230,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Vila Cantik Sukabumi",
-    "lat": -6.93446,
-    "lng": 106.90733,
+    "lat": -6.92355,
+    "lng": 106.91657,
     "liters": 0,
     "kk": 0,
     "jiwa": 500,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Vila Cantik Sukabumi • NAMA KEGIATAN • Anniversary Grab Kota Sukabumi \"Tali Ka Asih\" • WAKTU • Sabtu, 17 Oktober 2026 pukul 08.30 - 11.15 WIB • GIAT • Sosialisasi Pertolongan Pertama Bagi Driver Grab"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Vila Cantik Sukabumi • NAMA KEGIATAN • Anniversary Grab Kota Sukabumi \"Tali Ka Asih\" • WAKTU • Sabtu, 17 Oktober 2026 pukul 08.30 - 11.15 WIB • GIAT • Sosialisasi Pertolongan Pertama Bagi Driver Grab",
+    "kelurahan": "Benteng"
   },
   {
     "id": 354,
@@ -233,12 +247,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92995,
-    "lng": 106.91405,
+    "lat": -6.93221,
+    "lng": 106.92392,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI Kota Sukabumi Mendorong BPBD kota Sukabumi untuk menyusun SOP Banjir Tingkat Kota sukabumi dan pembentukan Tim Pokja AMPD (Aksi Merespon Peringatan Dini) , melalui dukungan Palang Merah amerika dan PMI Pusat • Turut hadir Mewakili Ketua PMI , Ketua bidang "
+    "summary": "PMI Kota Sukabumi Mendorong BPBD kota Sukabumi untuk menyusun SOP Banjir Tingkat Kota sukabumi dan pembentukan Tim Pokja AMPD (Aksi Merespon Peringatan Dini) , melalui dukungan Palang Merah amerika dan PMI Pusat • Turut hadir Mewakili Ketua PMI , Ketua bidang ",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 353,
@@ -249,12 +264,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "RW 06 Kel Sindangsari",
-    "lat": -6.96114,
-    "lng": 106.89913,
+    "lat": -6.9527,
+    "lng": 106.91655,
     "liters": 5000,
     "kk": 250,
     "jiwa": 1000,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 Kel Sindangsari • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 5 Oktober 2026 • Pukul 10.30 - 14.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 Kel Sindangsari • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 5 Oktober 2026 • Pukul 10.30 - 14.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT",
+    "kelurahan": "Sindangsari"
   },
   {
     "id": 352,
@@ -265,12 +281,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "TPA CIKUNDUL KOTA SUKABUMI",
-    "lat": -6.96219,
-    "lng": 106.90851,
+    "lat": -6.97034,
+    "lng": 106.91611,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • TPA CIKUNDUL KOTA SUKABUMI • NAMA KEGIATAN • APEL GABUNGAN PENANGANAN AKHIR KEBAKARAN LAHAN TPA CIKUNDUL KOTA SUKABUMI • WAKTU • Sabtu / 3 Oktober 2026 • Pukul 11.00 - 14.30 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • TPA CIKUNDUL KOTA SUKABUMI • NAMA KEGIATAN • APEL GABUNGAN PENANGANAN AKHIR KEBAKARAN LAHAN TPA CIKUNDUL KOTA SUKABUMI • WAKTU • Sabtu / 3 Oktober 2026 • Pukul 11.00 - 14.30 WIB • GIAT PMI",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 350,
@@ -281,12 +298,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "RW 06 dan 07 Kel Nyomplong",
-    "lat": -6.93136,
-    "lng": 106.91148,
+    "lat": -6.92781,
+    "lng": 106.92363,
     "liters": 5000,
     "kk": 120,
     "jiwa": 480,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 dan 07 Kel Nyomplong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 1 Oktober 2026 • Pukul 9.00 - 14.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 dan 07 Kel Nyomplong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 1 Oktober 2026 • Pukul 9.00 - 14.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • PENERIMA MANFAAT",
+    "kelurahan": "Nyomplong"
   },
   {
     "id": 351,
@@ -297,12 +315,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "RW 06 dan 07 Kel Nyomplong",
-    "lat": -6.92388,
-    "lng": 106.90479,
+    "lat": -6.92737,
+    "lng": 106.9232,
     "liters": 5000,
     "kk": 120,
     "jiwa": 480,
-    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 dan 07 Kel Nyomplong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 1 Oktober 2026 • Pukul 9.00 - 14.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L"
+    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 dan 07 Kel Nyomplong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 1 Oktober 2026 • Pukul 9.00 - 14.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L",
+    "kelurahan": "Nyomplong"
   },
   {
     "id": 348,
@@ -313,12 +332,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.91787,
-    "lng": 106.91343,
+    "lat": -6.92258,
+    "lng": 106.91815,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Outing Class TKIT Cahaya Gemilang • WAKTU • Rabu , 30 Septembee 2026 pukul 09.00 - 10.45 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Outing Class TKIT Cahaya Gemilang • WAKTU • Rabu , 30 Septembee 2026 pukul 09.00 - 10.45 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 349,
@@ -329,12 +349,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Baros",
     "location": "Kp Sudajaya RW 04 Kel Jayaraksa",
-    "lat": -6.95877,
-    "lng": 106.93289,
+    "lat": -6.95485,
+    "lng": 106.93182,
     "liters": 5000,
     "kk": 100,
     "jiwa": 400,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Sudajaya RW 04 Kel Jayaraksa • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 30 September 2026 • Pukul 11.00 - 13.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Sudajaya RW 04 Kel Jayaraksa • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 30 September 2026 • Pukul 11.00 - 13.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L",
+    "kelurahan": "Jayaraksa"
   },
   {
     "id": 347,
@@ -345,12 +366,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "TPA Cikundul Kota Sukabumi , Lembursitu",
-    "lat": -6.95787,
-    "lng": 106.90176,
+    "lat": -6.96846,
+    "lng": 106.88391,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUMBER INFORMASI • BPBD Kota sukabumi • KRONOLOGI KEJADIAN • Masih dalam penyelidikan dugaan sementara ada masyarakat sekitar yang membakar sampah pada sore hari dan baru di ketahui pukul 19:00 wib • DAMPAK KEJADIAN • udara tercemar di kawasan TPA Cikundul dan"
+    "summary": "SUMBER INFORMASI • BPBD Kota sukabumi • KRONOLOGI KEJADIAN • Masih dalam penyelidikan dugaan sementara ada masyarakat sekitar yang membakar sampah pada sore hari dan baru di ketahui pukul 19:00 wib • DAMPAK KEJADIAN • udara tercemar di kawasan TPA Cikundul dan",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 346,
@@ -361,12 +383,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.93175,
-    "lng": 106.91948,
+    "lat": -6.92393,
+    "lng": 106.91767,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Outing Class PAUD Cahaya Gemilang • WAKTU • Rabu , 23 Septembee 2026 pukul 09.00 - 10.45 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Outing Class PAUD Cahaya Gemilang • WAKTU • Rabu , 23 Septembee 2026 pukul 09.00 - 10.45 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 343,
@@ -377,12 +400,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Villa Aku Cantik",
-    "lat": -6.92466,
-    "lng": 106.90935,
+    "lat": -6.92336,
+    "lng": 106.91751,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Villa Aku Cantik • NAMA KEGIATAN • HIMPAUDI FUN CAMP 2026 • WAKTU • Minggu , 20 September 2026 pukul 08 - 11.00 WIB • GIAT • penyampaian materi kesiapsiagaan bencana / SPAB • Materi Evakuasi"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Villa Aku Cantik • NAMA KEGIATAN • HIMPAUDI FUN CAMP 2026 • WAKTU • Minggu , 20 September 2026 pukul 08 - 11.00 WIB • GIAT • penyampaian materi kesiapsiagaan bencana / SPAB • Materi Evakuasi",
+    "kelurahan": "Benteng"
   },
   {
     "id": 344,
@@ -393,12 +417,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Villa Aku Cantik",
-    "lat": -6.92179,
-    "lng": 106.91901,
+    "lat": -6.92271,
+    "lng": 106.91588,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Villa Aku Cantik • NAMA KEGIATAN • HIMPAUDI FUN CAMP 2026 • WAKTU • Minggu , 20 September 2026 pukul 08 - 11.00 WIB • GIAT • penyampaian materi kesiapsiagaan bencana / SPAB • Materi Evakuasi"
+    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Villa Aku Cantik • NAMA KEGIATAN • HIMPAUDI FUN CAMP 2026 • WAKTU • Minggu , 20 September 2026 pukul 08 - 11.00 WIB • GIAT • penyampaian materi kesiapsiagaan bencana / SPAB • Materi Evakuasi",
+    "kelurahan": "Benteng"
   },
   {
     "id": 345,
@@ -409,12 +434,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "RW 07 Kel Dayeuh Luhur",
-    "lat": -6.93547,
-    "lng": 106.91693,
+    "lat": -6.93563,
+    "lng": 106.91436,
     "liters": 5000,
     "kk": 150,
     "jiwa": 350,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 07 Kel Dayeuh Luhur • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 20 September 2026 • Pukul 9.00 - 13.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • Promosi kebersihan"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 07 Kel Dayeuh Luhur • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 20 September 2026 • Pukul 9.00 - 13.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 L • Promosi kebersihan",
+    "kelurahan": "Dayeuhluhur"
   },
   {
     "id": 342,
@@ -425,12 +451,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "RW 04 KEL CIKUNDUL KEC LEMBURSITU",
-    "lat": -6.95559,
-    "lng": 106.89686,
+    "lat": -6.96587,
+    "lng": 106.88495,
     "liters": 10000,
     "kk": 342,
     "jiwa": 1368,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 04 KEL CIKUNDUL KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 18 September 2026 • Pukul 10.00 - 15.30 WIB • GIAT PMI • Distribusi Air Bersih 10.000 Liter 2 Trip"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 04 KEL CIKUNDUL KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 18 September 2026 • Pukul 10.00 - 15.30 WIB • GIAT PMI • Distribusi Air Bersih 10.000 Liter 2 Trip",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 340,
@@ -441,12 +468,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Baros",
     "location": "RW 01 Kel Sudajaya Hilir Kec Baros",
-    "lat": -6.95177,
-    "lng": 106.93093,
+    "lat": -6.95477,
+    "lng": 106.92113,
     "liters": 5000,
     "kk": 100,
     "jiwa": 400,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 01 Kel Sudajaya Hilir Kec Baros • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 16 September 2026 • Pukul 09.00 - 12.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 01 Kel Sudajaya Hilir Kec Baros • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 16 September 2026 • Pukul 09.00 - 12.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 341,
@@ -457,12 +485,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93185,
-    "lng": 106.91893,
+    "lat": -6.93197,
+    "lng": 106.92297,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • LATIHAN PMR UNIT SLB A BUDI NURANI • WAKTU • Rabu 16 September 2026 • Pukul 13.00 - 14.00 WIB • MATERI • Pengenalan Ayo Siaga Bencana • Fasilitator • Dinar Mochamad • Ass. Fasilitator • M Alawi"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • LATIHAN PMR UNIT SLB A BUDI NURANI • WAKTU • Rabu 16 September 2026 • Pukul 13.00 - 14.00 WIB • MATERI • Pengenalan Ayo Siaga Bencana • Fasilitator • Dinar Mochamad • Ass. Fasilitator • M Alawi",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 339,
@@ -473,12 +502,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Perum Gaharu Kec Cibereum",
-    "lat": -6.92443,
-    "lng": 106.91387,
+    "lat": -6.92487,
+    "lng": 106.9176,
     "liters": 5000,
     "kk": 80,
     "jiwa": 240,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Perum Gaharu Kec Cibereum • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 14 September 2026 • Pukul 09.00 - 12.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter • Promosi kebersihan"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Perum Gaharu Kec Cibereum • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 14 September 2026 • Pukul 09.00 - 12.30 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter • Promosi kebersihan",
+    "kelurahan": "Benteng"
   },
   {
     "id": 337,
@@ -487,14 +517,15 @@ window.PMI_DATA = [
     "month": "2026-09",
     "title": "Kp baru rw 08 kel cikundul",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Lembursitu",
+    "kecamatan": "Baros",
     "location": "Kp baru rw 08 kel cikundul",
-    "lat": -6.96,
-    "lng": 106.91217,
+    "lat": -6.95691,
+    "lng": 106.92149,
     "liters": 15000,
     "kk": 150,
     "jiwa": 480,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru rw 08 kel cikundul • RW 08 kel sudajaya hilir • Rw 05 kel sukakarya • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 13 September 2026 • Pukul 09.00 - 16.30 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru rw 08 kel cikundul • RW 08 kel sudajaya hilir • Rw 05 kel sukakarya • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 13 September 2026 • Pukul 09.00 - 16.30 WIB",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 338,
@@ -503,14 +534,15 @@ window.PMI_DATA = [
     "month": "2026-09",
     "title": "Bismillah",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Lembursitu",
+    "kecamatan": "Baros",
     "location": "Kp baru rw 08 kel cikundul",
-    "lat": -6.95739,
-    "lng": 106.89746,
+    "lat": -6.95398,
+    "lng": 106.92096,
     "liters": 15000,
     "kk": 150,
     "jiwa": 480,
-    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru rw 08 kel cikundul • RW 08 kel sudajaya hilir • Rw 05 kel sukakarya • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 13 September 2026 • Pukul 09.00 - 16.30 WIB"
+    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru rw 08 kel cikundul • RW 08 kel sudajaya hilir • Rw 05 kel sukakarya • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 13 September 2026 • Pukul 09.00 - 16.30 WIB",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 335,
@@ -521,12 +553,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Kp Rawa Bungur RW 6 Kel Sindang sari",
-    "lat": -6.9311,
-    "lng": 106.91927,
+    "lat": -6.92383,
+    "lng": 106.91523,
     "liters": 10000,
     "kk": 120,
     "jiwa": 480,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Rawa Bungur RW 6 Kel Sindang sari • RW 07 Kel Situ mekar • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 9 September 2026 • Pukul 09.00 - 16.30 WIB • GIAT PMI • Distribusi Air Bersih 10.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Rawa Bungur RW 6 Kel Sindang sari • RW 07 Kel Situ mekar • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 9 September 2026 • Pukul 09.00 - 16.30 WIB • GIAT PMI • Distribusi Air Bersih 10.000 Liter",
+    "kelurahan": "Benteng"
   },
   {
     "id": 336,
@@ -537,12 +570,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Kp Rawa Bungur RW 6 Kel Sindang sari",
-    "lat": -6.92634,
-    "lng": 106.91688,
+    "lat": -6.92347,
+    "lng": 106.91611,
     "liters": 10000,
     "kk": 120,
     "jiwa": 480,
-    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Kp Rawa Bungur RW 6 Kel Sindang sari • RW 07 Kel Situ mekar • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 9 September 2026 • Pukul 09.00 - 16.30 WIB • GIAT PMI"
+    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Kp Rawa Bungur RW 6 Kel Sindang sari • RW 07 Kel Situ mekar • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 9 September 2026 • Pukul 09.00 - 16.30 WIB • GIAT PMI",
+    "kelurahan": "Benteng"
   },
   {
     "id": 333,
@@ -553,12 +587,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Kp baru Rw 08 Kel Cikundul",
-    "lat": -6.96255,
-    "lng": 106.89827,
+    "lat": -6.97163,
+    "lng": 106.91584,
     "liters": 10000,
     "kk": 160,
     "jiwa": 600,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru Rw 08 Kel Cikundul • Perum Baros Blok 7 RW 17 Kel Baros • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 7 September 2026 • Pukul 08.00 - 15.30 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru Rw 08 Kel Cikundul • Perum Baros Blok 7 RW 17 Kel Baros • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 7 September 2026 • Pukul 08.00 - 15.30 WIB • GIAT PMI",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 334,
@@ -569,12 +604,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Kp baru Rw 08 Kel Cikundul",
-    "lat": -6.96486,
-    "lng": 106.90727,
+    "lat": -6.96905,
+    "lng": 106.91275,
     "liters": 10000,
     "kk": 160,
     "jiwa": 600,
-    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru Rw 08 Kel Cikundul • Perum Baros Blok 7 RW 17 Kel Baros • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 7 September 2026 • Pukul 08.00 - 15.30 WIB"
+    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI GIAT • Kp baru Rw 08 Kel Cikundul • Perum Baros Blok 7 RW 17 Kel Baros • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 7 September 2026 • Pukul 08.00 - 15.30 WIB",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 332,
@@ -585,12 +621,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Perempatan Degung",
-    "lat": -6.93073,
-    "lng": 106.90431,
+    "lat": -6.92491,
+    "lng": 106.91765,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "RESPON ABU VULKANIK ERUPSI GUNUNG ANAK KRAKATAU • KRONOLOGI KEJADIAN • Erupsi Gunung Anak Krakatau di lampung , membawa abu material vulkanik hingga ke wilayah kota sukabumi • DAMPAK KEJADIAN • Abu Vulkanik menempel pada kendaraan , teras rumah , dan lain nya"
+    "summary": "RESPON ABU VULKANIK ERUPSI GUNUNG ANAK KRAKATAU • KRONOLOGI KEJADIAN • Erupsi Gunung Anak Krakatau di lampung , membawa abu material vulkanik hingga ke wilayah kota sukabumi • DAMPAK KEJADIAN • Abu Vulkanik menempel pada kendaraan , teras rumah , dan lain nya",
+    "kelurahan": "Benteng"
   },
   {
     "id": 331,
@@ -599,14 +636,15 @@ window.PMI_DATA = [
     "month": "2026-09",
     "title": "Kp Babakan Bandung RW 01 Kel Subang Jaya",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Cikole",
+    "kecamatan": "Warudoyong",
     "location": "Kp Babakan Bandung RW 01 Kel Subang Jaya",
-    "lat": -6.92076,
-    "lng": 106.93107,
+    "lat": -6.93083,
+    "lng": 106.92415,
     "liters": 5000,
     "kk": 85,
     "jiwa": 420,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Babakan Bandung RW 01 Kel Subang Jaya • Jl Dwikora RW 03 Kel Warudoyong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 4 September 2026 • Pukul 08.00 - 11.30 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Babakan Bandung RW 01 Kel Subang Jaya • Jl Dwikora RW 03 Kel Warudoyong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 4 September 2026 • Pukul 08.00 - 11.30 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 330,
@@ -615,14 +653,15 @@ window.PMI_DATA = [
     "month": "2026-09",
     "title": "Kp Rawa Bungur RW 6 Kel Sindang sari",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Cibeureum",
+    "kecamatan": "Baros",
     "location": "Kp Rawa Bungur RW 6 Kel Sindang sari",
-    "lat": -6.94144,
-    "lng": 106.96073,
+    "lat": -6.95523,
+    "lng": 106.92049,
     "liters": 10000,
     "kk": 75,
     "jiwa": 500,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Rawa Bungur RW 6 Kel Sindang sari • terminal Type A KH Ahmad Sanusi • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 2 September 2026 • Pukul 09.00 - 12.30 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Rawa Bungur RW 6 Kel Sindang sari • terminal Type A KH Ahmad Sanusi • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Rabu / 2 September 2026 • Pukul 09.00 - 12.30 WIB • GIAT PMI",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 329,
@@ -631,14 +670,15 @@ window.PMI_DATA = [
     "month": "2026-09",
     "title": "Jl Tata Nugraha Kel Jaya Mekar (50 KK 160 Jiwa)",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Baros",
+    "kecamatan": "Lembursitu",
     "location": "Jl Tata Nugraha Kel Jaya Mekar (50 KK 160 Jiwa)",
-    "lat": -6.96248,
-    "lng": 106.93988,
+    "lat": -6.96727,
+    "lng": 106.91213,
     "liters": 15000,
     "kk": 270,
     "jiwa": 1080,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Tata Nugraha Kel Jaya Mekar (50 KK 160 Jiwa) • jl cibodas (Cicadas) Kel Cikundul (30 KK 120 Jiwa) • Jl Tespong Rw 04 Kel Cikundul (70 KK 200 Jiwa • Jl Proklamasi Kel Jaya Mekar (80 KK 240 Jiwa)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Tata Nugraha Kel Jaya Mekar (50 KK 160 Jiwa) • jl cibodas (Cicadas) Kel Cikundul (30 KK 120 Jiwa) • Jl Tespong Rw 04 Kel Cikundul (70 KK 200 Jiwa • Jl Proklamasi Kel Jaya Mekar (80 KK 240 Jiwa)",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 328,
@@ -649,12 +689,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Jl Sawah Bera RW 16 Kel Dayeuh Luhur",
-    "lat": -6.9172,
-    "lng": 106.91602,
+    "lat": -6.9379,
+    "lng": 106.91371,
     "liters": 5000,
     "kk": 100,
     "jiwa": 450,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Sawah Bera RW 16 Kel Dayeuh Luhur • jl Cikujang RW 12 Kel Dayeuh Luhur • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 31 Agustus 2026 • Pukul 09.00 - 13.45 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Sawah Bera RW 16 Kel Dayeuh Luhur • jl Cikujang RW 12 Kel Dayeuh Luhur • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Senin / 31 Agustus 2026 • Pukul 09.00 - 13.45 WIB • GIAT PMI",
+    "kelurahan": "Dayeuhluhur"
   },
   {
     "id": 327,
@@ -665,12 +706,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Jl Nyomplong RW 04 Kel Nyomplong Kecamatan Warudoyong",
-    "lat": -6.92108,
-    "lng": 106.91511,
+    "lat": -6.93259,
+    "lng": 106.92336,
     "liters": 5000,
     "kk": 70,
     "jiwa": 280,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Nyomplong RW 04 Kel Nyomplong Kecamatan Warudoyong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Sabtu / 29 Agustus 2026 • Pukul 09.00 - 11.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Nyomplong RW 04 Kel Nyomplong Kecamatan Warudoyong • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Sabtu / 29 Agustus 2026 • Pukul 09.00 - 11.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 326,
@@ -679,14 +721,15 @@ window.PMI_DATA = [
     "month": "2026-08",
     "title": "Kp Selaerih Dayeuh Luhur RW 07",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Warudoyong",
+    "kecamatan": "Lembursitu",
     "location": "Kp Selaerih Dayeuh Luhur RW 07",
-    "lat": -6.92486,
-    "lng": 106.91723,
+    "lat": -6.97088,
+    "lng": 106.91467,
     "liters": 15000,
     "kk": 350,
     "jiwa": 400,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Selaerih Dayeuh Luhur RW 07 • Kampung Baru Cicadas RW 06 Kel Sindang sari • Kp Cibodas RW 01 Kel Cikundul • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Selasa / 25 Agustus 2026"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Selaerih Dayeuh Luhur RW 07 • Kampung Baru Cicadas RW 06 Kel Sindang sari • Kp Cibodas RW 01 Kel Cikundul • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Selasa / 25 Agustus 2026",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 325,
@@ -697,12 +740,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Gunungpuyuh",
     "location": "Wilayah Kec. Gunungpuyuh, Kota Sukabumi",
-    "lat": -6.91683,
-    "lng": 106.9123,
+    "lat": -6.91562,
+    "lng": 106.91695,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "IMPLEMENTASI LANJUTAN PROGRAM ORC DUKUNGAN PALANG MERAH AMERIKA • KEGIATAN • PEMASANGAN ALAT AWS / RAIN GAUGE (ALAT PEMANTAU CURAH HUJAN DI HULU , TENGAH , HILIR • WAKTU • Jumat , 21 Agustus 2026 : survey dan penentuan titik"
+    "summary": "IMPLEMENTASI LANJUTAN PROGRAM ORC DUKUNGAN PALANG MERAH AMERIKA • KEGIATAN • PEMASANGAN ALAT AWS / RAIN GAUGE (ALAT PEMANTAU CURAH HUJAN DI HULU , TENGAH , HILIR • WAKTU • Jumat , 21 Agustus 2026 : survey dan penentuan titik",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 323,
@@ -713,12 +757,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Cibeureum",
     "location": "Kp Cibuntu RW 01 Kel Sindang Palay Kec cibereun",
-    "lat": -6.93955,
-    "lng": 106.95399,
+    "lat": -6.95533,
+    "lng": 106.94975,
     "liters": 5000,
     "kk": 120,
     "jiwa": 500,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Cibuntu RW 01 Kel Sindang Palay Kec cibereun • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 20 Agustus 2026 • Pukul 13.30 - 16.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Cibuntu RW 01 Kel Sindang Palay Kec cibereun • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 20 Agustus 2026 • Pukul 13.30 - 16.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter",
+    "kelurahan": "Sindangpalay"
   },
   {
     "id": 324,
@@ -729,12 +774,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Tinggal An Pa Fahri , 1 Unit Gudang yang dimiliki Bu RT An Puji Astuti",
-    "lat": -6.92685,
-    "lng": 106.90911,
+    "lat": -6.92516,
+    "lng": 106.9182,
     "liters": 0,
     "kk": 1,
     "jiwa": 3,
-    "summary": "SUMBER INFORMASI • BPBD Kota sukabumi • KRONOLOGI KEJADIAN • Masih dalam penyelidikan dugaan sementara dari instalasi listrik • DAMPAK KEJADIAN • 2 Unit Rumah Terdampak (1 Unit Tempat Tinggal An Pa Fahri , 1 Unit Gudang yang dimiliki Bu RT An Puji Astuti"
+    "summary": "SUMBER INFORMASI • BPBD Kota sukabumi • KRONOLOGI KEJADIAN • Masih dalam penyelidikan dugaan sementara dari instalasi listrik • DAMPAK KEJADIAN • 2 Unit Rumah Terdampak (1 Unit Tempat Tinggal An Pa Fahri , 1 Unit Gudang yang dimiliki Bu RT An Puji Astuti",
+    "kelurahan": "Benteng"
   },
   {
     "id": 322,
@@ -745,12 +791,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Lapang Merdeka Kota Sukabumi",
-    "lat": -6.91799,
-    "lng": 106.93657,
+    "lat": -6.9212,
+    "lng": 106.92644,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI UPACARA HARI ULANG TAHUN KE 81 REPUBLIK INDONESIA TINGKAT KOTA SUKABUMI • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • Upcara HUT KE 81 Republik Indonesia Tingkat Kota sukabumi • WAKTU • Senin / 17 Agustus 2026"
+    "summary": "PMI KOTA SUKABUMI UPACARA HARI ULANG TAHUN KE 81 REPUBLIK INDONESIA TINGKAT KOTA SUKABUMI • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • Upcara HUT KE 81 Republik Indonesia Tingkat Kota sukabumi • WAKTU • Senin / 17 Agustus 2026",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 321,
@@ -761,12 +808,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Lembursitu",
     "location": "Ponpes Baiti Jannati Kel Cikundul Kec Lembursitu",
-    "lat": -6.96024,
-    "lng": 106.90406,
+    "lat": -6.96352,
+    "lng": 106.87955,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Silaturahmi dan Pemberian Dukungan Pasca Kejadian Keracunan Masal di Ponpes Baiti Jannati • PERKEMBANGAN PASCA KERACUNAN MASAL • Penyebab makanan masih dilakukan uji lab di dinas kesehatan provinsi jawa barat (karena masih d"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Silaturahmi dan Pemberian Dukungan Pasca Kejadian Keracunan Masal di Ponpes Baiti Jannati • PERKEMBANGAN PASCA KERACUNAN MASAL • Penyebab makanan masih dilakukan uji lab di dinas kesehatan provinsi jawa barat (karena masih d",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 320,
@@ -777,12 +825,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Jl Selakaso SDN CBM CIBEREUM HILIR",
-    "lat": -6.95683,
-    "lng": 106.9018,
+    "lat": -6.96295,
+    "lng": 106.88635,
     "liters": 5000,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Selakaso SDN CBM CIBEREUM HILIR • NAMA KEGIATAN • SUPPORT AIR KEGIATAN PERJUSA SDN CBM CIBEREUM HILIR • WAKTU • Jumat / 14 Agustus 2026 • Pukul 17.00 - 10.00 WIB • GIAT PMI • Stand by Air Bersih 5.000 L"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Selakaso SDN CBM CIBEREUM HILIR • NAMA KEGIATAN • SUPPORT AIR KEGIATAN PERJUSA SDN CBM CIBEREUM HILIR • WAKTU • Jumat / 14 Agustus 2026 • Pukul 17.00 - 10.00 WIB • GIAT PMI • Stand by Air Bersih 5.000 L",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 319,
@@ -793,12 +842,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93785,
-    "lng": 106.91571,
+    "lat": -6.93285,
+    "lng": 106.92392,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • LATIHAN PERTAMA PMR UNIT SLB A BUDI NURANI • WAKTU • Rabu 12 Agustus 2026 • Pukul 13.00 - 14.00 WIB • GIAT PMI • Latihan Pertama PMR Unit SLB A Budi Nurani pembahasan perilaku hidup bersih dan sehat dan tri bakti PMR"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • LATIHAN PERTAMA PMR UNIT SLB A BUDI NURANI • WAKTU • Rabu 12 Agustus 2026 • Pukul 13.00 - 14.00 WIB • GIAT PMI • Latihan Pertama PMR Unit SLB A Budi Nurani pembahasan perilaku hidup bersih dan sehat dan tri bakti PMR",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 318,
@@ -809,12 +859,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Kp Kubang RW 16 Kel Lembursitu",
-    "lat": -6.96349,
-    "lng": 106.90575,
+    "lat": -6.96685,
+    "lng": 106.88899,
     "liters": 5000,
     "kk": 175,
     "jiwa": 700,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Kubang RW 16 Kel Lembursitu • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Selasa / 10 Agustus 2026 • Pukul 08.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Kubang RW 16 Kel Lembursitu • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Selasa / 10 Agustus 2026 • Pukul 08.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 316,
@@ -825,12 +876,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Cikole",
     "location": "RW 01 Kel Subang Jaya",
-    "lat": -6.92003,
-    "lng": 106.93362,
+    "lat": -6.91432,
+    "lng": 106.94783,
     "liters": 5000,
     "kk": 270,
     "jiwa": 80,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 01 Kel Subang Jaya • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 9 Agustus 2026 • Pukul 08.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter • Promosi kebersihan"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 01 Kel Subang Jaya • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 9 Agustus 2026 • Pukul 08.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter • Promosi kebersihan",
+    "kelurahan": "Subangjaya"
   },
   {
     "id": 317,
@@ -841,12 +893,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "Kp Joglo (belakang Perum Gracias) Kelurahan Cikundul Kec Lembursitu",
-    "lat": -6.95515,
-    "lng": 106.89857,
+    "lat": -6.96613,
+    "lng": 106.88404,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUMBER INFORMASI • BPBD Kota sukabumi • KRONOLOGI KEJADIAN • dicurigai karena ada nya pembakaran liar • LOKASI GIAT • Kp Joglo (belakang Perum Gracias) Kelurahan Cikundul Kec Lembursitu • NAMA KEGIATAN • RESPON KEBAKARAN LAHAN"
+    "summary": "SUMBER INFORMASI • BPBD Kota sukabumi • KRONOLOGI KEJADIAN • dicurigai karena ada nya pembakaran liar • LOKASI GIAT • Kp Joglo (belakang Perum Gracias) Kelurahan Cikundul Kec Lembursitu • NAMA KEGIATAN • RESPON KEBAKARAN LAHAN",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 315,
@@ -857,12 +910,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "RW 7 dan RW 2 Kel Cibereum Hilir Kec Cibereum",
-    "lat": -6.92309,
-    "lng": 106.912,
+    "lat": -6.92573,
+    "lng": 106.91335,
     "liters": 5000,
     "kk": 350,
     "jiwa": 300,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 7 dan RW 2 Kel Cibereum Hilir Kec Cibereum • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 7 Agustus 2026 • Pukul 08.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 7 dan RW 2 Kel Cibereum Hilir Kec Cibereum • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Jumat / 7 Agustus 2026 • Pukul 08.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter",
+    "kelurahan": "Benteng"
   },
   {
     "id": 314,
@@ -873,12 +927,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "RW 06 KEL SINDANG SARI KEC LEMBURSITU",
-    "lat": -6.96723,
-    "lng": 106.90196,
+    "lat": -6.96837,
+    "lng": 106.88464,
     "liters": 5000,
     "kk": 400,
     "jiwa": 1600,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 KEL SINDANG SARI KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 6 Agustus 2026 • Pukul 09.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 06 KEL SINDANG SARI KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Kamis / 6 Agustus 2026 • Pukul 09.00 - 14.00 WIB • GIAT PMI • Distribusi Air Bersih 5.000 Liter",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 311,
@@ -889,12 +944,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "RW 04 KEL CIKUNDUL KEC LEMBURSITU",
-    "lat": -6.96725,
-    "lng": 106.89998,
+    "lat": -6.96589,
+    "lng": 106.885,
     "liters": 10000,
     "kk": 342,
     "jiwa": 1368,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 04 KEL CIKUNDUL KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 2 Agustus 2026 • Pukul 10.00 - 15.30 WIB • GIAT PMI • Distribusi Air Bersih 10.000 Liter 2 Trip"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 04 KEL CIKUNDUL KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Minggu / 2 Agustus 2026 • Pukul 10.00 - 15.30 WIB • GIAT PMI • Distribusi Air Bersih 10.000 Liter 2 Trip",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 312,
@@ -905,12 +961,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Baros",
     "location": "PENJEMPUTAN",
-    "lat": -6.94722,
-    "lng": 106.93882,
+    "lat": -6.96154,
+    "lng": 106.94356,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Ibu Yani staf dispusip • LOKASI PENJEMPUTAN • Blok 2 Perum Baros Kencana • TUJUAN PENGANTARAN • TPU Genteng Baros • PENERIMA MANFAAT • 1 jiwa • WAKTU • Minggu , 2 Agustus 2026 Pukul 08.00 - 09.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Ibu Yani staf dispusip • LOKASI PENJEMPUTAN • Blok 2 Perum Baros Kencana • TUJUAN PENGANTARAN • TPU Genteng Baros • PENERIMA MANFAAT • 1 jiwa • WAKTU • Minggu , 2 Agustus 2026 Pukul 08.00 - 09.00 WIB",
+    "kelurahan": "Baros"
   },
   {
     "id": 313,
@@ -921,12 +978,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "GOR SMA Terpadu Hayatan Thayyibah",
-    "lat": -6.92913,
-    "lng": 106.90528,
+    "lat": -6.9233,
+    "lng": 106.91383,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI Pendampingan tim PP • XPRESSO CUP 2026 • LOKASI GIAT • GOR SMA Terpadu Hayatan Thayyibah • NAMA KEGIATAN • XPRESSO CUP 2026 • WAKTU • Sabtu - Minggu / 1 - 9 Agustus 2026 • GIAT PMI • Pertolongan Pertama dan ambulans"
+    "summary": "PMI KOTA SUKABUMI Pendampingan tim PP • XPRESSO CUP 2026 • LOKASI GIAT • GOR SMA Terpadu Hayatan Thayyibah • NAMA KEGIATAN • XPRESSO CUP 2026 • WAKTU • Sabtu - Minggu / 1 - 9 Agustus 2026 • GIAT PMI • Pertolongan Pertama dan ambulans",
+    "kelurahan": "Benteng"
   },
   {
     "id": 310,
@@ -937,12 +995,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Gunungpuyuh",
     "location": "Gg gelatik 1 & 2 Kel Gunung Puyuh Kecamatan Gunung Puyuh",
-    "lat": -6.90485,
-    "lng": 106.91678,
+    "lat": -6.91386,
+    "lng": 106.91775,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • Gg gelatik 1 & 2 Kel Gunung Puyuh Kecamatan Gunung Puyuh • NAMA KEGIATAN • DISTRIBUSI BANTUAN BAGI MASYARAKAT YANG MEMBUTUHKAN • WAKTU • Kamis , 30 Juli 2026 • Pukul 08.00 - 10.00 WIB • GIAT PMI • Memberikan 2 paket HK dan 4 Pcs Sarung"
+    "summary": "LOKASI GIAT • Gg gelatik 1 & 2 Kel Gunung Puyuh Kecamatan Gunung Puyuh • NAMA KEGIATAN • DISTRIBUSI BANTUAN BAGI MASYARAKAT YANG MEMBUTUHKAN • WAKTU • Kamis , 30 Juli 2026 • Pukul 08.00 - 10.00 WIB • GIAT PMI • Memberikan 2 paket HK dan 4 Pcs Sarung",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 309,
@@ -958,7 +1017,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • KAMPUS PASIM KOTA SUKABUMI • NAMA KEGIATAN • International job fair • WAKTU • Senin, 27Juli 2026 • Pukul 08.00 - 13.20 WIB • GIAT PMI • Pertolongan Pertama dan ambulans • Tensi • Aris (Driver)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • KAMPUS PASIM KOTA SUKABUMI • NAMA KEGIATAN • International job fair • WAKTU • Senin, 27Juli 2026 • Pukul 08.00 - 13.20 WIB • GIAT PMI • Pertolongan Pertama dan ambulans • Tensi • Aris (Driver)",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 307,
@@ -969,12 +1029,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGH SCHOOL - Komplek Grand Cikareo Sukabumi",
-    "lat": -6.93688,
-    "lng": 106.91245,
+    "lat": -6.92568,
+    "lng": 106.91556,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGH SCHOOL - Komplek Grand Cikareo Sukabumi • NAMA KEGIATAN • SOSIALISAI PMR PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGHSCHOOL • WAKTU • Kamis , 23 Juli 2026 pukul 08.00 - 09.15 "
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGH SCHOOL - Komplek Grand Cikareo Sukabumi • NAMA KEGIATAN • SOSIALISAI PMR PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGHSCHOOL • WAKTU • Kamis , 23 Juli 2026 pukul 08.00 - 09.15 ",
+    "kelurahan": "Benteng"
   },
   {
     "id": 308,
@@ -985,12 +1046,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Jl Palasari Raweuy RW 06",
-    "lat": -6.95887,
-    "lng": 106.90492,
+    "lat": -6.97196,
+    "lng": 106.91481,
     "liters": 10000,
     "kk": 342,
     "jiwa": 1268,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Palasari Raweuy RW 06 • Jl Raweuy RW 07 • Cikundul Hilir RW 04 • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH DAN PROMOSI KEBERSIHAN UNTUK WARGA • WAKTU • Kamis / 23 juli 2026 • Pukul 11.00 - 17.30 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl Palasari Raweuy RW 06 • Jl Raweuy RW 07 • Cikundul Hilir RW 04 • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH DAN PROMOSI KEBERSIHAN UNTUK WARGA • WAKTU • Kamis / 23 juli 2026 • Pukul 11.00 - 17.30 WIB",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 305,
@@ -999,14 +1061,15 @@ window.PMI_DATA = [
     "month": "2026-07",
     "title": "Kp Nanggerang RW 16",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Cibeureum",
+    "kecamatan": "Lembursitu",
     "location": "Kp Nanggerang RW 16",
-    "lat": -6.93479,
-    "lng": 106.96053,
+    "lat": -6.97031,
+    "lng": 106.88663,
     "liters": 5000,
     "kk": 310,
     "jiwa": 1240,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Nanggerang RW 16 • kp Kubang Kulon RW 16 • Kel lembursitu kecamatan lembursitu • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH DAN PROMOSI KEBERSIHAN UNTUK WARGA • WAKTU • Rabu / 22 juli 2026 • Pukul 08.00 - 13.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Kp Nanggerang RW 16 • kp Kubang Kulon RW 16 • Kel lembursitu kecamatan lembursitu • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH DAN PROMOSI KEBERSIHAN UNTUK WARGA • WAKTU • Rabu / 22 juli 2026 • Pukul 08.00 - 13.00 WIB",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 306,
@@ -1017,12 +1080,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Baros",
     "location": "PENJEMPUTAN",
-    "lat": -6.96207,
-    "lng": 106.94513,
+    "lat": -6.96373,
+    "lng": 106.94418,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PEMOHON • Staf Ibu dian , melalui Whatsapp • LOKASI PENJEMPUTAN • Gd Seruni Lantai 2 • TUJUAN • Rumah Pasien di Perum Baros Kencana blok 2 • NAMA KEGIATAN • Layanan Ambulans Gratis • WAKTU • Rabu, 22 Juli 2025 • Pukul 16.00- 17.30 WIB"
+    "summary": "PEMOHON • Staf Ibu dian , melalui Whatsapp • LOKASI PENJEMPUTAN • Gd Seruni Lantai 2 • TUJUAN • Rumah Pasien di Perum Baros Kencana blok 2 • NAMA KEGIATAN • Layanan Ambulans Gratis • WAKTU • Rabu, 22 Juli 2025 • Pukul 16.00- 17.30 WIB",
+    "kelurahan": "Baros"
   },
   {
     "id": 304,
@@ -1033,12 +1097,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "GOR SURYAKENCANA",
-    "lat": -6.92653,
-    "lng": 106.92285,
+    "lat": -6.92178,
+    "lng": 106.9135,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • PENDAMPINGAN TIM PP DAN AMBULANS EVENT OLAHRAGA • LOKASI GIAT • GOR SURYAKENCANA • NAMA KEGIATAN • Allievo Futsal Championship • WAKTU • Jumat - Selasa / 17 - 21 Juli 2026 • Pukul 07.20 - Selesai • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • PENDAMPINGAN TIM PP DAN AMBULANS EVENT OLAHRAGA • LOKASI GIAT • GOR SURYAKENCANA • NAMA KEGIATAN • Allievo Futsal Championship • WAKTU • Jumat - Selasa / 17 - 21 Juli 2026 • Pukul 07.20 - Selesai • GIAT PMI",
+    "kelurahan": "Benteng"
   },
   {
     "id": 302,
@@ -1049,12 +1114,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "SMAN MAUNG 2 KOTA SUKABUMI",
-    "lat": -6.92588,
-    "lng": 106.92243,
+    "lat": -6.92464,
+    "lng": 106.91741,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SMAN MAUNG 2 KOTA SUKABUMI • NAMA KEGIATAN • MPLS RAMAH PANCA WALUYA SMA N MAUNG 2 KOTA SUKABUMI • WAKTU • Jumat , 17Juli 2026 pukul 08.00 - 10.00 WIB • GIAT • penyampaian materi kesiapsiagaan bencana / SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SMAN MAUNG 2 KOTA SUKABUMI • NAMA KEGIATAN • MPLS RAMAH PANCA WALUYA SMA N MAUNG 2 KOTA SUKABUMI • WAKTU • Jumat , 17Juli 2026 pukul 08.00 - 10.00 WIB • GIAT • penyampaian materi kesiapsiagaan bencana / SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 303,
@@ -1065,12 +1131,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "RW 04 KEL CIKUNDUL KEC LEMBURSITU",
-    "lat": -6.9635,
-    "lng": 106.90868,
+    "lat": -6.96921,
+    "lng": 106.88178,
     "liters": 7500,
     "kk": 342,
     "jiwa": 1368,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 04 KEL CIKUNDUL KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Selasa / 16 juni 2026 • Pukul 13.30 - 15.00 WIB • GIAT PMI • Distribusi Air Bersih 7500 Liter 2 Trip"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RW 04 KEL CIKUNDUL KEC LEMBURSITU • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK WARGA • WAKTU • Selasa / 16 juni 2026 • Pukul 13.30 - 15.00 WIB • GIAT PMI • Distribusi Air Bersih 7500 Liter 2 Trip",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 301,
@@ -1081,12 +1148,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Sungai Anak Cipelang Benteng Kidul Rw 02 Kelurahan Dayeuh Luhur Kecamatan Warudoyong",
-    "lat": -6.93585,
-    "lng": 106.91816,
+    "lat": -6.93142,
+    "lng": 106.92274,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUMBER INFORMASI • ibu juaryah Sibat PMI Warudoyong via Telepon Whatsapp • KRONOLOGI KEJADIAN • anak anak yang sedang berenang disungai , melihat ada plastik yanh di gulung , lalu melapor ke tukang bangunan setelah di lihat ternyata ada bayi di dalam nya"
+    "summary": "SUMBER INFORMASI • ibu juaryah Sibat PMI Warudoyong via Telepon Whatsapp • KRONOLOGI KEJADIAN • anak anak yang sedang berenang disungai , melihat ada plastik yanh di gulung , lalu melapor ke tukang bangunan setelah di lihat ternyata ada bayi di dalam nya",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 300,
@@ -1097,12 +1165,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGH SCHOOL - Komplek Grand Cikareo Sukabumi",
-    "lat": -6.93239,
-    "lng": 106.90995,
+    "lat": -6.92375,
+    "lng": 106.91493,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGH SCHOOL - Komplek Grand Cikareo Sukabumi • NAMA KEGIATAN • STUDENT ENVIRONMENT ORIENTATION (MPLS) PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGHSCHOOL"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGH SCHOOL - Komplek Grand Cikareo Sukabumi • NAMA KEGIATAN • STUDENT ENVIRONMENT ORIENTATION (MPLS) PRADITYA ADHIGANA GLOBAL JUNIOR AND SENIOR HIGHSCHOOL",
+    "kelurahan": "Benteng"
   },
   {
     "id": 299,
@@ -1113,12 +1182,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "1. jln parigi RT 7/1 kelurahan warudoyong kecamatan warudoyong",
-    "lat": -6.92146,
-    "lng": 106.91145,
+    "lat": -6.93352,
+    "lng": 106.9225,
     "liters": 0,
     "kk": 3,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. jln parigi RT 7/1 kelurahan warudoyong kecamatan warudoyong • Total Bantuan • 1 Terpal • Mie instan 3 Karton • Hygiene kit 2 • Penerima Manfaat • 3 KK • WAKTU GIAT • Kamis, 17 juni 2026"
+    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. jln parigi RT 7/1 kelurahan warudoyong kecamatan warudoyong • Total Bantuan • 1 Terpal • Mie instan 3 Karton • Hygiene kit 2 • Penerima Manfaat • 3 KK • WAKTU GIAT • Kamis, 17 juni 2026",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 297,
@@ -1127,14 +1197,15 @@ window.PMI_DATA = [
     "month": "2026-06",
     "title": "RIVER TUBING GTL KADULAWANG",
     "category": "Relawan & Edukasi",
-    "kecamatan": "Cikole",
+    "kecamatan": "Warudoyong",
     "location": "RIVER TUBING GTL KADULAWANG",
-    "lat": -6.91638,
-    "lng": 106.92989,
+    "lat": -6.92039,
+    "lng": 106.90719,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RIVER TUBING GTL KADULAWANG • NAMA KEGIATAN • FAMILY GATHERING DISABILITAS BERSAMA SLB A BUDI NURANI KOTA SUKABUMI • SUMBER ANGGARAN • Kepala Markas & Relawan • WAKTU • Selasa 16 Juni 2026"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RIVER TUBING GTL KADULAWANG • NAMA KEGIATAN • FAMILY GATHERING DISABILITAS BERSAMA SLB A BUDI NURANI KOTA SUKABUMI • SUMBER ANGGARAN • Kepala Markas & Relawan • WAKTU • Selasa 16 Juni 2026",
+    "kelurahan": "Sukakarya"
   },
   {
     "id": 298,
@@ -1145,12 +1216,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "SLB A BUDI NURANI KOTA SUKABUMI",
-    "lat": -6.93426,
-    "lng": 106.90905,
+    "lat": -6.9287,
+    "lng": 106.90594,
     "liters": 3500,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SLB A BUDI NURANI KOTA SUKABUMI • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK SLB A BUDI NURANI KOTA SUKABUMI (TIDAK ADA AIR SEKITAR 3 PEKAN) • WAKTU • Selasa / 16 juni 2026 • Pukul 13.30 - 15.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SLB A BUDI NURANI KOTA SUKABUMI • NAMA KEGIATAN • DISTRIBUSI AIR BERSIH UNTUK SLB A BUDI NURANI KOTA SUKABUMI (TIDAK ADA AIR SEKITAR 3 PEKAN) • WAKTU • Selasa / 16 juni 2026 • Pukul 13.30 - 15.00 WIB",
+    "kelurahan": "Sukakarya"
   },
   {
     "id": 296,
@@ -1161,12 +1233,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Plaza Balaikota Sukabumi",
-    "lat": -6.91723,
-    "lng": 106.93759,
+    "lat": -6.92136,
+    "lng": 106.925,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Plaza Balaikota Sukabumi • Gedung DPRD Kota Sukabumi • NAMA KEGIATAN • PENDAMPINGAN TIM PERTOLONGAN PERTAMA PADA AKSI DAMAI ASPIRASI RT/RW KOTA SUKABUMI KEPADA WALIKOTA SUKABUMI • WAKTU • Selasa / 2 Juni 2026"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Plaza Balaikota Sukabumi • Gedung DPRD Kota Sukabumi • NAMA KEGIATAN • PENDAMPINGAN TIM PERTOLONGAN PERTAMA PADA AKSI DAMAI ASPIRASI RT/RW KOTA SUKABUMI KEPADA WALIKOTA SUKABUMI • WAKTU • Selasa / 2 Juni 2026",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 295,
@@ -1177,12 +1250,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Cikole",
     "location": "Lapang Merdeka Kota Sukabumi",
-    "lat": -6.90835,
-    "lng": 106.93974,
+    "lat": -6.92021,
+    "lng": 106.92663,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • PENYEDIAAN TEMPAT WUDHU DALAM PELAKSANAAN HARI RAYA IDUL ADHA 1447 H TINGKAT KOTA SUKABUMI • WAKTU • Kamis / 27 Mei 2026 • Pukul 05.30 - 07.30 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • PENYEDIAAN TEMPAT WUDHU DALAM PELAKSANAAN HARI RAYA IDUL ADHA 1447 H TINGKAT KOTA SUKABUMI • WAKTU • Kamis / 27 Mei 2026 • Pukul 05.30 - 07.30 WIB",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 294,
@@ -1193,12 +1267,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Plaza Balaikota Sukabumi",
-    "lat": -6.91322,
-    "lng": 106.93033,
+    "lat": -6.92077,
+    "lng": 106.92516,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Plaza Balaikota Sukabumi • Mapolresta Sukabumi • NAMA KEGIATAN • APEL PENGAMANAN NOBAR MATCH PERSIB VS PERSIJAP JEPARA • WAKTU • Sabtu / 23 Maret 2026 • Pukul 14.00 - 23.00 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Plaza Balaikota Sukabumi • Mapolresta Sukabumi • NAMA KEGIATAN • APEL PENGAMANAN NOBAR MATCH PERSIB VS PERSIJAP JEPARA • WAKTU • Sabtu / 23 Maret 2026 • Pukul 14.00 - 23.00 WIB • GIAT PMI",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 293,
@@ -1209,12 +1284,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Nobar",
-    "lat": -6.91619,
-    "lng": 106.92976,
+    "lat": -6.91028,
+    "lng": 106.93607,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "Mohon ijin Pak Ketua dan Bpk/Ibu Pengurus , ijin melaporkan hasil kegiatan Rakor di Polres Kota Smi • Rakor dilaksanakan jam 09.00 s. d 11.00 wib di ruang Kasat Reskrim • Pimpinan Rapat Waka Polres Kota Smi, di dampingi Asda 3 Walikota sukabumi"
+    "summary": "Mohon ijin Pak Ketua dan Bpk/Ibu Pengurus , ijin melaporkan hasil kegiatan Rakor di Polres Kota Smi • Rakor dilaksanakan jam 09.00 s. d 11.00 wib di ruang Kasat Reskrim • Pimpinan Rapat Waka Polres Kota Smi, di dampingi Asda 3 Walikota sukabumi",
+    "kelurahan": "Cikole"
   },
   {
     "id": 291,
@@ -1225,12 +1301,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.92662,
-    "lng": 106.91155,
+    "lat": -6.92296,
+    "lng": 106.915,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 19 Mei 2026 pukul 08.00 - 10.30 WIB • GIAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 19 Mei 2026 pukul 08.00 - 10.30 WIB • GIAT",
+    "kelurahan": "Benteng"
   },
   {
     "id": 292,
@@ -1241,12 +1318,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "Wilayah Kec. Citamiang, Kota Sukabumi",
-    "lat": -6.93394,
-    "lng": 106.93431,
+    "lat": -6.93714,
+    "lng": 106.92838,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban Bencana • 1. Atap Rumah Ambruk • 2. Rumah kebakaran • WAKTU • Selasa, 19 Mei 2026 • Pukul 10.00 - 13.00 Wib • Penerima Manfaat 1 • A.n ibu Titin • Alamat"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban Bencana • 1. Atap Rumah Ambruk • 2. Rumah kebakaran • WAKTU • Selasa, 19 Mei 2026 • Pukul 10.00 - 13.00 Wib • Penerima Manfaat 1 • A.n ibu Titin • Alamat",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 290,
@@ -1257,12 +1335,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Lembursitu",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.95791,
-    "lng": 106.90236,
+    "lat": -6.96349,
+    "lng": 106.88777,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban Bencana Rumah Roboh • WAKTU • Senin, 18 Mei 2026 • Pukul 03.00 - Selesai • Penerima Manfaat : 1 kk A.n ibu Wintarsih • Alamat • Kp Baru, Rt 04 Rw 01, Kel Cikundul, Kec Lembursitu"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban Bencana Rumah Roboh • WAKTU • Senin, 18 Mei 2026 • Pukul 03.00 - Selesai • Penerima Manfaat : 1 kk A.n ibu Wintarsih • Alamat • Kp Baru, Rt 04 Rw 01, Kel Cikundul, Kec Lembursitu",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 289,
@@ -1273,12 +1352,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "Wilayah Kec. Citamiang, Kota Sukabumi",
-    "lat": -6.94482,
-    "lng": 106.92516,
+    "lat": -6.93687,
+    "lng": 106.92895,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban Bencana Rumah Kebakaran • WAKTU • Jum'at 15 Mei 2026 • Pukul 09.00 - Selesai • Penerima Manfaat : 1 kk A.n Bapak.Hari Santoso • Alamat • Jl. Pemuda, Gang Hikmat, Rt 03 Rw 02, Kel Citamiang, Ke"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban Bencana Rumah Kebakaran • WAKTU • Jum'at 15 Mei 2026 • Pukul 09.00 - Selesai • Penerima Manfaat : 1 kk A.n Bapak.Hari Santoso • Alamat • Jl. Pemuda, Gang Hikmat, Rt 03 Rw 02, Kel Citamiang, Ke",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 288,
@@ -1289,12 +1369,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.9221,
-    "lng": 106.90919,
+    "lat": -6.92217,
+    "lng": 106.91474,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Rabu , 13 Mei 2026 pukul 08.00 - 10.00 WIB • GIAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Rabu , 13 Mei 2026 pukul 08.00 - 10.00 WIB • GIAT",
+    "kelurahan": "Benteng"
   },
   {
     "id": 287,
@@ -1305,12 +1386,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.93157,
-    "lng": 106.9132,
+    "lat": -6.93288,
+    "lng": 106.92378,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PEMOHON • Bu Juariah PMI Kec Warudoyong • LOKASI PENJEMPUTAN • Kantor Kecamatan Warudoyong • TUJUAN • Dinas Sosial Kota Sukabumi • NAMA KEGIATAN • Pengantaran Orang Terlantar Ke Dinas Sosial • WAKTU • Senin 11 Mei 2026 • Pukul 11.00 - 12.30 WIB"
+    "summary": "PEMOHON • Bu Juariah PMI Kec Warudoyong • LOKASI PENJEMPUTAN • Kantor Kecamatan Warudoyong • TUJUAN • Dinas Sosial Kota Sukabumi • NAMA KEGIATAN • Pengantaran Orang Terlantar Ke Dinas Sosial • WAKTU • Senin 11 Mei 2026 • Pukul 11.00 - 12.30 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 286,
@@ -1321,12 +1403,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.92357,
-    "lng": 106.93123,
+    "lat": -6.91241,
+    "lng": 106.9367,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • PGSD BERKARYA XI Universitas Muhammadiyah Sukabumi • WAKTU • Minggu / 3 Mei2026 • Pukul 09.00 - Selesai • GIAT • Mewakili ketua PMI Kota Sukabumi dalam kegiatan PGSD BERKARTA XI UMMI • Pengurus"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • PGSD BERKARYA XI Universitas Muhammadiyah Sukabumi • WAKTU • Minggu / 3 Mei2026 • Pukul 09.00 - Selesai • GIAT • Mewakili ketua PMI Kota Sukabumi dalam kegiatan PGSD BERKARTA XI UMMI • Pengurus",
+    "kelurahan": "Cikole"
   },
   {
     "id": 285,
@@ -1337,12 +1420,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.92292,
-    "lng": 106.91577,
+    "lat": -6.92329,
+    "lng": 106.91542,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Kunjungan Komunitas Petualang Cilik Sukabumi • WAKTU • Sabtu , 2 mei 2026 pukul 09.00 - 11.00 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Kunjungan Komunitas Petualang Cilik Sukabumi • WAKTU • Sabtu , 2 mei 2026 pukul 09.00 - 11.00 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 283,
@@ -1353,12 +1437,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Baros",
     "location": "Wilayah Kec. Baros, Kota Sukabumi",
-    "lat": -6.95754,
-    "lng": 106.94701,
+    "lat": -6.96052,
+    "lng": 106.94452,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban atap rumah ambruk akibat bangunan sudah lapuk dan terkena hujan terus menerus • WAKTU • Kamis / 30 April 2026 • Pukul 13.00 - Selesai • Penerima Manfaat : 1 kk A.n Cecep Abdurrohman"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban atap rumah ambruk akibat bangunan sudah lapuk dan terkena hujan terus menerus • WAKTU • Kamis / 30 April 2026 • Pukul 13.00 - Selesai • Penerima Manfaat : 1 kk A.n Cecep Abdurrohman",
+    "kelurahan": "Baros"
   },
   {
     "id": 284,
@@ -1369,12 +1454,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92351,
-    "lng": 106.92116,
+    "lat": -6.93309,
+    "lng": 106.92408,
     "liters": 0,
     "kk": 2,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban atap rumah ambruk akibat bangunan sudah lapuk dan terkena hujan terus menerus • WAKTU • Kamis / 30 April 2026 • Pukul 14.00 - Selesai • Penerima Manfaat : 2 kk A.n Cecep Sutisna & Sulaeman"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan untuk Korban atap rumah ambruk akibat bangunan sudah lapuk dan terkena hujan terus menerus • WAKTU • Kamis / 30 April 2026 • Pukul 14.00 - Selesai • Penerima Manfaat : 2 kk A.n Cecep Sutisna & Sulaeman",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 282,
@@ -1385,12 +1471,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93479,
-    "lng": 106.92084,
+    "lat": -6.9335,
+    "lng": 106.92498,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • HALAL BIHALAL PMI PROVINSI JAWA BARAT • WAKTU • Rabu / 29 April 2026 • Pukul 10.00 - Selesai • GIAT • Mewakili ketua PMI Kota Sukabumi dalam kegiatan Halal Bihalal PMI Provinsi Jawa Barat"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • HALAL BIHALAL PMI PROVINSI JAWA BARAT • WAKTU • Rabu / 29 April 2026 • Pukul 10.00 - Selesai • GIAT • Mewakili ketua PMI Kota Sukabumi dalam kegiatan Halal Bihalal PMI Provinsi Jawa Barat",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 281,
@@ -1401,12 +1488,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.93628,
-    "lng": 106.91872,
+    "lat": -6.92219,
+    "lng": 106.91348,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 28 April 2026 pukul 08.00 - 10.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 28 April 2026 pukul 08.00 - 10.00 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 279,
@@ -1417,12 +1505,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "jalan Ciaul pasir RT 05 RW 08, Kelurahan Subangjaya, Kecamatan Cikole",
-    "lat": -6.91506,
-    "lng": 106.9331,
+    "lat": -6.91421,
+    "lng": 106.94918,
     "liters": 0,
     "kk": 2,
     "jiwa": 0,
-    "summary": "Waktu : Rabu, 22 April 2026 • Tempat : jalan Ciaul pasir RT 05 RW 08, Kelurahan Subangjaya, Kecamatan Cikole • Jenis Bencana : Kebakaran disebabkan kosleting listrik • Penerima Manfaat : 2 KK An.Bah jujum dan Pak Ujang • Bantuan Yg diberikan"
+    "summary": "Waktu : Rabu, 22 April 2026 • Tempat : jalan Ciaul pasir RT 05 RW 08, Kelurahan Subangjaya, Kecamatan Cikole • Jenis Bencana : Kebakaran disebabkan kosleting listrik • Penerima Manfaat : 2 KK An.Bah jujum dan Pak Ujang • Bantuan Yg diberikan",
+    "kelurahan": "Subangjaya"
   },
   {
     "id": 280,
@@ -1433,12 +1522,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Citamiang",
     "location": "Babakan bandung, RT 01 RW 03, Kelurahan Nanggeleng, Kecamatan Citamiang",
-    "lat": -6.93495,
-    "lng": 106.93995,
+    "lat": -6.93361,
+    "lng": 106.93739,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "Waktu : Rabu, 22 April 2026 • Pukul : 13.30 Wib • Tempat : Babakan bandung, RT 01 RW 03, Kelurahan Nanggeleng, Kecamatan Citamiang • Jenis Bencana : Rumah ambruk • Penerima Manfaat : 1 KK An.Bapak Kamal • Bantuan Yg diberikan"
+    "summary": "Waktu : Rabu, 22 April 2026 • Pukul : 13.30 Wib • Tempat : Babakan bandung, RT 01 RW 03, Kelurahan Nanggeleng, Kecamatan Citamiang • Jenis Bencana : Rumah ambruk • Penerima Manfaat : 1 KK An.Bapak Kamal • Bantuan Yg diberikan",
+    "kelurahan": "Nanggeleng"
   },
   {
     "id": 278,
@@ -1447,14 +1537,15 @@ window.PMI_DATA = [
     "month": "2026-04",
     "title": "Dengan hormat",
     "category": "Relawan & Edukasi",
-    "kecamatan": "Warudoyong",
+    "kecamatan": "Cikole",
     "location": "Ruang Perpustakaan Kelurahan Cisarua (Titik Kumpul Awal)",
-    "lat": -6.93219,
-    "lng": 106.91338,
+    "lat": -6.91148,
+    "lng": 106.94165,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "Dengan hormat • Dalam rangkaian kegiatan pilot riset open river cam dukungan Palang Merah Amerika dan PMI Pusat, PMI Kota Sukabumi akan melaksanakan kegiatan pemetaan risiko DAS (Daerah Aliran Sungai) Kelurahan • Cisarua , yang dilaksanakan oleh Relawan SIBAT "
+    "summary": "Dengan hormat • Dalam rangkaian kegiatan pilot riset open river cam dukungan Palang Merah Amerika dan PMI Pusat, PMI Kota Sukabumi akan melaksanakan kegiatan pemetaan risiko DAS (Daerah Aliran Sungai) Kelurahan • Cisarua , yang dilaksanakan oleh Relawan SIBAT ",
+    "kelurahan": "Cisarua"
   },
   {
     "id": 277,
@@ -1465,12 +1556,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.93439,
-    "lng": 106.90715,
+    "lat": -6.92645,
+    "lng": 106.91555,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PENJEMPUTAN WARGA KOTA SUKABUMI YANG MENGALAMI KECELAKAAN DI BALI • PEMOHON • Sekretaris Dinas Sosial Kota sukabumi @⁨Lulis⁩ • LOKASI PENJEMPUTAN • Dinsos Provinsi Jawa Barat, Jl. Jend. H. Amir Machmud No.331, Karangmekar, Kec. Cimahi Tengah, Kota Cimahi, Jawa"
+    "summary": "PENJEMPUTAN WARGA KOTA SUKABUMI YANG MENGALAMI KECELAKAAN DI BALI • PEMOHON • Sekretaris Dinas Sosial Kota sukabumi @⁨Lulis⁩ • LOKASI PENJEMPUTAN • Dinsos Provinsi Jawa Barat, Jl. Jend. H. Amir Machmud No.331, Karangmekar, Kec. Cimahi Tengah, Kota Cimahi, Jawa",
+    "kelurahan": "Benteng"
   },
   {
     "id": 276,
@@ -1481,12 +1573,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PAUD FATIMATUHZAHRA jl caringin ngumbang",
-    "lat": -6.92833,
-    "lng": 106.92072,
+    "lat": -6.92387,
+    "lng": 106.91539,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PAUD FATIMATUHZAHRA jl caringin ngumbang • NAMA KEGIATAN • SOSIALISASI SPAB • WAKTU • Rabu, Maret 2026 pukul 09.15 - 10.30 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB • Materi Pertolongan Pertana"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PAUD FATIMATUHZAHRA jl caringin ngumbang • NAMA KEGIATAN • SOSIALISASI SPAB • WAKTU • Rabu, Maret 2026 pukul 09.15 - 10.30 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB • Materi Pertolongan Pertana",
+    "kelurahan": "Benteng"
   },
   {
     "id": 275,
@@ -1497,12 +1590,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Lapang Merdeka Kota Sukabumi",
-    "lat": -6.91087,
-    "lng": 106.92717,
+    "lat": -6.92099,
+    "lng": 106.92583,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI UPACARA HARI JADI KOTA SUKABUMI KE - 112 • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • Upcara Peringatan Hari Jadi Kota Sukabumi Ke - 112 • WAKTU • Rabu / 1 April 2026 • Pukul 07.00 - 10.00 WIB"
+    "summary": "PMI KOTA SUKABUMI UPACARA HARI JADI KOTA SUKABUMI KE - 112 • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • Upcara Peringatan Hari Jadi Kota Sukabumi Ke - 112 • WAKTU • Rabu / 1 April 2026 • Pukul 07.00 - 10.00 WIB",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 272,
@@ -1513,12 +1607,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.92705,
-    "lng": 106.91781,
+    "lat": -6.93187,
+    "lng": 106.92354,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Ibu Juariah Sibat Warudoyong • LOKASI PENJEMPUTAN • Gg Murni Warudoyong • TUJUAN PENGANTARAN • TPU Taman Bahagia Benteng • PENERIMA MANFAAT • 1 jiwa • WAKTU • Senin , 30 Maret 2026 Pukul 08.30 - 09.30 WIB"
+    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Ibu Juariah Sibat Warudoyong • LOKASI PENJEMPUTAN • Gg Murni Warudoyong • TUJUAN PENGANTARAN • TPU Taman Bahagia Benteng • PENERIMA MANFAAT • 1 jiwa • WAKTU • Senin , 30 Maret 2026 Pukul 08.30 - 09.30 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 273,
@@ -1529,12 +1624,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.91971,
-    "lng": 106.93237,
+    "lat": -6.9125,
+    "lng": 106.93699,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PEMOHON • Warga • LOKASI PENJEMPUTAN • Gg Cemara Belakang Benglap • TUJUAN RUJUKAN • RSUD Syamsudin SH • NAMA KEGIATAN • Layanan Ambulans Gratis • WAKTU • Senin 30 Maret 2026 • Pukul 14.00- 15.30 WIB • GIAT PMI • Menjemput dari Rumah ke RSI Assyifa karena Penu"
+    "summary": "PEMOHON • Warga • LOKASI PENJEMPUTAN • Gg Cemara Belakang Benglap • TUJUAN RUJUKAN • RSUD Syamsudin SH • NAMA KEGIATAN • Layanan Ambulans Gratis • WAKTU • Senin 30 Maret 2026 • Pukul 14.00- 15.30 WIB • GIAT PMI • Menjemput dari Rumah ke RSI Assyifa karena Penu",
+    "kelurahan": "Cikole"
   },
   {
     "id": 274,
@@ -1545,12 +1641,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Baros",
     "location": "1. Kp Pangkalan Rt 01/07 kel jayamekar Kec Baros Kota Sukabumi",
-    "lat": -6.95407,
-    "lng": 106.94453,
+    "lat": -6.95813,
+    "lng": 106.92686,
     "liters": 0,
     "kk": 1,
     "jiwa": 4,
-    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. Kp Pangkalan Rt 01/07 kel jayamekar Kec Baros Kota Sukabumi • Total Bantuan • 1 Terpal • Mie instan 1 Karton • Beras 5 kg • 1 paket HK • Penerima Manfaat • 1 KK 4 Jiwa • WAKTU GIAT"
+    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. Kp Pangkalan Rt 01/07 kel jayamekar Kec Baros Kota Sukabumi • Total Bantuan • 1 Terpal • Mie instan 1 Karton • Beras 5 kg • 1 paket HK • Penerima Manfaat • 1 KK 4 Jiwa • WAKTU GIAT",
+    "kelurahan": "Jayamekar"
   },
   {
     "id": 270,
@@ -1561,12 +1658,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Plaza Balaikota Sukabumi",
-    "lat": -6.9175,
-    "lng": 106.93724,
+    "lat": -6.92138,
+    "lng": 106.92765,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Plaza Balaikota Sukabumi • NAMA KEGIATAN • APEL GELAR PASUKAN SIAGA PENGAMANAN MALAM TAKBIR HARI RAYA IDUL FITRI 1447 H TINGKAT KOTA SUKABUMI • WAKTU • Jumat / 20 Maret 2026 • Pukul 16.00 - 17.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Plaza Balaikota Sukabumi • NAMA KEGIATAN • APEL GELAR PASUKAN SIAGA PENGAMANAN MALAM TAKBIR HARI RAYA IDUL FITRI 1447 H TINGKAT KOTA SUKABUMI • WAKTU • Jumat / 20 Maret 2026 • Pukul 16.00 - 17.00 WIB",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 271,
@@ -1577,12 +1675,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Lembursitu",
     "location": "MONEV",
-    "lat": -6.95824,
-    "lng": 106.89993,
+    "lat": -6.96778,
+    "lng": 106.88774,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Monitoring Pengurus PMI Kota ke Posko PMI Kecamatan • WAKTU • Jumat / 20 Maret 2026 • Pukul 16.30 - 18.00 WIB • GIAT • Memastikan Personil di posko • melihat posko pmi kecamatan • TITIK LOKASI MONEV"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Monitoring Pengurus PMI Kota ke Posko PMI Kecamatan • WAKTU • Jumat / 20 Maret 2026 • Pukul 16.30 - 18.00 WIB • GIAT • Memastikan Personil di posko • melihat posko pmi kecamatan • TITIK LOKASI MONEV",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 268,
@@ -1593,12 +1692,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.92495,
-    "lng": 106.91194,
+    "lat": -6.92293,
+    "lng": 106.91631,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • PENYEGARAN MATERI PERTOLONGAN PERTAMA BAGI RELAWAN PMI DALAM PERSIAPAN PELAYANAN PADA SIAGA IDUL FITRI TAHUN 2026 • WAKTU • Senin , 16 Maret 2026 pukul 09.00- 13.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • PENYEGARAN MATERI PERTOLONGAN PERTAMA BAGI RELAWAN PMI DALAM PERSIAPAN PELAYANAN PADA SIAGA IDUL FITRI TAHUN 2026 • WAKTU • Senin , 16 Maret 2026 pukul 09.00- 13.00 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 269,
@@ -1609,12 +1709,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93148,
-    "lng": 106.92311,
+    "lat": -6.93236,
+    "lng": 106.92346,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "OPRASI SIAGA LEBARAN IDUL FITRI TAHUN 2026 • PMI KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin, 16 Maret 2026 • ⏲️ : pukul 08.00 - 21.00 WIB • 📍: Posko utama Gedung Juang Kota Suka"
+    "summary": "OPRASI SIAGA LEBARAN IDUL FITRI TAHUN 2026 • PMI KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin, 16 Maret 2026 • ⏲️ : pukul 08.00 - 21.00 WIB • 📍: Posko utama Gedung Juang Kota Suka",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 267,
@@ -1625,12 +1726,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Cibeureum",
     "location": "1. jln ciandam kp ciandam RT OO3/0O6 kelurahan cibeureum hilir,kecamatan cobeureum",
-    "lat": -6.94567,
-    "lng": 106.95358,
+    "lat": -6.92961,
+    "lng": 106.94695,
     "liters": 0,
     "kk": 1,
     "jiwa": 5,
-    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. jln ciandam kp ciandam RT OO3/0O6 kelurahan cibeureum hilir,kecamatan cobeureum • Total Bantuan • 1 Terpal • Mie instan 1 Karton • Penerima Manfaat • 1 KK 5 Jiwa • WAKTU GIAT • Sabtu, 15 Maret 2026"
+    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. jln ciandam kp ciandam RT OO3/0O6 kelurahan cibeureum hilir,kecamatan cobeureum • Total Bantuan • 1 Terpal • Mie instan 1 Karton • Penerima Manfaat • 1 KK 5 Jiwa • WAKTU GIAT • Sabtu, 15 Maret 2026",
+    "kelurahan": "Cibeureum Hilir"
   },
   {
     "id": 266,
@@ -1641,12 +1743,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93497,
-    "lng": 106.91263,
+    "lat": -6.93095,
+    "lng": 106.92398,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "OPRASI SIAGA LEBARAN IDUL FITRI TAHUN 2026 • PMI KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sebtu, 14 Maret 2026 • ⏲️ : pukul 08.00 - 21.00 WIB • 📍: Posko utama Gedung Juang Kota Suka"
+    "summary": "OPRASI SIAGA LEBARAN IDUL FITRI TAHUN 2026 • PMI KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sebtu, 14 Maret 2026 • ⏲️ : pukul 08.00 - 21.00 WIB • 📍: Posko utama Gedung Juang Kota Suka",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 265,
@@ -1657,12 +1760,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Warudoyong",
     "location": "SLB A BUDI NURANI",
-    "lat": -6.92959,
-    "lng": 106.91714,
+    "lat": -6.92559,
+    "lng": 106.90848,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • SLB A BUDI NURANI • NAMA KEGIATAN • DISTRIBUSI BANTUAN BAGI MASYARAKAT YANG MEMBUTUHKAN (DISABILITAS) • WAKTU • Jumat, 13 Maret 2026 • Pukul 10.00 - 12.15 WIB • GIAT PMI • Memberikan 31 Paket MAkanan Ringan • Ikut dalam penyaluran bantuan program"
+    "summary": "LOKASI GIAT • SLB A BUDI NURANI • NAMA KEGIATAN • DISTRIBUSI BANTUAN BAGI MASYARAKAT YANG MEMBUTUHKAN (DISABILITAS) • WAKTU • Jumat, 13 Maret 2026 • Pukul 10.00 - 12.15 WIB • GIAT PMI • Memberikan 31 Paket MAkanan Ringan • Ikut dalam penyaluran bantuan program",
+    "kelurahan": "Sukakarya"
   },
   {
     "id": 264,
@@ -1671,14 +1775,15 @@ window.PMI_DATA = [
     "month": "2026-03",
     "title": "Terminal KH Ahmad Sanusi Jl Lingkar Selatan",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Cibeureum",
+    "kecamatan": "Baros",
     "location": "Terminal KH Ahmad Sanusi Jl Lingkar Selatan",
-    "lat": -6.94475,
-    "lng": 106.95976,
+    "lat": -6.95259,
+    "lng": 106.92222,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Terminal KH Ahmad Sanusi Jl Lingkar Selatan • NAMA KEGIATAN • APEL GELAR PASUKAN TERPUSAT OPERASI KETUPAT TAHUN 2026 TINGKAT POLRES SUKABUMI KOTA • WAKTU • Kamis / 12 Maret 2026 • Pukul 16.00 - 18.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Terminal KH Ahmad Sanusi Jl Lingkar Selatan • NAMA KEGIATAN • APEL GELAR PASUKAN TERPUSAT OPERASI KETUPAT TAHUN 2026 TINGKAT POLRES SUKABUMI KOTA • WAKTU • Kamis / 12 Maret 2026 • Pukul 16.00 - 18.00 WIB",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 263,
@@ -1689,12 +1794,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.92358,
-    "lng": 106.91481,
+    "lat": -6.92438,
+    "lng": 106.91675,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 10 Maret 2026 pukul 08.30- 10.30 WIB • GIAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 10 Maret 2026 pukul 08.30- 10.30 WIB • GIAT",
+    "kelurahan": "Benteng"
   },
   {
     "id": 262,
@@ -1705,12 +1811,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.91721,
-    "lng": 106.942,
+    "lat": -6.9099,
+    "lng": 106.93783,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PEMOHON • Pa suherman Pengurus PMI Kota sukabumi @⁨Suherman⁩ • LOKASI PENJEMPUTAN • Rumah Keluarga Pasien , Komplek LUK Blok L no 3 , Kel Bakti Jaya , Kec Setu Kota Tangerang selatan • TUJUAN RUJUKAN • RSUD Syamsudin SH • NAMA KEGIATAN"
+    "summary": "PEMOHON • Pa suherman Pengurus PMI Kota sukabumi @⁨Suherman⁩ • LOKASI PENJEMPUTAN • Rumah Keluarga Pasien , Komplek LUK Blok L no 3 , Kel Bakti Jaya , Kec Setu Kota Tangerang selatan • TUJUAN RUJUKAN • RSUD Syamsudin SH • NAMA KEGIATAN",
+    "kelurahan": "Cikole"
   },
   {
     "id": 261,
@@ -1721,12 +1828,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Baros",
     "location": "Jl. Baros, Kp Genteng, Rt 01 Rw 01, Kel.baros, Kec.Baros",
-    "lat": -6.95468,
-    "lng": 106.94131,
+    "lat": -6.96008,
+    "lng": 106.94779,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • Jl. Baros, Kp Genteng, Rt 01 Rw 01, Kel.baros, Kec.Baros • NAMA KEGIATAN • Distribusi Bantuan Logistik untuk korban bencana rumah ambruk akibat Hujan deras disertai angin kencang • WAKTU • Jumat , 6 Maret 2026 pukul 11.00 Wib"
+    "summary": "LOKASI GIAT • Jl. Baros, Kp Genteng, Rt 01 Rw 01, Kel.baros, Kec.Baros • NAMA KEGIATAN • Distribusi Bantuan Logistik untuk korban bencana rumah ambruk akibat Hujan deras disertai angin kencang • WAKTU • Jumat , 6 Maret 2026 pukul 11.00 Wib",
+    "kelurahan": "Baros"
   },
   {
     "id": 260,
@@ -1737,12 +1845,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Baros",
     "location": "Pondok Yatim dan Dhuafa Baitul Hamdi , Baros",
-    "lat": -6.95874,
-    "lng": 106.93814,
+    "lat": -6.96059,
+    "lng": 106.94638,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Pondok Yatim dan Dhuafa Baitul Hamdi , Baros • NAMA KEGIATAN • PESANTREN KILAT PRB • \"Pengurangan Risiko Bencana Berbasis Pesantren\" • WAKTU • Kamis , 5 Maret 2026 pukul 16.00 - Buka Bersama"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Pondok Yatim dan Dhuafa Baitul Hamdi , Baros • NAMA KEGIATAN • PESANTREN KILAT PRB • \"Pengurangan Risiko Bencana Berbasis Pesantren\" • WAKTU • Kamis , 5 Maret 2026 pukul 16.00 - Buka Bersama",
+    "kelurahan": "Baros"
   },
   {
     "id": 259,
@@ -1753,12 +1862,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "1. Rumah bu atih Jl Tegal Wangi 04/02 Kel Sukakarya kec warudoyong",
-    "lat": -6.92483,
-    "lng": 106.91433,
+    "lat": -6.93187,
+    "lng": 106.92326,
     "liters": 0,
     "kk": 2,
     "jiwa": 6,
-    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. Rumah bu atih Jl Tegal Wangi 04/02 Kel Sukakarya kec warudoyong • Total Bantuan • Hyigine Kits 1 Box • Mie instan 1 Karton • beras • Susu kemasan 5 pcs • snack makanan 5 Pcs • uang santunan (PMI Kec Warudoyong)"
+    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. Rumah bu atih Jl Tegal Wangi 04/02 Kel Sukakarya kec warudoyong • Total Bantuan • Hyigine Kits 1 Box • Mie instan 1 Karton • beras • Susu kemasan 5 pcs • snack makanan 5 Pcs • uang santunan (PMI Kec Warudoyong)",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 257,
@@ -1769,12 +1879,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Citamiang",
     "location": "Jl Pelda Suryata RW 4 (rumah Ibu dzubaedah)",
-    "lat": -6.93893,
-    "lng": 106.92356,
+    "lat": -6.94532,
+    "lng": 106.93196,
     "liters": 0,
     "kk": 0,
     "jiwa": 3,
-    "summary": "LOKASI GIAT • Jl Pelda Suryata RW 4 (rumah Ibu dzubaedah) • Jl Lamping Kel gedong panjang 07/05 (Ibu eli Fitriani dan Ibu Anah) • NAMA KEGIATAN • DISTRIBUSI BANTUAN BAGI MASYARAKAT YANG MEMBUTUHKAN (DISABILITAS) • WAKTU • Jumat, 27 Februari 2026"
+    "summary": "LOKASI GIAT • Jl Pelda Suryata RW 4 (rumah Ibu dzubaedah) • Jl Lamping Kel gedong panjang 07/05 (Ibu eli Fitriani dan Ibu Anah) • NAMA KEGIATAN • DISTRIBUSI BANTUAN BAGI MASYARAKAT YANG MEMBUTUHKAN (DISABILITAS) • WAKTU • Jumat, 27 Februari 2026",
+    "kelurahan": "Gedong Panjang"
   },
   {
     "id": 258,
@@ -1785,12 +1896,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "Yayasan Lentera Qolbu Amanah , Sindangsari Lembursitu",
-    "lat": -6.95757,
-    "lng": 106.89845,
+    "lat": -6.95548,
+    "lng": 106.91853,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Yayasan Lentera Qolbu Amanah , Sindangsari Lembursitu • NAMA KEGIATAN • PESANTREN KILAT PRB • \"Pengurangan Risiko Bencana Berbasis Pesantren\" • WAKTU • Jumat, 27 Februari 2026 pukul 16.00 - Buka Bersama"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Yayasan Lentera Qolbu Amanah , Sindangsari Lembursitu • NAMA KEGIATAN • PESANTREN KILAT PRB • \"Pengurangan Risiko Bencana Berbasis Pesantren\" • WAKTU • Jumat, 27 Februari 2026 pukul 16.00 - Buka Bersama",
+    "kelurahan": "Sindangsari"
   },
   {
     "id": 256,
@@ -1801,12 +1913,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "RIVER TUBING GTL KADULAWANG",
-    "lat": -6.92042,
-    "lng": 106.90995,
+    "lat": -6.92393,
+    "lng": 106.91573,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RIVER TUBING GTL KADULAWANG • NAMA KEGIATAN • FAMILY GATHERING DISABILITAS BERSAMA PERTUNI KOTA SUKABUMI • WAKTU • Sabtu 14 Februari 2026 • Pukul 08.00 - 13.00 WIB • GIAT PMI • mendampingi para tuna netra di area permainan"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • RIVER TUBING GTL KADULAWANG • NAMA KEGIATAN • FAMILY GATHERING DISABILITAS BERSAMA PERTUNI KOTA SUKABUMI • WAKTU • Sabtu 14 Februari 2026 • Pukul 08.00 - 13.00 WIB • GIAT PMI • mendampingi para tuna netra di area permainan",
+    "kelurahan": "Benteng"
   },
   {
     "id": 255,
@@ -1817,12 +1930,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Lembursitu",
     "location": "Masjid Al Muslih Buper Cikundul",
-    "lat": -6.96198,
-    "lng": 106.89888,
+    "lat": -6.9705,
+    "lng": 106.91324,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Masjid Al Muslih Buper Cikundul • NAMA KEGIATAN • JUMSIH KEL CIKUNDUL • WAKTU • Jumat 13 Februari 2026 • Pukul 08.00 - 11.15 WIB • GIAT PMI • membantu proses pembersihan area halaman masjid"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Masjid Al Muslih Buper Cikundul • NAMA KEGIATAN • JUMSIH KEL CIKUNDUL • WAKTU • Jumat 13 Februari 2026 • Pukul 08.00 - 11.15 WIB • GIAT PMI • membantu proses pembersihan area halaman masjid",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 254,
@@ -1833,12 +1947,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.93431,
-    "lng": 106.91607,
+    "lat": -6.92153,
+    "lng": 106.91467,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 10 Februari 2026 pukul 08.00 - 10.30 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 10 Februari 2026 pukul 08.00 - 10.30 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 253,
@@ -1849,12 +1964,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "SMKN 2 KOTA SUKABUMI",
-    "lat": -6.9268,
-    "lng": 106.90968,
+    "lat": -6.92185,
+    "lng": 106.91809,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SMKN 2 KOTA SUKABUMI • NAMA KEGIATAN • GEBYAR LOMBA PALANG MERAH REMAJA SMKN 2 KOTA SUKABUMI • WAKTU • Minggu / 8 Februari 2026 Pukul 08.00 - 19.30 • GIAT • Sambutan Pembuka Kegiatan • Monitoring kegiatan Perlombaan"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • SMKN 2 KOTA SUKABUMI • NAMA KEGIATAN • GEBYAR LOMBA PALANG MERAH REMAJA SMKN 2 KOTA SUKABUMI • WAKTU • Minggu / 8 Februari 2026 Pukul 08.00 - 19.30 • GIAT • Sambutan Pembuka Kegiatan • Monitoring kegiatan Perlombaan",
+    "kelurahan": "Benteng"
   },
   {
     "id": 252,
@@ -1865,12 +1981,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.92854,
-    "lng": 106.9189,
+    "lat": -6.92476,
+    "lng": 106.91569,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Kunjungan Belajar RA Al-Junaediyah • WAKTU • Kamis , 5 Februari 2026 pukul 09.00 - 10.45 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • Kunjungan Belajar RA Al-Junaediyah • WAKTU • Kamis , 5 Februari 2026 pukul 09.00 - 10.45 WIB • GIAT • penyampaian materi PHBS • Penyampaian Materi SPAB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 251,
@@ -1881,12 +1998,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.93345,
-    "lng": 106.91148,
+    "lat": -6.92483,
+    "lng": 106.91431,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 3 Februari 2026 pukul 08.00 - 10.30 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 3 Februari 2026 pukul 08.00 - 10.30 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 250,
@@ -1897,12 +2015,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Baros",
     "location": "Sekolah IT Al Huda Baros",
-    "lat": -6.95529,
-    "lng": 106.94182,
+    "lat": -6.96461,
+    "lng": 106.94109,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Sekolah IT Al Huda Baros • NAMA KEGIATAN • Pertamuan dan Pengajian Bulanan Persatuan Tunanetra Indonesia (Pertuni) dan PMI Kota Sukabumi • WAKTU • Minggu, 1 Pebruari 2026 • Peserta • 1. 60 Anggota Pertuni Kota Sukabumi"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Sekolah IT Al Huda Baros • NAMA KEGIATAN • Pertamuan dan Pengajian Bulanan Persatuan Tunanetra Indonesia (Pertuni) dan PMI Kota Sukabumi • WAKTU • Minggu, 1 Pebruari 2026 • Peserta • 1. 60 Anggota Pertuni Kota Sukabumi",
+    "kelurahan": "Baros"
   },
   {
     "id": 249,
@@ -1913,12 +2032,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Baros",
     "location": "Jalur Lingkar selatan Kel Sudajaya Hilir Kec Baros Kota sukabumi",
-    "lat": -6.95329,
-    "lng": 106.93793,
+    "lat": -6.95641,
+    "lng": 106.92354,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUMBER INFORMASI • WA Group • KRONOLOGI KEJADIAN • Masih dalam penyusunan Laporan Damkar • LOKASI GIAT • Jalur Lingkar selatan Kel Sudajaya Hilir Kec Baros Kota sukabumi • NAMA KEGIATAN • RESPON KEBAKARAN RM PARANTINA JALUR LINGKAR SELATAN"
+    "summary": "SUMBER INFORMASI • WA Group • KRONOLOGI KEJADIAN • Masih dalam penyusunan Laporan Damkar • LOKASI GIAT • Jalur Lingkar selatan Kel Sudajaya Hilir Kec Baros Kota sukabumi • NAMA KEGIATAN • RESPON KEBAKARAN RM PARANTINA JALUR LINGKAR SELATAN",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 248,
@@ -1929,12 +2049,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Gor Suryakencana Kota Sukabumi",
-    "lat": -6.92585,
-    "lng": 106.90648,
+    "lat": -6.92437,
+    "lng": 106.91619,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gor Suryakencana Kota Sukabumi • NAMA KEGIATAN : FUTSAL NATION • WAKTU • Senin 26 Januari 2026 (09.40 - 18.30 WIB) • Update Pukul : 19.57 WIB • GIAT PMI • Pendampingan tim PP \"Futsal Nation\""
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gor Suryakencana Kota Sukabumi • NAMA KEGIATAN : FUTSAL NATION • WAKTU • Senin 26 Januari 2026 (09.40 - 18.30 WIB) • Update Pukul : 19.57 WIB • GIAT PMI • Pendampingan tim PP \"Futsal Nation\"",
+    "kelurahan": "Benteng"
   },
   {
     "id": 247,
@@ -1945,12 +2066,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Jl KH Ahmad Sanusi RT 01/01 Kel. Sukakarya Kec. Warudoyong",
-    "lat": -6.92216,
-    "lng": 106.91041,
+    "lat": -6.93229,
+    "lng": 106.92377,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUMBER INFORMASI • Pusdalops BPBD • KRONOLOGI KEJADIAN • konsleting listrik yang mengenai bahan bahan material rongsokan yang menyebabkan api besar • Dampak Material Rongsokan • Proses pemadaman sedikit memakan waktu karrna ada bahan Oli"
+    "summary": "SUMBER INFORMASI • Pusdalops BPBD • KRONOLOGI KEJADIAN • konsleting listrik yang mengenai bahan bahan material rongsokan yang menyebabkan api besar • Dampak Material Rongsokan • Proses pemadaman sedikit memakan waktu karrna ada bahan Oli",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 245,
@@ -1961,12 +2083,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Jl KH Ahmad Sanusi RT 03/05 Kel Sukakarya Kec Warudoyong",
-    "lat": -6.92715,
-    "lng": 106.9108,
+    "lat": -6.93265,
+    "lng": 106.92349,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUMBER INFORMASI • wa grup • KRONOLOGI KEJADIAN • kondisi bangunan yang sudah lama berada di atas sungai , dan cuaca kota sukabumi di pekan ini , sehingga pondasi tergerus mengakibatkan bangunan ambruk menimpa pangkalan ojek dan kios di depan nya , juga aliran"
+    "summary": "SUMBER INFORMASI • wa grup • KRONOLOGI KEJADIAN • kondisi bangunan yang sudah lama berada di atas sungai , dan cuaca kota sukabumi di pekan ini , sehingga pondasi tergerus mengakibatkan bangunan ambruk menimpa pangkalan ojek dan kios di depan nya , juga aliran",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 246,
@@ -1977,12 +2100,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Gunungpuyuh",
     "location": "Jl Babakan Garung RT 01/06 Kel. karang tengah Kec. Gunungpuyuh",
-    "lat": -6.92337,
-    "lng": 106.91105,
+    "lat": -6.89818,
+    "lng": 106.91124,
     "liters": 0,
     "kk": 1,
     "jiwa": 4,
-    "summary": "SUMBER INFORMASI • satgas BPBD • KRONOLOGI KEJADIAN • curah hujan yang tinggi disertai dengan angin yang kencang mengakibatkan tanah longsor dan pohon bambu tumbang yang menutup akses jalan warga • Dampak rumah tertimpa pohon bambu 1KK 4 Jiwa"
+    "summary": "SUMBER INFORMASI • satgas BPBD • KRONOLOGI KEJADIAN • curah hujan yang tinggi disertai dengan angin yang kencang mengakibatkan tanah longsor dan pohon bambu tumbang yang menutup akses jalan warga • Dampak rumah tertimpa pohon bambu 1KK 4 Jiwa",
+    "kelurahan": "Karang Tengah"
   },
   {
     "id": 243,
@@ -1993,12 +2117,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Gor Suryakencana Kota Sukabumi",
-    "lat": -6.92194,
-    "lng": 106.91977,
+    "lat": -6.92504,
+    "lng": 106.91528,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gor Suryakencana Kota Sukabumi • NAMA KEGIATAN : FUTSAL NATION • WAKTU • Rabu, 21 Januari 2026 (08.00 - 18.00 WIB) • Update Pukul : 18.15 WIB • GIAT PMI • Pendampingan tim PP \"Futsal Nation\""
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gor Suryakencana Kota Sukabumi • NAMA KEGIATAN : FUTSAL NATION • WAKTU • Rabu, 21 Januari 2026 (08.00 - 18.00 WIB) • Update Pukul : 18.15 WIB • GIAT PMI • Pendampingan tim PP \"Futsal Nation\"",
+    "kelurahan": "Benteng"
   },
   {
     "id": 244,
@@ -2009,12 +2134,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Gor Suryakencana Kota Sukabumi",
-    "lat": -6.93678,
-    "lng": 106.91752,
+    "lat": -6.92372,
+    "lng": 106.9156,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gor Suryakencana Kota Sukabumi • NAMA KEGIATAN : FUTSAL NATION • WAKTU • Kamis, 21 Januari 2026 (08.45 - 17.35 WIB) • Update Pukul : 17.37 WIB • GIAT PMI • Pendampingan tim PP \"Futsal Nation\""
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gor Suryakencana Kota Sukabumi • NAMA KEGIATAN : FUTSAL NATION • WAKTU • Kamis, 21 Januari 2026 (08.45 - 17.35 WIB) • Update Pukul : 17.37 WIB • GIAT PMI • Pendampingan tim PP \"Futsal Nation\"",
+    "kelurahan": "Benteng"
   },
   {
     "id": 242,
@@ -2025,12 +2151,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.92465,
-    "lng": 106.90914,
+    "lat": -6.92095,
+    "lng": 106.91437,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 20 Januari 2026 pukul 08.00 - 10.00 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 20 Januari 2026 pukul 08.00 - 10.00 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 241,
@@ -2041,12 +2168,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Lapang Merdeka Kota Sukabumi",
-    "lat": -6.9236,
-    "lng": 106.93028,
+    "lat": -6.92104,
+    "lng": 106.9271,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN : PENDAMPINGAN TIM PP (ECOLEAD) • WAKTU : Minggu, 18 Januari 206 • GIAT PMI • Siaga Pendampingan peserta Ecolead, Pertolongan Pertama dan Ambulans"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN : PENDAMPINGAN TIM PP (ECOLEAD) • WAKTU : Minggu, 18 Januari 206 • GIAT PMI • Siaga Pendampingan peserta Ecolead, Pertolongan Pertama dan Ambulans",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 240,
@@ -2057,12 +2185,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Camp Grand Yustik",
-    "lat": -6.92614,
-    "lng": 106.90393,
+    "lat": -6.92389,
+    "lng": 106.91546,
     "liters": 0,
     "kk": 0,
     "jiwa": 65,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Camp Grand Yustik • NAMA KEGIATAN • Pendampingan Medis dan Donatur Kegiatan Nuur Camp 2026 • WAKTU • 16- 18 Januari 2026 • GIAT • Donasi Paket Makanan 65 peserta • ⁠Pendampingan Medis • PENERIMA MANFAAT"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Camp Grand Yustik • NAMA KEGIATAN • Pendampingan Medis dan Donatur Kegiatan Nuur Camp 2026 • WAKTU • 16- 18 Januari 2026 • GIAT • Donasi Paket Makanan 65 peserta • ⁠Pendampingan Medis • PENERIMA MANFAAT",
+    "kelurahan": "Benteng"
   },
   {
     "id": 239,
@@ -2073,12 +2202,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.93433,
-    "lng": 106.90722,
+    "lat": -6.92395,
+    "lng": 106.91612,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 13 Januari 2026 pukul 09.00 - 11.15 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 13 Januari 2026 pukul 09.00 - 11.15 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 236,
@@ -2089,12 +2219,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Baros",
     "location": "PENJEMPUTAN",
-    "lat": -6.94976,
-    "lng": 106.93264,
+    "lat": -6.96454,
+    "lng": 106.94217,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PEMOHON • Warga (Kang Aep) Kp Balandong Via telpon Whatssap • LOKASI PENJEMPUTAN • Rumah Pasien di Jalan Widyakrama Balandong • TUJUAN RUJUKAN • Puskesmas Baros • NAMA KEGIATAN • Layanan Ambulans Rujukan (Persalinan Pembukaan 2)"
+    "summary": "PEMOHON • Warga (Kang Aep) Kp Balandong Via telpon Whatssap • LOKASI PENJEMPUTAN • Rumah Pasien di Jalan Widyakrama Balandong • TUJUAN RUJUKAN • Puskesmas Baros • NAMA KEGIATAN • Layanan Ambulans Rujukan (Persalinan Pembukaan 2)",
+    "kelurahan": "Baros"
   },
   {
     "id": 237,
@@ -2105,12 +2236,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Citamiang",
     "location": "1. Kp sirnagalih RT 5/2 Kel Cikondang kec Citamiang (Rumah bapak sukirman) atap belakang r",
-    "lat": -6.93906,
-    "lng": 106.93789,
+    "lat": -6.93939,
+    "lng": 106.92423,
     "liters": 0,
     "kk": 3,
     "jiwa": 8,
-    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. Kp sirnagalih RT 5/2 Kel Cikondang kec Citamiang (Rumah bapak sukirman) atap belakang rumah ambruk • 2. Kp cikondang depan SD Cipanas RT 3 / 2 Kel Cikondang Kec Citamiang (rumah ibu mawiah) atap rumah ambruk"
+    "summary": "PMI KOTA SUKABUMI • Lokasi Kegiatan • 1. Kp sirnagalih RT 5/2 Kel Cikondang kec Citamiang (Rumah bapak sukirman) atap belakang rumah ambruk • 2. Kp cikondang depan SD Cipanas RT 3 / 2 Kel Cikondang Kec Citamiang (rumah ibu mawiah) atap rumah ambruk",
+    "kelurahan": "Cikondang"
   },
   {
     "id": 238,
@@ -2119,14 +2251,15 @@ window.PMI_DATA = [
     "month": "2026-01",
     "title": "PENJEMPUTAN JENAZAH",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Baros",
     "location": "PENJEMPUTAN",
-    "lat": -6.9124,
-    "lng": 106.93023,
+    "lat": -6.96151,
+    "lng": 106.94446,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Kang Ario Adik teh nurul • LOKASI PENJEMPUTAN • Instalasi jenazah RSUD Syamsudin SH • TUJUAN PENGANTARAN • Kp Cipejeuh jl raya baros KM 4 • PENERIMA MANFAAT • 1 jiwa • WAKTU • Selasa , 6 Januari 2026 Pukul 23.00 - 00.00 W"
+    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Kang Ario Adik teh nurul • LOKASI PENJEMPUTAN • Instalasi jenazah RSUD Syamsudin SH • TUJUAN PENGANTARAN • Kp Cipejeuh jl raya baros KM 4 • PENERIMA MANFAAT • 1 jiwa • WAKTU • Selasa , 6 Januari 2026 Pukul 23.00 - 00.00 W",
+    "kelurahan": "Baros"
   },
   {
     "id": 234,
@@ -2137,12 +2270,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Area Balaikota Sukabumi",
-    "lat": -6.91215,
-    "lng": 106.94204,
+    "lat": -6.9217,
+    "lng": 106.92686,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Area Balaikota Sukabumi • NAMA KEGIATAN • APEL SIAGA Natal 2025 dan Tahun Baru 2026 Tingkat Kota Sukabumi • WAKTU • Rabu / 31 Desember 2025 • Pukul 15.45 - 16.30 WIB • GIAT PMI • Siaga Pendampingan peserta upacara, Pertolongan"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Area Balaikota Sukabumi • NAMA KEGIATAN • APEL SIAGA Natal 2025 dan Tahun Baru 2026 Tingkat Kota Sukabumi • WAKTU • Rabu / 31 Desember 2025 • Pukul 15.45 - 16.30 WIB • GIAT PMI • Siaga Pendampingan peserta upacara, Pertolongan",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 235,
@@ -2158,7 +2292,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • PASD Jatinangor (Gudang WASH Jatinangor) • NAMA KEGIATAN • WAKTU • 31 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • Pembuatan rangka filtrasi 5 unit"
+    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • PASD Jatinangor (Gudang WASH Jatinangor) • NAMA KEGIATAN • WAKTU • 31 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • Pembuatan rangka filtrasi 5 unit",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 232,
@@ -2174,7 +2309,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • PASD Jatinangor (Gudang WASH Jatinangor) • NAMA KEGIATAN • WAKTU • 30 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • Pemberangkatan dari Markas PMI Kota Sukabumi 17.0"
+    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • PASD Jatinangor (Gudang WASH Jatinangor) • NAMA KEGIATAN • WAKTU • 30 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • Pemberangkatan dari Markas PMI Kota Sukabumi 17.0",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 233,
@@ -2185,12 +2321,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93501,
-    "lng": 106.91511,
+    "lat": -6.9314,
+    "lng": 106.9242,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Selasa, 30 Desember 2025 • ⏲️ : Shift 1 pukul 08.00 - 20.00 WIB"
+    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Selasa, 30 Desember 2025 • ⏲️ : Shift 1 pukul 08.00 - 20.00 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 231,
@@ -2201,12 +2338,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "Jl Babakan Bandung RT 3/4 Kel Nanggeleng Kec Citamiang (Longsor)",
-    "lat": -6.9317,
-    "lng": 106.92957,
+    "lat": -6.93426,
+    "lng": 106.93692,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUMBER INFORMASI • Grup Tanggap Bencana • Petugas BPBD Kota Sukabumi • KRONOLOGI KEJADIAN • Hujan dengan intensitas lebat di wilayah kota sukabumi sejak siang hingga sepanjang sore mengakibatkan beberapa kejadian seperti longsor , rumah roboh , banjir dll"
+    "summary": "SUMBER INFORMASI • Grup Tanggap Bencana • Petugas BPBD Kota Sukabumi • KRONOLOGI KEJADIAN • Hujan dengan intensitas lebat di wilayah kota sukabumi sejak siang hingga sepanjang sore mengakibatkan beberapa kejadian seperti longsor , rumah roboh , banjir dll",
+    "kelurahan": "Nanggeleng"
   },
   {
     "id": 229,
@@ -2217,12 +2355,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92501,
-    "lng": 106.91216,
+    "lat": -6.93372,
+    "lng": 106.92429,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu, 28 Desember 2025 • ⏲️ : Shift 1 pukul 08.00 - 20.00 WIB"
+    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu, 28 Desember 2025 • ⏲️ : Shift 1 pukul 08.00 - 20.00 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 230,
@@ -2233,12 +2372,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Ciaul Kaler RT 4/17 kel Cisarua kec cikole",
-    "lat": -6.91959,
-    "lng": 106.92969,
+    "lat": -6.91437,
+    "lng": 106.94071,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SUMBER INFORMASI • Grup Tanggap Bencana • LOKASI • Ciaul Kaler RT 4/17 kel Cisarua kec cikole • WAKTU • Jumat, 26 Desember 2025 Pukul 19.30 - 20.30 WIB • KRONOLOGIS KEJADIAN • Hujan dengan intensitas lebat di beberapa "
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SUMBER INFORMASI • Grup Tanggap Bencana • LOKASI • Ciaul Kaler RT 4/17 kel Cisarua kec cikole • WAKTU • Jumat, 26 Desember 2025 Pukul 19.30 - 20.30 WIB • KRONOLOGIS KEJADIAN • Hujan dengan intensitas lebat di beberapa ",
+    "kelurahan": "Cisarua"
   },
   {
     "id": 228,
@@ -2249,12 +2389,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "Jl. Tipar Gg. Arjuna RT 02/02 Kel. Tipar Kec. Citamiang Kota Sukabumi",
-    "lat": -6.93668,
-    "lng": 106.92788,
+    "lat": -6.93403,
+    "lng": 106.93054,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI PENEMUAN MAYAT • SUMBER INFORMASI • Pihak Pos Kepolisian Digedung Juang Menghubungi PMI terkait Penemuan Mayat dan BPBD Kota Sukabumi • LOKASI • Jl. Tipar Gg. Arjuna RT 02/02 Kel. Tipar Kec. Citamiang Kota Sukabumi"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI PENEMUAN MAYAT • SUMBER INFORMASI • Pihak Pos Kepolisian Digedung Juang Menghubungi PMI terkait Penemuan Mayat dan BPBD Kota Sukabumi • LOKASI • Jl. Tipar Gg. Arjuna RT 02/02 Kel. Tipar Kec. Citamiang Kota Sukabumi",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 227,
@@ -2265,12 +2406,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92658,
-    "lng": 106.91012,
+    "lat": -6.93439,
+    "lng": 106.92398,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : kamis, 25 Desember 2025 • ⏲️ : Shift 1 pukul 08.00 - 20.00 WIB"
+    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : kamis, 25 Desember 2025 • ⏲️ : Shift 1 pukul 08.00 - 20.00 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 226,
@@ -2281,12 +2423,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93093,
-    "lng": 106.91647,
+    "lat": -6.93466,
+    "lng": 106.92481,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Selasa, 23 Desember 2025 • ⏲️ : Shift 2 Pukul 20.00 - 08.00 WIB"
+    "summary": "SIAGA OPERASI LILIN LODAYA NATARU TAHUN 2025 TINGKAT KOTA SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Selasa, 23 Desember 2025 • ⏲️ : Shift 2 Pukul 20.00 - 08.00 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 224,
@@ -2302,7 +2445,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • Markas Pusat ke pelabuhan Tanjung Priuk • NAMA KEGIATAN • WAKTU • 06 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • 06.00 - 10.20 Drop Logistic ke Kapal"
+    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • Markas Pusat ke pelabuhan Tanjung Priuk • NAMA KEGIATAN • WAKTU • 06 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • 06.00 - 10.20 Drop Logistic ke Kapal",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 225,
@@ -2318,7 +2462,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • Biro IM Markas Pusat PMI • NAMA KEGIATAN • WAKTU • 06 Desember 2025 pukul 11.23 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • menyiapkan router jaringan"
+    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • Biro IM Markas Pusat PMI • NAMA KEGIATAN • WAKTU • 06 Desember 2025 pukul 11.23 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • menyiapkan router jaringan",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 222,
@@ -2334,7 +2479,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • Markas Pusat • NAMA KEGIATAN • WAKTU • 05 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • 08.00 Sarapan menuju Markas Pusat • 11.10 Pembagian Surat Perjalanan dinas da"
+    "summary": "DUKUNGAN PERSONIL PMI KOTA SUKABUMI UNTUK RESPON TDB SUMATERA DAN ACEH • LOKASI GIAT • Markas Pusat • NAMA KEGIATAN • WAKTU • 05 Desember 2025 • KEGIATAN PERSONIL PMI KOTA SUKABUMI • 08.00 Sarapan menuju Markas Pusat • 11.10 Pembagian Surat Perjalanan dinas da",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 223,
@@ -2343,14 +2489,15 @@ window.PMI_DATA = [
     "month": "2025-12",
     "title": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Warudoyong",
+    "kecamatan": "Cikole",
     "location": "Jl Arif Rahman Hakim No 51 (depan dishub)",
-    "lat": -6.92955,
-    "lng": 106.91284,
+    "lat": -6.91226,
+    "lng": 106.93159,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • rt 5/9 Kel Selabatu Kec Cikole 10 Rumah Terendam • Gg cibuntu samping hotel bounty • NAMA KEGIATAN • RESPON KEJADIAN BENCANA BANJIR SAAT HUJAN DENGAN INTENSITAS LEBAT DI WILAYAH KOTA SUKABUMI • WAKTU • Jumat / 5 Desember 2025"
+    "summary": "LOKASI GIAT • rt 5/9 Kel Selabatu Kec Cikole 10 Rumah Terendam • Gg cibuntu samping hotel bounty • NAMA KEGIATAN • RESPON KEJADIAN BENCANA BANJIR SAAT HUJAN DENGAN INTENSITAS LEBAT DI WILAYAH KOTA SUKABUMI • WAKTU • Jumat / 5 Desember 2025",
+    "kelurahan": "Selabatu"
   },
   {
     "id": 221,
@@ -2359,14 +2506,15 @@ window.PMI_DATA = [
     "month": "2025-12",
     "title": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Lembursitu",
+    "kecamatan": "Baros",
     "location": "Depan Perum Purnawira Asri Kel Cipanengah",
-    "lat": -6.96298,
-    "lng": 106.9022,
+    "lat": -6.9564,
+    "lng": 106.92339,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • Depan Perum Purnawira Asri Kel Cipanengah • Kawasan Agro Wisata Cikundul • Kp Lembur Cukang Kel Cipanengah • Kp Bojong Loa Kel Situ Mekar • Kp Pangkalan RW 7 Kel Sudajaya Hilir • NAMA KEGIATAN • RESPON KEJADIAN BENCANA BANJIR SAAT HUJAN DENGAN IN"
+    "summary": "LOKASI GIAT • Depan Perum Purnawira Asri Kel Cipanengah • Kawasan Agro Wisata Cikundul • Kp Lembur Cukang Kel Cipanengah • Kp Bojong Loa Kel Situ Mekar • Kp Pangkalan RW 7 Kel Sudajaya Hilir • NAMA KEGIATAN • RESPON KEJADIAN BENCANA BANJIR SAAT HUJAN DENGAN IN",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 220,
@@ -2377,12 +2525,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "MARKAS PMI KOTA SUKABUMI",
-    "lat": -6.93346,
-    "lng": 106.91819,
+    "lat": -6.9253,
+    "lng": 106.91623,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 2 Desember 2025 pukul 09.00 - 11.15 WIB"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • MARKAS PMI KOTA SUKABUMI • NAMA KEGIATAN • SOSIALISASI SPAB DALAM RANGKA KERJASAMA PMI KOTA SUKABUMI DENGAN HIMPAUDI KOTA SUKABUMI • WAKTU • Selasa , 2 Desember 2025 pukul 09.00 - 11.15 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 219,
@@ -2393,12 +2542,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.91357,
-    "lng": 106.93698,
+    "lat": -6.91298,
+    "lng": 106.94057,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Teh yuna pegawai dishub • LOKASI PENJEMPUTAN • Perum Griya Sukabumi Ciaul Pasir • TUJUAN PENGANTARAN • Gg bhuma ngaweng • PENERIMA MANFAAT • 1 jiwa • WAKTU • 30 November 2025 • 1. Dinar Mochamad"
+    "summary": "PMI KOTA SUKABUMI • PEMOHON/PENELPON • Teh yuna pegawai dishub • LOKASI PENJEMPUTAN • Perum Griya Sukabumi Ciaul Pasir • TUJUAN PENGANTARAN • Gg bhuma ngaweng • PENERIMA MANFAAT • 1 jiwa • WAKTU • 30 November 2025 • 1. Dinar Mochamad",
+    "kelurahan": "Cisarua"
   },
   {
     "id": 218,
@@ -2407,14 +2557,15 @@ window.PMI_DATA = [
     "month": "2025-11",
     "title": "KAMPUS IPB KOTA SUKABUMI",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Gunungpuyuh",
+    "kecamatan": "Cibeureum",
     "location": "KAMPUS IPB KOTA SUKABUMI",
-    "lat": -6.91529,
-    "lng": 106.91234,
+    "lat": -6.93452,
+    "lng": 106.95638,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • KAMPUS IPB KOTA SUKABUMI • NAMA KEGIATAN : SVARAPHORIA SV IPB • WAKTU • Sabtu, 29 November 2025 • Update Pukul : 21.35 WIB • GIAT PMI • Pendampingan Medis SVARAPHORIA SV IPB • Pengarah : Pengurus PMI kota Sukabumi"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • KAMPUS IPB KOTA SUKABUMI • NAMA KEGIATAN : SVARAPHORIA SV IPB • WAKTU • Sabtu, 29 November 2025 • Update Pukul : 21.35 WIB • GIAT PMI • Pendampingan Medis SVARAPHORIA SV IPB • Pengarah : Pengurus PMI kota Sukabumi",
+    "kelurahan": "Babakan"
   },
   {
     "id": 215,
@@ -2425,12 +2576,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "kp benteng RT 08 RW 02 Kel Benteng Kec Warudoyong",
-    "lat": -6.92099,
-    "lng": 106.90773,
+    "lat": -6.93268,
+    "lng": 106.92356,
     "liters": 0,
     "kk": 3,
     "jiwa": 8,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SUMBER INFORMASI • via telepon whatsapp dari pengurus pmi kec warudoyong bapak acus dan anggota ksr kang lukman • LOKASI • kp benteng RT 08 RW 02 Kel Benteng Kec Warudoyong • WAKTU"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SUMBER INFORMASI • via telepon whatsapp dari pengurus pmi kec warudoyong bapak acus dan anggota ksr kang lukman • LOKASI • kp benteng RT 08 RW 02 Kel Benteng Kec Warudoyong • WAKTU",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 216,
@@ -2441,12 +2593,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92088,
-    "lng": 106.90786,
+    "lat": -6.9323,
+    "lng": 106.9227,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Logistik Untuk Korban Bencana • 1. Bencana Rumah Kebakaran • ( Kp. Benteng Tengah gang mesjid, Rt 08, RW 02, Kelurahan Benteng , Kec Warudoyong ) • Jenis Bantuan • Hyigine Kits 2 Paket"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Logistik Untuk Korban Bencana • 1. Bencana Rumah Kebakaran • ( Kp. Benteng Tengah gang mesjid, Rt 08, RW 02, Kelurahan Benteng , Kec Warudoyong ) • Jenis Bantuan • Hyigine Kits 2 Paket",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 217,
@@ -2457,12 +2610,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.9137,
-    "lng": 106.93656,
+    "lat": -6.92282,
+    "lng": 106.93452,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Logistik Untuk Korban Bencana • 1. Bencana Rumah Ambruk/Roboh ( RT 07,RW 01, Kel Kebonjati, Kec Cikole • Jenis Bantuan • Hyigine Kits 2 Paket • Penerima Manfaat • 1 KK a.n Bu Dewi"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Logistik Untuk Korban Bencana • 1. Bencana Rumah Ambruk/Roboh ( RT 07,RW 01, Kel Kebonjati, Kec Cikole • Jenis Bantuan • Hyigine Kits 2 Paket • Penerima Manfaat • 1 KK a.n Bu Dewi",
+    "kelurahan": "Kebonjati"
   },
   {
     "id": 213,
@@ -2473,12 +2627,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "BUPERTA CIKUNDUL KOTA SUKABUMI",
-    "lat": -6.96618,
-    "lng": 106.91304,
+    "lat": -6.96645,
+    "lng": 106.91234,
     "liters": 30000,
     "kk": 0,
     "jiwa": 400,
-    "summary": "PMI KOTA SUKABUMI SUPLY AIR BERSIH UNTUK KEGIATAN RAIMUNA CABANG KWARCAB PRAMUKA KOTA SUKABUMI • LOKASI • BUPERTA CIKUNDUL KOTA SUKABUMI • JUMLAH LITER AIR • 30.000 liter • PENERIMA MANFAAT • 400 Jiwa • WAKTU • jumat - minggu / 21 - 23 November 2025"
+    "summary": "PMI KOTA SUKABUMI SUPLY AIR BERSIH UNTUK KEGIATAN RAIMUNA CABANG KWARCAB PRAMUKA KOTA SUKABUMI • LOKASI • BUPERTA CIKUNDUL KOTA SUKABUMI • JUMLAH LITER AIR • 30.000 liter • PENERIMA MANFAAT • 400 Jiwa • WAKTU • jumat - minggu / 21 - 23 November 2025",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 214,
@@ -2489,12 +2644,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Lembursitu",
     "location": "BUPERTA CIKUNDUL",
-    "lat": -6.96364,
-    "lng": 106.91428,
+    "lat": -6.97138,
+    "lng": 106.91103,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • BUPERTA CIKUNDUL • DINAS KESEHATAN KOTA SUKABUMI • NAMA KEGIATAN • Raimuna Cabang Tingkat Kota Sukabumi • PPNI Run Tingkat Provinsi Jawa Barat • WAKTU • raimuna cabang 21 - 23 november 2025 / jumat - minggu"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • BUPERTA CIKUNDUL • DINAS KESEHATAN KOTA SUKABUMI • NAMA KEGIATAN • Raimuna Cabang Tingkat Kota Sukabumi • PPNI Run Tingkat Provinsi Jawa Barat • WAKTU • raimuna cabang 21 - 23 november 2025 / jumat - minggu",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 212,
@@ -2505,12 +2661,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "BUPERTA CIKUNDUL KOTA SUKABUMI",
-    "lat": -6.96322,
-    "lng": 106.90641,
+    "lat": -6.97288,
+    "lng": 106.91548,
     "liters": 10000,
     "kk": 0,
     "jiwa": 150,
-    "summary": "PMI KOTA SUKABUMI SUPLY AIR BERSIH UNTUK KEGIATAN KARANG PAMITRAN KWARCAB PRAMUKA KOTA SUKABUMI • LOKASI • BUPERTA CIKUNDUL KOTA SUKABUMI • JUMLAH LITER AIR • 10.000 liter • PENERIMA MANFAAT • 150 Jiwa • WAKTU • jumat - minggu / 7 - 9 November 2025"
+    "summary": "PMI KOTA SUKABUMI SUPLY AIR BERSIH UNTUK KEGIATAN KARANG PAMITRAN KWARCAB PRAMUKA KOTA SUKABUMI • LOKASI • BUPERTA CIKUNDUL KOTA SUKABUMI • JUMLAH LITER AIR • 10.000 liter • PENERIMA MANFAAT • 150 Jiwa • WAKTU • jumat - minggu / 7 - 9 November 2025",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 211,
@@ -2521,12 +2678,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "JL Mesjid Alun Alun Kota Sukabumi",
-    "lat": -6.9276,
-    "lng": 106.91163,
+    "lat": -6.9236,
+    "lng": 106.91557,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • JL Mesjid Alun Alun Kota Sukabumi • NAMA KEGIATAN • APEL SIAGA BENCANA TINGKAT WILAYAH HUKUM POLRES SUKABUMI KOTA • WAKTU • Selasa / 4 November 2025 • Pukul 07.00 - 10.00 WIB • GIAT PMI • Siaga Pendampingan peserta upacara, Pe"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • JL Mesjid Alun Alun Kota Sukabumi • NAMA KEGIATAN • APEL SIAGA BENCANA TINGKAT WILAYAH HUKUM POLRES SUKABUMI KOTA • WAKTU • Selasa / 4 November 2025 • Pukul 07.00 - 10.00 WIB • GIAT PMI • Siaga Pendampingan peserta upacara, Pe",
+    "kelurahan": "Benteng"
   },
   {
     "id": 210,
@@ -2537,12 +2695,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Citamiang",
     "location": "Taman Cikondang",
-    "lat": -6.93159,
-    "lng": 106.92742,
+    "lat": -6.94032,
+    "lng": 106.92459,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Taman Cikondang • NAMA KEGIATAN : Jalan Santai Bulan Bakti Karang Taruna • WAKTU • Ahad, 02 November 2025 • Update Pukul : 14:26 WIB • GIAT PMI • Stand by ambulans • Siaga tim pertolongan pertama"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Taman Cikondang • NAMA KEGIATAN : Jalan Santai Bulan Bakti Karang Taruna • WAKTU • Ahad, 02 November 2025 • Update Pukul : 14:26 WIB • GIAT PMI • Stand by ambulans • Siaga tim pertolongan pertama",
+    "kelurahan": "Cikondang"
   },
   {
     "id": 209,
@@ -2553,12 +2712,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.92373,
-    "lng": 106.93369,
+    "lat": -6.91226,
+    "lng": 106.93644,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • PEMOHON • Teh Nafa • LOKASI PENJEMPUTAN • Rumah Pasien di Jalur Lingkar Selatan Samping Glass House • NAMA KEGIATAN • Layanan Ambulans Rujukan • WAKTU • 30 Oktober 2025 • Update Pukul : 13.30 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • PEMOHON • Teh Nafa • LOKASI PENJEMPUTAN • Rumah Pasien di Jalur Lingkar Selatan Samping Glass House • NAMA KEGIATAN • Layanan Ambulans Rujukan • WAKTU • 30 Oktober 2025 • Update Pukul : 13.30 WIB • GIAT PMI",
+    "kelurahan": "Cikole"
   },
   {
     "id": 208,
@@ -2569,12 +2729,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PLAZA BALAIKOTA SUKABUMI",
-    "lat": -6.9093,
-    "lng": 106.92806,
+    "lat": -6.92109,
+    "lng": 106.92661,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PLAZA BALAIKOTA SUKABUMI • NAMA KEGIATAN • UPACARA HARI SANTRI TINGKAT KOTA SUKABUMI • WAKTU • 22 Oktober 2025 (07.00 - 10.00 WIB) • Update Pukul : 11.29WIB • GIAT PMI • Siaga Pendampingan peserta upacara, Pertolongan Pertama "
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • PLAZA BALAIKOTA SUKABUMI • NAMA KEGIATAN • UPACARA HARI SANTRI TINGKAT KOTA SUKABUMI • WAKTU • 22 Oktober 2025 (07.00 - 10.00 WIB) • Update Pukul : 11.29WIB • GIAT PMI • Siaga Pendampingan peserta upacara, Pertolongan Pertama ",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 207,
@@ -2585,12 +2746,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Toko Alfamart Jl RA Kosasih Sebelum Gang Samsi",
-    "lat": -6.93276,
-    "lng": 106.914,
+    "lat": -6.92369,
+    "lng": 106.91617,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SUMBER INFORMASI • Grup tanggap.bencana kota sukabumi • Staf PMI Kang wawan • LOKASI • Toko Alfamart Jl RA Kosasih Sebelum Gang Samsi • WAKTU • Selasa, 21 Oktober 2025 Pukul 18.00 - 19.00 WIB"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SUMBER INFORMASI • Grup tanggap.bencana kota sukabumi • Staf PMI Kang wawan • LOKASI • Toko Alfamart Jl RA Kosasih Sebelum Gang Samsi • WAKTU • Selasa, 21 Oktober 2025 Pukul 18.00 - 19.00 WIB",
+    "kelurahan": "Benteng"
   },
   {
     "id": 206,
@@ -2599,14 +2761,15 @@ window.PMI_DATA = [
     "month": "2025-10",
     "title": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Cikole",
+    "kecamatan": "Cibeureum",
     "location": "MAPOLRESTA SUKABUMI",
-    "lat": -6.91839,
-    "lng": 106.93637,
+    "lat": -6.93465,
+    "lng": 106.95458,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • MAPOLRESTA SUKABUMI • BALAIKOTA SUKABUMI • KP BABAKAN JAWA RW 18 KEL CISARUA KEC CIKOLE • PERUM PERANA BLOK C7 NO 11 KEL CISARUA KEC CIKOLE • NAMA KEGIATAN • PENDAMPINGAN TIM PERTOLONGAN PERTAMA AKSI UNJUK RASA ULAMA"
+    "summary": "LOKASI GIAT • MAPOLRESTA SUKABUMI • BALAIKOTA SUKABUMI • KP BABAKAN JAWA RW 18 KEL CISARUA KEC CIKOLE • PERUM PERANA BLOK C7 NO 11 KEL CISARUA KEC CIKOLE • NAMA KEGIATAN • PENDAMPINGAN TIM PERTOLONGAN PERTAMA AKSI UNJUK RASA ULAMA",
+    "kelurahan": "Babakan"
   },
   {
     "id": 205,
@@ -2617,12 +2780,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "depan kampus BSI",
-    "lat": -6.93691,
-    "lng": 106.91944,
+    "lat": -6.92396,
+    "lng": 106.91504,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI : depan kampus BSI • NAMA KEGIATAN :pertolongan pertama pada laka lantas di depan kampus BSI • WAKTU • 13 Oktober 2025 • Update Pukul : 18.53 • GIAT PMI • rujukan atas laka lantas di depan kampus BSI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI : depan kampus BSI • NAMA KEGIATAN :pertolongan pertama pada laka lantas di depan kampus BSI • WAKTU • 13 Oktober 2025 • Update Pukul : 18.53 • GIAT PMI • rujukan atas laka lantas di depan kampus BSI",
+    "kelurahan": "Benteng"
   },
   {
     "id": 204,
@@ -2633,12 +2797,13 @@ window.PMI_DATA = [
     "category": "Fogging & Lingkungan",
     "kecamatan": "Warudoyong",
     "location": "gd juang kota sukabumi",
-    "lat": -6.92614,
-    "lng": 106.9158,
+    "lat": -6.9242,
+    "lng": 106.91247,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • gd juang kota sukabumi • Jl suryakencana • jl ir h juanda • jl re martadinata • NAMA KEGIATAN • WORLD CLEAN UP DAY DI SUKABUMI • WAKTU • Jumat / 10 Oktober 2025 • Pukul : 07.00 s/d selesai WIB • GIAT PMI • longmarch aksi bersih"
+    "summary": "LOKASI GIAT • gd juang kota sukabumi • Jl suryakencana • jl ir h juanda • jl re martadinata • NAMA KEGIATAN • WORLD CLEAN UP DAY DI SUKABUMI • WAKTU • Jumat / 10 Oktober 2025 • Pukul : 07.00 s/d selesai WIB • GIAT PMI • longmarch aksi bersih",
+    "kelurahan": "Benteng"
   },
   {
     "id": 203,
@@ -2649,12 +2814,13 @@ window.PMI_DATA = [
     "category": "Fogging & Lingkungan",
     "kecamatan": "Lembursitu",
     "location": "gd dprd kota sukabumi",
-    "lat": -6.95356,
-    "lng": 106.91254,
+    "lat": -6.96225,
+    "lng": 106.88029,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • gd dprd kota sukabumi • Jl siliwangi • jl a yani • jl ir h juanda • NAMA KEGIATAN • WORLD CLEAN UP DAY DI SUKABUMI • WAKTU • Minggu / 28 September 2025 • Pukul : 07.00 - 13.00 WIB • GIAT PMI • siaga tim pertololongan pertama"
+    "summary": "LOKASI GIAT • gd dprd kota sukabumi • Jl siliwangi • jl a yani • jl ir h juanda • NAMA KEGIATAN • WORLD CLEAN UP DAY DI SUKABUMI • WAKTU • Minggu / 28 September 2025 • Pukul : 07.00 - 13.00 WIB • GIAT PMI • siaga tim pertololongan pertama",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 202,
@@ -2665,12 +2831,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Pondok pesantren Hayatan Thayyibah",
-    "lat": -6.92791,
-    "lng": 106.91704,
+    "lat": -6.92509,
+    "lng": 106.91817,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Pondok pesantren Hayatan Thayyibah • NAMA KEGIATAN : Expresso SLTP/SLTA Hayatan Thayyibah • WAKTU • Sabtu - minggu 18 - 19 september dan 23 - 28 September 2025 (09.00 WIB - 18.00 WIB) • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Pondok pesantren Hayatan Thayyibah • NAMA KEGIATAN : Expresso SLTP/SLTA Hayatan Thayyibah • WAKTU • Sabtu - minggu 18 - 19 september dan 23 - 28 September 2025 (09.00 WIB - 18.00 WIB) • GIAT PMI",
+    "kelurahan": "Benteng"
   },
   {
     "id": 201,
@@ -2681,12 +2848,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Ruang Rapat Dinas Perhubungan Kota Sukabumi",
-    "lat": -6.92173,
-    "lng": 106.91527,
+    "lat": -6.92347,
+    "lng": 106.91263,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Ruang Rapat Dinas Perhubungan Kota Sukabumi • NAMA KEGIATAN • Rapat Persiapan HARHUBNAS tahun 2025 • WAKTU • Kamis / 4 September 2025 pukul 09.00 s/d Selesai • Hasil Pembahasan • Puncak Kegiatan HARHUBNAS Tingkat Kota Sukabumi"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Ruang Rapat Dinas Perhubungan Kota Sukabumi • NAMA KEGIATAN • Rapat Persiapan HARHUBNAS tahun 2025 • WAKTU • Kamis / 4 September 2025 pukul 09.00 s/d Selesai • Hasil Pembahasan • Puncak Kegiatan HARHUBNAS Tingkat Kota Sukabumi",
+    "kelurahan": "Benteng"
   },
   {
     "id": 200,
@@ -2697,12 +2865,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "MAPOLRESTA SUKABUMI",
-    "lat": -6.90687,
-    "lng": 106.93529,
+    "lat": -6.92067,
+    "lng": 106.92677,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "LOKASI GIAT • MAPOLRESTA SUKABUMI • BALAIKOTA SUKABUMI • GEDUNG DPRD KOTA SUKABUMI • LAPANG MERDEKA • TUGU ADIPURA • NAMA KEGIATAN • PENDAMPINGAN TIM PERTOLONGAN PERTAMA AKSI UNJUK RASA MASYARAKAT KOTA SUKABUMI • WAKTU • Senin / 1 September 2025"
+    "summary": "LOKASI GIAT • MAPOLRESTA SUKABUMI • BALAIKOTA SUKABUMI • GEDUNG DPRD KOTA SUKABUMI • LAPANG MERDEKA • TUGU ADIPURA • NAMA KEGIATAN • PENDAMPINGAN TIM PERTOLONGAN PERTAMA AKSI UNJUK RASA MASYARAKAT KOTA SUKABUMI • WAKTU • Senin / 1 September 2025",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 199,
@@ -2713,12 +2882,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.91522,
-    "lng": 106.93441,
+    "lat": -6.91101,
+    "lng": 106.93823,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA EVENT KONSER MUSIK BERSUARIA GAUNG MERAH • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat 20 Desember 2024 • ⏲️ : Pukul 13.00 s/d 23.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA EVENT KONSER MUSIK BERSUARIA GAUNG MERAH • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat 20 Desember 2024 • ⏲️ : Pukul 13.00 s/d 23.00",
+    "kelurahan": "Cikole"
   },
   {
     "id": 198,
@@ -2734,7 +2904,8 @@ window.PMI_DATA = [
     "liters": 10000,
     "kk": 290,
     "jiwa": 878,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Pengungsian Pergerakan tanah Desa Lembursawah Kecamatan Pabuaran Kabupaten Sukabumi • JUMLAH LITER AIR • 10.000 Liter • JUMLAH PERJALANAN • 1 Trip • PENERIMA MANFAAT • /+ 290 KK (Pengungsian Pergerakan Tanah Lapang Bola Depan Kanto"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Pengungsian Pergerakan tanah Desa Lembursawah Kecamatan Pabuaran Kabupaten Sukabumi • JUMLAH LITER AIR • 10.000 Liter • JUMLAH PERJALANAN • 1 Trip • PENERIMA MANFAAT • /+ 290 KK (Pengungsian Pergerakan Tanah Lapang Bola Depan Kanto",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 197,
@@ -2745,12 +2916,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92674,
-    "lng": 106.91605,
+    "lat": -6.9328,
+    "lng": 106.92353,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Monitoring kegiatan pilkada 2024 • PERSONIL • Dinar Mochamad • Dadan • nur iman • WAKTU KEGIATAN • Rabu , 27 November 2024 pukul 10.00 s/d 11.30 WIB • HASIL KEGIATAN • PMI kota Sukabumi memberikan masukan dan himbauan untuk kesia"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Monitoring kegiatan pilkada 2024 • PERSONIL • Dinar Mochamad • Dadan • nur iman • WAKTU KEGIATAN • Rabu , 27 November 2024 pukul 10.00 s/d 11.30 WIB • HASIL KEGIATAN • PMI kota Sukabumi memberikan masukan dan himbauan untuk kesia",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 196,
@@ -2761,12 +2933,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Melalui virtual zoom meeting",
-    "lat": -6.92908,
-    "lng": 106.92327,
+    "lat": -6.92449,
+    "lng": 106.9152,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PERTEMUAN DAN PEMBENTUKAN KOORDINATOR FOREL PMI PROVINSI JAWA BARAT • TEMPAT KEGIATAN • Melalui virtual zoom meeting • Peserta • 27 forel PMI kab/kota se PMI provinsi Jawa Barat • WAKTU KEGIATAN"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PERTEMUAN DAN PEMBENTUKAN KOORDINATOR FOREL PMI PROVINSI JAWA BARAT • TEMPAT KEGIATAN • Melalui virtual zoom meeting • Peserta • 27 forel PMI kab/kota se PMI provinsi Jawa Barat • WAKTU KEGIATAN",
+    "kelurahan": "Benteng"
   },
   {
     "id": 195,
@@ -2777,12 +2950,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "KEJADIAN",
-    "lat": -6.9303,
-    "lng": 106.91322,
+    "lat": -6.92454,
+    "lng": 106.91728,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • LAKA TUNGGAL BUS HIBA PUTRA TERBALIK • Sumber informasi • grup sibat SE kota Sukabumi • grup baseline survey • LOKASI KEJADIAN • jalur lingkar selatan tempat putar arahan depan pabrik sosis porto"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • LAKA TUNGGAL BUS HIBA PUTRA TERBALIK • Sumber informasi • grup sibat SE kota Sukabumi • grup baseline survey • LOKASI KEJADIAN • jalur lingkar selatan tempat putar arahan depan pabrik sosis porto",
+    "kelurahan": "Benteng"
   },
   {
     "id": 193,
@@ -2793,12 +2967,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "KEJADIAN",
-    "lat": -6.91697,
-    "lng": 106.93168,
+    "lat": -6.91193,
+    "lng": 106.93591,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • Orang jatuh & Kejang-kejang • Sumber informasi • indra gunawan (anggota KSR PMI Kota Sukabumi) • LOKASI KEJADIAN • Depan Gerbang SMP Negeri 2bKota Sukabumi • JUMLAH KORBAN • 1 Orang Remaja"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • Orang jatuh & Kejang-kejang • Sumber informasi • indra gunawan (anggota KSR PMI Kota Sukabumi) • LOKASI KEJADIAN • Depan Gerbang SMP Negeri 2bKota Sukabumi • JUMLAH KORBAN • 1 Orang Remaja",
+    "kelurahan": "Cikole"
   },
   {
     "id": 194,
@@ -2807,14 +2982,15 @@ window.PMI_DATA = [
     "month": "2024-11",
     "title": "Distribusi Bantuan akibat cuaca ekstrem",
     "category": "Relawan & Edukasi",
-    "kecamatan": "Baros",
+    "kecamatan": "Lembursitu",
     "location": "1. Kelurahan Baros RT 4/12 jl zamrud",
-    "lat": -6.95146,
-    "lng": 106.94598,
+    "lat": -6.97341,
+    "lng": 106.9167,
     "liters": 0,
     "kk": 3,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan akibat cuaca ekstrem • TEMPAT KEGIATAN • 1. Kelurahan Baros RT 4/12 jl zamrud • 2. Kantor Kelurahan Cikundul • Penerima Manfaat • Masyarakat terdampak bencana angin puting beliung"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan akibat cuaca ekstrem • TEMPAT KEGIATAN • 1. Kelurahan Baros RT 4/12 jl zamrud • 2. Kantor Kelurahan Cikundul • Penerima Manfaat • Masyarakat terdampak bencana angin puting beliung",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 192,
@@ -2825,12 +3001,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "KEJADIAN",
-    "lat": -6.92875,
-    "lng": 106.9038,
+    "lat": -6.9264,
+    "lng": 106.91702,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • TANGGUL JEBOL MENYEBABKAN AIR MASUK KE SMKN 1 KOTA SMI • Sumber informasi • grup tanggap bencana • grup PB PMI • LOKASI KEJADIAN • Area bengkel bawah smkn 1 kota Sukabumi • WAKTU GIAT"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • TANGGUL JEBOL MENYEBABKAN AIR MASUK KE SMKN 1 KOTA SMI • Sumber informasi • grup tanggap bencana • grup PB PMI • LOKASI KEJADIAN • Area bengkel bawah smkn 1 kota Sukabumi • WAKTU GIAT",
+    "kelurahan": "Benteng"
   },
   {
     "id": 191,
@@ -2841,12 +3018,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "PENYUSURAN",
-    "lat": -6.92445,
-    "lng": 106.94125,
+    "lat": -6.91306,
+    "lng": 106.93674,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SUSUR SUNGAI DAN ASSESSMENT LANGKAH PENCEGAHAN BANJIR • LOKASI PENYUSURAN • Start sungai Cileles - finish sungai cisuda • WAKTU GIAT • Senin , 18 November 2024 pukul : 07.30 - 13.00 WIB • GIAT PMI • Assessment terhadap hal yang menyebabkan terjadi nya penghamb"
+    "summary": "SUSUR SUNGAI DAN ASSESSMENT LANGKAH PENCEGAHAN BANJIR • LOKASI PENYUSURAN • Start sungai Cileles - finish sungai cisuda • WAKTU GIAT • Senin , 18 November 2024 pukul : 07.30 - 13.00 WIB • GIAT PMI • Assessment terhadap hal yang menyebabkan terjadi nya penghamb",
+    "kelurahan": "Cikole"
   },
   {
     "id": 190,
@@ -2855,14 +3033,15 @@ window.PMI_DATA = [
     "month": "2024-11",
     "title": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Cikole",
+    "kecamatan": "Citamiang",
     "location": "KEJADIAN",
-    "lat": -6.92084,
-    "lng": 106.92351,
+    "lat": -6.93043,
+    "lng": 106.93793,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KMM ORANG TENGGELAM • Sumber informasi • Warga Lokal melalui WhatsApp • LOKASI KEJADIAN • Kp. Cijangkar, RT 05 RW 09 Kel. Nanggeleng Kec. Citamiang Kota Sukabumi • JUMLAH KORBAN • 1 Orang Balita"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KMM ORANG TENGGELAM • Sumber informasi • Warga Lokal melalui WhatsApp • LOKASI KEJADIAN • Kp. Cijangkar, RT 05 RW 09 Kel. Nanggeleng Kec. Citamiang Kota Sukabumi • JUMLAH KORBAN • 1 Orang Balita",
+    "kelurahan": "Nanggeleng"
   },
   {
     "id": 189,
@@ -2873,12 +3052,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cibeureum",
     "location": "1. Kantor kelurahan cibeureum hilir kec.Cibeureum",
-    "lat": -6.94468,
-    "lng": 106.9597,
+    "lat": -6.92998,
+    "lng": 106.94517,
     "liters": 0,
     "kk": 5,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Terpal Untuk Korban Bencana Angin puting beliung • TEMPAT KEGIATAN • 1. Kantor kelurahan cibeureum hilir kec.Cibeureum • Penerima Manfaat • Masyarakat terdampak bencana angin puting beliung"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Terpal Untuk Korban Bencana Angin puting beliung • TEMPAT KEGIATAN • 1. Kantor kelurahan cibeureum hilir kec.Cibeureum • Penerima Manfaat • Masyarakat terdampak bencana angin puting beliung",
+    "kelurahan": "Cibeureum Hilir"
   },
   {
     "id": 187,
@@ -2889,12 +3069,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "1. Wilayah RT 07 RW 04, Kelurahan Benteng Kec Warudoyong",
-    "lat": -6.93515,
-    "lng": 106.9135,
+    "lat": -6.93312,
+    "lng": 106.92381,
     "liters": 0,
     "kk": 12,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Korban Bencana Banjir • TEMPAT KEGIATAN • 1. Wilayah RT 07 RW 04, Kelurahan Benteng Kec Warudoyong • Penerima Manfaat • Masyarakat terdampak Banjir • WAKTU GIAT • Kamis, 12 November 2024"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Korban Bencana Banjir • TEMPAT KEGIATAN • 1. Wilayah RT 07 RW 04, Kelurahan Benteng Kec Warudoyong • Penerima Manfaat • Masyarakat terdampak Banjir • WAKTU GIAT • Kamis, 12 November 2024",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 188,
@@ -2905,12 +3086,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "KEJADIAN",
-    "lat": -6.95429,
-    "lng": 106.90704,
+    "lat": -6.96217,
+    "lng": 106.88517,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KMM ORANG TENGGELAM • Sumber informasi • grup tanggap bencana • grup PB PMI • LOKASI KEJADIAN • Kp pasar saptu 4/18 Kel lembursitu kecamatan lembursitu • JUMLAH KORBAN • an Aas 72 tahun"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KMM ORANG TENGGELAM • Sumber informasi • grup tanggap bencana • grup PB PMI • LOKASI KEJADIAN • Kp pasar saptu 4/18 Kel lembursitu kecamatan lembursitu • JUMLAH KORBAN • an Aas 72 tahun",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 186,
@@ -2921,12 +3103,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "1. Kantor Kelurahan gedong panjang kecamatan Citamiang",
-    "lat": -6.93811,
-    "lng": 106.93055,
+    "lat": -6.94489,
+    "lng": 106.93199,
     "liters": 0,
     "kk": 15,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Korban Bencana Banjir dan angin puting beliung • TEMPAT KEGIATAN • 1. Kantor Kelurahan gedong panjang kecamatan Citamiang • Penerima Manfaat • Masyarakat terdampak angin puting beliung dan banjir"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Korban Bencana Banjir dan angin puting beliung • TEMPAT KEGIATAN • 1. Kantor Kelurahan gedong panjang kecamatan Citamiang • Penerima Manfaat • Masyarakat terdampak angin puting beliung dan banjir",
+    "kelurahan": "Gedong Panjang"
   },
   {
     "id": 185,
@@ -2937,12 +3120,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "1. Kantor Kelurahan Tipar, Kec Citamiang",
-    "lat": -6.93627,
-    "lng": 106.93258,
+    "lat": -6.93637,
+    "lng": 106.929,
     "liters": 0,
     "kk": 25,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Korban Bencana Banjir • TEMPAT KEGIATAN • 1. Kantor Kelurahan Tipar, Kec Citamiang • 2. Kantor Kelurahan Cikole, Kec Cikole • 3. Jl Ra Kosasih, Kel cisarua Kec Cikole"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Korban Bencana Banjir • TEMPAT KEGIATAN • 1. Kantor Kelurahan Tipar, Kec Citamiang • 2. Kantor Kelurahan Cikole, Kec Cikole • 3. Jl Ra Kosasih, Kel cisarua Kec Cikole",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 184,
@@ -2953,12 +3137,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Oproom pemerintah daerah kota Sukabumi",
-    "lat": -6.9212,
-    "lng": 106.91632,
+    "lat": -6.9247,
+    "lng": 106.91556,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • RAKOR KEBENCANAAN TINGKAT KOTA SUKABUMI • PENDAMPING • Staf divisi SDM dan layanan markas PMI kota Sukabumi • TEMPAT KEGIATAN • Oproom pemerintah daerah kota Sukabumi • WAKTU KEGIATAN • Senin / 11 November 2024"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • RAKOR KEBENCANAAN TINGKAT KOTA SUKABUMI • PENDAMPING • Staf divisi SDM dan layanan markas PMI kota Sukabumi • TEMPAT KEGIATAN • Oproom pemerintah daerah kota Sukabumi • WAKTU KEGIATAN • Senin / 11 November 2024",
+    "kelurahan": "Benteng"
   },
   {
     "id": 183,
@@ -2967,14 +3152,15 @@ window.PMI_DATA = [
     "month": "2024-11",
     "title": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Cikole",
+    "kecamatan": "Gunungpuyuh",
     "location": "KEJADIAN",
-    "lat": -6.91703,
-    "lng": 106.9314,
+    "lat": -6.91494,
+    "lng": 106.9176,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA HUJAN DAN ANGIN • Sumber informasi • grup tanggap bencana • LOKASI KEJADIAN • RT 3/7 Kel karamat kecamatan Gunung puyuh • RT 3/4 kelurahan Cikole kec Cikole • RT 2/7 Kel Cikole kec Cikole"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA HUJAN DAN ANGIN • Sumber informasi • grup tanggap bencana • LOKASI KEJADIAN • RT 3/7 Kel karamat kecamatan Gunung puyuh • RT 3/4 kelurahan Cikole kec Cikole • RT 2/7 Kel Cikole kec Cikole",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 182,
@@ -2985,12 +3171,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "KEJADIAN",
-    "lat": -6.93092,
-    "lng": 106.93204,
+    "lat": -6.93449,
+    "lng": 106.93507,
     "liters": 0,
     "kk": 8,
     "jiwa": 16,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA CUACA EKSTREM • Sumber informasi • orang kecamatan • anggota ksr • staff markas • LOKASI KEJADIAN • kp.Tipar kelurahan Tipar Kec.Citamiang • Babakan bandung cijangkar RT 03 RW 10 kelurahan nanggeleng k"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA CUACA EKSTREM • Sumber informasi • orang kecamatan • anggota ksr • staff markas • LOKASI KEJADIAN • kp.Tipar kelurahan Tipar Kec.Citamiang • Babakan bandung cijangkar RT 03 RW 10 kelurahan nanggeleng k",
+    "kelurahan": "Nanggeleng"
   },
   {
     "id": 181,
@@ -3001,12 +3188,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "KEJADIAN YANG DI RESPON OLEH PMI",
-    "lat": -6.94223,
-    "lng": 106.93021,
+    "lat": -6.94114,
+    "lng": 106.92381,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA CUACA EKSTREM • Sumber informasi • Grup sibat sekota Sukabumi • grup tanggap bencana • LOKASI KEJADIAN YANG DI RESPON OLEH PMI • Kp Cikondang Kel Cikondang kec Citamiang"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA CUACA EKSTREM • Sumber informasi • Grup sibat sekota Sukabumi • grup tanggap bencana • LOKASI KEJADIAN YANG DI RESPON OLEH PMI • Kp Cikondang Kel Cikondang kec Citamiang",
+    "kelurahan": "Cikondang"
   },
   {
     "id": 180,
@@ -3015,14 +3203,15 @@ window.PMI_DATA = [
     "month": "2024-11",
     "title": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Cikole",
+    "kecamatan": "Lembursitu",
     "location": "KEJADIAN",
-    "lat": -6.92127,
-    "lng": 106.93757,
+    "lat": -6.96878,
+    "lng": 106.91712,
     "liters": 0,
     "kk": 2,
     "jiwa": 5,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA CUACA EKSTREM • Sumber informasi • Grup sibat sekota Sukabumi • grup tanggap bencana • grup sibat kelurahan cikundull • LOKASI KEJADIAN • jl Selabintana no 20 Kel Cikole kec Cikole"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA CUACA EKSTREM • Sumber informasi • Grup sibat sekota Sukabumi • grup tanggap bencana • grup sibat kelurahan cikundull • LOKASI KEJADIAN • jl Selabintana no 20 Kel Cikole kec Cikole",
+    "kelurahan": "Cikundul"
   },
   {
     "id": 179,
@@ -3033,12 +3222,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "KEJADIAN",
-    "lat": -6.95867,
-    "lng": 106.90198,
+    "lat": -6.96564,
+    "lng": 106.88664,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA ANGIN KENCANG • Penelpon : pa fawzy pengurus PMI melalui ketua bidang PB @⁨Haji Imron Dishub⁩ • LOKASI KEJADIAN • Kp Tegal panjang Kel Cikundul kecamatan lembursitu kota Sukabumi"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • ASSESSMENT PASCA ANGIN KENCANG • Penelpon : pa fawzy pengurus PMI melalui ketua bidang PB @⁨Haji Imron Dishub⁩ • LOKASI KEJADIAN • Kp Tegal panjang Kel Cikundul kecamatan lembursitu kota Sukabumi",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 177,
@@ -3049,12 +3239,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Plaza Balaikota Sukabumi",
-    "lat": -6.91347,
-    "lng": 106.93743,
+    "lat": -6.92021,
+    "lng": 106.92659,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI SUMPAH PEMUDA TAHUN 2024 TINGKAT KOTA SUKABUMI • TEMPAT KEGIATAN • Plaza Balaikota Sukabumi • WAKTU GIAT • Senin / 28 Oktober 2024 • PERSONIL 8 orang • Pengurus • Staf • Dinar Mochamad"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI SUMPAH PEMUDA TAHUN 2024 TINGKAT KOTA SUKABUMI • TEMPAT KEGIATAN • Plaza Balaikota Sukabumi • WAKTU GIAT • Senin / 28 Oktober 2024 • PERSONIL 8 orang • Pengurus • Staf • Dinar Mochamad",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 178,
@@ -3063,14 +3254,15 @@ window.PMI_DATA = [
     "month": "2024-10",
     "title": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Cikole",
+    "kecamatan": "Cibeureum",
     "location": "KEJADIAN",
-    "lat": -6.91543,
-    "lng": 106.93472,
+    "lat": -6.93727,
+    "lng": 106.95486,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • RESCUE ULAR DI PEMUKIMAN • Penelpon : Bu Desi pengurus PMI kota Sukabumi • LOKASI KEJADIAN • Kp Babakan Baros RT 02/05 Kel Baros • WAKTU GIAT • Senin 28 Oktober 2024 • Update pukul : 21.51 WIB"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • RESCUE ULAR DI PEMUKIMAN • Penelpon : Bu Desi pengurus PMI kota Sukabumi • LOKASI KEJADIAN • Kp Babakan Baros RT 02/05 Kel Baros • WAKTU GIAT • Senin 28 Oktober 2024 • Update pukul : 21.51 WIB",
+    "kelurahan": "Babakan"
   },
   {
     "id": 176,
@@ -3081,12 +3273,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Citamiang",
     "location": "PENJEMPUTAN",
-    "lat": -6.933,
-    "lng": 106.92479,
+    "lat": -6.93944,
+    "lng": 106.93194,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl balandong Kel gedong panjang kec Citamiang • PEMOHON/PENELEPON • Ibu Lizzy • TEMPAT RUJUKAN • RS PRIMAYA • NAMA • USIA • +- 62 tahun • WAKTU • Jumat , 18 Oktober 2024"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl balandong Kel gedong panjang kec Citamiang • PEMOHON/PENELEPON • Ibu Lizzy • TEMPAT RUJUKAN • RS PRIMAYA • NAMA • USIA • +- 62 tahun • WAKTU • Jumat , 18 Oktober 2024",
+    "kelurahan": "Gedong Panjang"
   },
   {
     "id": 175,
@@ -3102,7 +3295,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "Ketua PMI kota Sukabumi • Staf program • Relawan sibat • Kegiatan hari Senin tanggal 7 oktober 2024 • membantu pripare stand pameran PMI • melaksanakan briefing kegiatan yang akan dilakukan • istirahat di rumoh PMI • Kegiatan hari Selasa tanggal 8 Oktober 2024"
+    "summary": "Ketua PMI kota Sukabumi • Staf program • Relawan sibat • Kegiatan hari Senin tanggal 7 oktober 2024 • membantu pripare stand pameran PMI • melaksanakan briefing kegiatan yang akan dilakukan • istirahat di rumoh PMI • Kegiatan hari Selasa tanggal 8 Oktober 2024",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 174,
@@ -3118,7 +3312,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA PENDAMPINGAN KEGIATAN MANASIK HAJI TINGKAT KABUPATEN SUKABUMI DI AREA SANTA SEA WATERPARK • Mohon izin Pengurus, Staff Markas, Staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu ,29 September 2024"
+    "summary": "SIAGA PERTOLONGAN PERTAMA PENDAMPINGAN KEGIATAN MANASIK HAJI TINGKAT KABUPATEN SUKABUMI DI AREA SANTA SEA WATERPARK • Mohon izin Pengurus, Staff Markas, Staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu ,29 September 2024",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 172,
@@ -3129,12 +3324,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.9211,
-    "lng": 106.93623,
+    "lat": -6.91196,
+    "lng": 106.93512,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN FUTSAL AXIS NATION CUP 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : jumat - minggu / 13 - 15 September 2024 • ⏲️ : Pukul 09.00 s/d selesai"
+    "summary": "SIAGA PERTOLONGAN FUTSAL AXIS NATION CUP 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : jumat - minggu / 13 - 15 September 2024 • ⏲️ : Pukul 09.00 s/d selesai",
+    "kelurahan": "Cikole"
   },
   {
     "id": 173,
@@ -3145,12 +3341,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93211,
-    "lng": 106.90607,
+    "lat": -6.93542,
+    "lng": 106.92413,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA FUN RUN 5K GRAND OPENING AREI STORE SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 15 September 2024 • ⏲️ : Pukul 06.00 s/d 08.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA FUN RUN 5K GRAND OPENING AREI STORE SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 15 September 2024 • ⏲️ : Pukul 06.00 s/d 08.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 170,
@@ -3161,12 +3358,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Gunungpuyuh",
     "location": "PENJEMPUTAN",
-    "lat": -6.91496,
-    "lng": 106.91399,
+    "lat": -6.90643,
+    "lng": 106.9105,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Jl cisereuh Kel karang tengah kecamatan warudoyong • PEMOHON/PENELEPON • Pa askum (bendahara BPBD kota Sukabumi) • LOKASI PENGANTARAN • rumah duka di jl KH Ahmad Sanusi (samping Al Azhar"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Jl cisereuh Kel karang tengah kecamatan warudoyong • PEMOHON/PENELEPON • Pa askum (bendahara BPBD kota Sukabumi) • LOKASI PENGANTARAN • rumah duka di jl KH Ahmad Sanusi (samping Al Azhar",
+    "kelurahan": "Karang Tengah"
   },
   {
     "id": 171,
@@ -3177,12 +3375,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Markas PMI kota Sukabumi",
-    "lat": -6.93601,
-    "lng": 106.91824,
+    "lat": -6.92376,
+    "lng": 106.91691,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "KEGIATAN • OPEN RECRUITMENT KORPS SUKARELA UNIT MARKAS PMI KOTA SUKABUMI • TEMPAT KEGIATAN • Markas PMI kota Sukabumi • WAKTU GIAT • Sabtu / 7 September 2024 • PESERTA • 29 calon peserta Diklatsar KSR PMI kota Sukabumi • CC Kepala markas @⁨Atep PMI⁩ ketua bida"
+    "summary": "KEGIATAN • OPEN RECRUITMENT KORPS SUKARELA UNIT MARKAS PMI KOTA SUKABUMI • TEMPAT KEGIATAN • Markas PMI kota Sukabumi • WAKTU GIAT • Sabtu / 7 September 2024 • PESERTA • 29 calon peserta Diklatsar KSR PMI kota Sukabumi • CC Kepala markas @⁨Atep PMI⁩ ketua bida",
+    "kelurahan": "Benteng"
   },
   {
     "id": 168,
@@ -3193,12 +3392,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Markas sehati gerak bersama, cijangkar",
-    "lat": -6.93029,
-    "lng": 106.9199,
+    "lat": -6.92279,
+    "lng": 106.91462,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Bimtek Fasilitator SPAB • TEMPAT KEGIATAN • Markas sehati gerak bersama, cijangkar • WAKTU GIAT • Sabtu / 24 Agustus 2024 • MATERI YANG DISAMPAIKAN • pengenalan PRB dasar • siklus manajemen bencana"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Bimtek Fasilitator SPAB • TEMPAT KEGIATAN • Markas sehati gerak bersama, cijangkar • WAKTU GIAT • Sabtu / 24 Agustus 2024 • MATERI YANG DISAMPAIKAN • pengenalan PRB dasar • siklus manajemen bencana",
+    "kelurahan": "Benteng"
   },
   {
     "id": 169,
@@ -3209,12 +3409,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Citamiang",
     "location": "Lapang Sugema Citamiang",
-    "lat": -6.94244,
-    "lng": 106.92914,
+    "lat": -6.93635,
+    "lng": 106.92995,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • LKPP Pramuka SE Kota Sukabumi • TEMPAT KEGIATAN • Lapang Sugema Citamiang • WAKTU GIAT • Sabtu - Minggu / 24 - 25 Agustus 2024 • GIAT • support air bersih untuk kegiatan • PERSONIL • Armada Tanki Air Bersih"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • LKPP Pramuka SE Kota Sukabumi • TEMPAT KEGIATAN • Lapang Sugema Citamiang • WAKTU GIAT • Sabtu - Minggu / 24 - 25 Agustus 2024 • GIAT • support air bersih untuk kegiatan • PERSONIL • Armada Tanki Air Bersih",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 167,
@@ -3225,12 +3426,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Ruang wiva I grand Kemang Jakarta",
-    "lat": -6.92475,
-    "lng": 106.91291,
+    "lat": -6.92365,
+    "lng": 106.91539,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Lokakarya kick off program earthquake readines phase 2 • TEMPAT KEGIATAN • Ruang wiva I grand Kemang Jakarta • WAKTU GIAT • Senin - Jumat / 19 - 23 Agustus 2024 • GIAT • finalisasi timeline kegiatan"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Lokakarya kick off program earthquake readines phase 2 • TEMPAT KEGIATAN • Ruang wiva I grand Kemang Jakarta • WAKTU GIAT • Senin - Jumat / 19 - 23 Agustus 2024 • GIAT • finalisasi timeline kegiatan",
+    "kelurahan": "Benteng"
   },
   {
     "id": 166,
@@ -3241,12 +3443,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Lapang merdeka kota Sukabumi",
-    "lat": -6.91827,
-    "lng": 106.93603,
+    "lat": -6.91993,
+    "lng": 106.92776,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HUT RI KE 79 Tingkat Kota Sukabumi \" • TEMPAT KEGIATAN • Lapang merdeka kota Sukabumi • WAKTU GIAT • Sabtu / 17 Agustus 2024 • PERSONIL 170 orang • Pengurus : 4 orang' • Staf • Dinar Mochamad"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HUT RI KE 79 Tingkat Kota Sukabumi \" • TEMPAT KEGIATAN • Lapang merdeka kota Sukabumi • WAKTU GIAT • Sabtu / 17 Agustus 2024 • PERSONIL 170 orang • Pengurus : 4 orang' • Staf • Dinar Mochamad",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 165,
@@ -3257,12 +3460,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93406,
-    "lng": 106.91354,
+    "lat": -6.9353,
+    "lng": 106.92407,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA SORAK GEMBIRA FEST • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 11 Agustus 2024 • ⏲️ : Pukul 14.00 s/d selesai • 📍: Stadion Suryakencana"
+    "summary": "SIAGA PERTOLONGAN PERTAMA SORAK GEMBIRA FEST • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 11 Agustus 2024 • ⏲️ : Pukul 14.00 s/d selesai • 📍: Stadion Suryakencana",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 164,
@@ -3273,12 +3477,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.9103,
-    "lng": 106.94075,
+    "lat": -6.91179,
+    "lng": 106.93647,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • mobilisasi Ambulance • Jemput Pasien Dari RS.Syamsudin S.H • LOKASI • Salagombong, Rt/Rw.02/08 Kel Baros Kec.Baros • WAKTU • Sabtu, 10 Agustus 2024 (pukul 19.46 s.d 21.20 WIB) • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • mobilisasi Ambulance • Jemput Pasien Dari RS.Syamsudin S.H • LOKASI • Salagombong, Rt/Rw.02/08 Kel Baros Kec.Baros • WAKTU • Sabtu, 10 Agustus 2024 (pukul 19.46 s.d 21.20 WIB) • GIAT PMI",
+    "kelurahan": "Cikole"
   },
   {
     "id": 163,
@@ -3289,12 +3494,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Citamiang",
     "location": "PENJEMPUTAN",
-    "lat": -6.93425,
-    "lng": 106.93384,
+    "lat": -6.93437,
+    "lng": 106.93741,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl nanggeleng GG swadaya • PEMOHON/PENELEPON • Kg Dani karyawan BPBD kota Sukabumi • TEMPAT RUJUKAN • RS SECAPA BHAYANGKARA • NAMA • USIA • +- 10 hari • WAKTU"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl nanggeleng GG swadaya • PEMOHON/PENELEPON • Kg Dani karyawan BPBD kota Sukabumi • TEMPAT RUJUKAN • RS SECAPA BHAYANGKARA • NAMA • USIA • +- 10 hari • WAKTU",
+    "kelurahan": "Nanggeleng"
   },
   {
     "id": 162,
@@ -3305,12 +3511,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "SMA terpadu hayatan thayibah",
-    "lat": -6.93062,
-    "lng": 106.91965,
+    "lat": -6.92372,
+    "lng": 106.9156,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • SOSIALISASI kesiapsiagaan bencana pada kegiatan MPLS SMA TERPADU HAYATAN THAYIBAH • TEMPAT KEGIATAN • SMA terpadu hayatan thayibah • WAKTU GIAT • Jumat / 19 Juni 2024 • PESERTA • peserta didik baru SMA terpadu hayatan thayibah"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • SOSIALISASI kesiapsiagaan bencana pada kegiatan MPLS SMA TERPADU HAYATAN THAYIBAH • TEMPAT KEGIATAN • SMA terpadu hayatan thayibah • WAKTU GIAT • Jumat / 19 Juni 2024 • PESERTA • peserta didik baru SMA terpadu hayatan thayibah",
+    "kelurahan": "Benteng"
   },
   {
     "id": 161,
@@ -3319,14 +3526,15 @@ window.PMI_DATA = [
     "month": "2024-07",
     "title": "GIAT PENGANTARAN JENAZAH",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Citamiang",
     "location": "PENJEMPUTAN",
-    "lat": -6.91292,
-    "lng": 106.93332,
+    "lat": -6.93112,
+    "lng": 106.93777,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Instalasi jenazah RSUD Syamsudin SH • PEMOHON/PENELEPON • Bu Iam (pembina PMR SMPN 6) • LOKASI PENGANTARAN • rumah duka di perum nanggeleng RT 3 / RW 11"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Instalasi jenazah RSUD Syamsudin SH • PEMOHON/PENELEPON • Bu Iam (pembina PMR SMPN 6) • LOKASI PENGANTARAN • rumah duka di perum nanggeleng RT 3 / RW 11",
+    "kelurahan": "Nanggeleng"
   },
   {
     "id": 160,
@@ -3335,14 +3543,15 @@ window.PMI_DATA = [
     "month": "2024-07",
     "title": "GIAT CREW AMBULANCE",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.91955,
-    "lng": 106.93039,
+    "lat": -6.93203,
+    "lng": 106.9227,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl benteng kidul dekat SMPN 7 Kel benteng kec warudoyong • PEMOHON/PENELEPON • Pihak keluarga datang ke markas PMI kota Sukabumi • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl benteng kidul dekat SMPN 7 Kel benteng kec warudoyong • PEMOHON/PENELEPON • Pihak keluarga datang ke markas PMI kota Sukabumi • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 158,
@@ -3353,12 +3562,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Lapang merdeka kota Sukabumi",
-    "lat": -6.91977,
-    "lng": 106.9365,
+    "lat": -6.92197,
+    "lng": 106.92867,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI BHAYANGKARA KE 78 TK POLRES SUKABUMI KOTA • TEMPAT KEGIATAN • Lapang merdeka kota Sukabumi • WAKTU GIAT • Senin / 1 Juli 2024 • PERSONIL 8 orang • STAF • Dinar Mochamad Januarianto"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI BHAYANGKARA KE 78 TK POLRES SUKABUMI KOTA • TEMPAT KEGIATAN • Lapang merdeka kota Sukabumi • WAKTU GIAT • Senin / 1 Juli 2024 • PERSONIL 8 orang • STAF • Dinar Mochamad Januarianto",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 159,
@@ -3369,12 +3579,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93327,
-    "lng": 106.92149,
+    "lat": -6.93358,
+    "lng": 106.92427,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin 1 Juli 2024 • ⏲️ : Pukul 10.00 s/d selesai • 📍: GOR Suryakencana"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin 1 Juli 2024 • ⏲️ : Pukul 10.00 s/d selesai • 📍: GOR Suryakencana",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 156,
@@ -3385,12 +3596,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93006,
-    "lng": 106.91872,
+    "lat": -6.93344,
+    "lng": 106.92323,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA PENDAMPINGAN PENGUNJUNG SANTA SEA WATERPARK • Mohon izin Pengurus, Staff Markas, Staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu ,30Juni 2024 • ⏲️ : Pukul 08.00 WIB s/d selesai"
+    "summary": "SIAGA PERTOLONGAN PERTAMA PENDAMPINGAN PENGUNJUNG SANTA SEA WATERPARK • Mohon izin Pengurus, Staff Markas, Staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu ,30Juni 2024 • ⏲️ : Pukul 08.00 WIB s/d selesai",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 157,
@@ -3401,12 +3613,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.91898,
-    "lng": 106.91466,
+    "lat": -6.93216,
+    "lng": 106.92319,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 30 Juni 2024 • ⏲️ : Pukul 10.00 s/d selesai • 📍: GOR Suryakencana"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 30 Juni 2024 • ⏲️ : Pukul 10.00 s/d selesai • 📍: GOR Suryakencana",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 154,
@@ -3417,12 +3630,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92879,
-    "lng": 106.91134,
+    "lat": -6.93246,
+    "lng": 106.9236,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu 29 Juni 2024 • ⏲️ : Pukul 08.30 s/d selesai • 📍: GOR Suryakencana"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu 29 Juni 2024 • ⏲️ : Pukul 08.30 s/d selesai • 📍: GOR Suryakencana",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 155,
@@ -3433,12 +3647,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93134,
-    "lng": 106.91233,
+    "lat": -6.93084,
+    "lng": 106.9233,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN HARI MUSIK KERAS & COKLAT EKSTRA RUTINITAS COFEE • Mohon izin Pengurus, Staff Markas, Staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu, 29 Juni 2024 • ⏲️ : Pukul 15.30 WIB s/d selesai"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN HARI MUSIK KERAS & COKLAT EKSTRA RUTINITAS COFEE • Mohon izin Pengurus, Staff Markas, Staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu, 29 Juni 2024 • ⏲️ : Pukul 15.30 WIB s/d selesai",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 153,
@@ -3449,12 +3664,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92534,
-    "lng": 106.92321,
+    "lat": -6.93061,
+    "lng": 106.92345,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat 28 Juni 2024 • ⏲️ : Pukul 08.30s/d selesai • 📍: GOR Suryakencana"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat 28 Juni 2024 • ⏲️ : Pukul 08.30s/d selesai • 📍: GOR Suryakencana",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 152,
@@ -3465,12 +3681,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93454,
-    "lng": 106.91755,
+    "lat": -6.93197,
+    "lng": 106.92476,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 27 Juni 2024 • ⏲️ : Pukul 08.30s/d selesai • 📍: GOR Suryakencana"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN SUKABUMI STUDENT LEAGUE • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 27 Juni 2024 • ⏲️ : Pukul 08.30s/d selesai • 📍: GOR Suryakencana",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 151,
@@ -3486,7 +3703,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • SOSIALISASI APLIKASI SIAMO • TEMPAT KEGIATAN • Virtual • WAKTU GIAT • Sabtu / 22 Juni 2024 • PESERTA • KSR unit universitas Muhammadiyah Sukabumi • KSR unit institut Madani Nusantara • KSR unit universitas Suryakencana cianjur"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • SOSIALISASI APLIKASI SIAMO • TEMPAT KEGIATAN • Virtual • WAKTU GIAT • Sabtu / 22 Juni 2024 • PESERTA • KSR unit universitas Muhammadiyah Sukabumi • KSR unit institut Madani Nusantara • KSR unit universitas Suryakencana cianjur",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 150,
@@ -3497,12 +3715,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "AREA PARKIR PMI KOTA SUKABUMI",
-    "lat": -6.92169,
-    "lng": 106.91182,
+    "lat": -6.92488,
+    "lng": 106.91551,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • REFRESHMENT MANAJEMEN AMBULANS • TEMPAT KEGIATAN • AREA PARKIR PMI KOTA SUKABUMI • WAKTU GIAT • Jumat / 21 Juni 2024 • Pendampingan • Ketua bidang Diklat @⁨P Suherman PMI⁩ • 1. Kepala markas @⁨Atep PMI⁩"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • REFRESHMENT MANAJEMEN AMBULANS • TEMPAT KEGIATAN • AREA PARKIR PMI KOTA SUKABUMI • WAKTU GIAT • Jumat / 21 Juni 2024 • Pendampingan • Ketua bidang Diklat @⁨P Suherman PMI⁩ • 1. Kepala markas @⁨Atep PMI⁩",
+    "kelurahan": "Benteng"
   },
   {
     "id": 149,
@@ -3513,12 +3732,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93362,
-    "lng": 106.91539,
+    "lat": -6.9301,
+    "lng": 106.92376,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN LONG MARCH PELEPASAN SISWA KELAS VI MI MISBAHUL AULAD • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Selasa 11 Juni 2024 • ⏲️ : Pukul 07.00s/d 09.30 WIB"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN LONG MARCH PELEPASAN SISWA KELAS VI MI MISBAHUL AULAD • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Selasa 11 Juni 2024 • ⏲️ : Pukul 07.00s/d 09.30 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 148,
@@ -3529,12 +3749,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.91309,
-    "lng": 106.93245,
+    "lat": -6.91225,
+    "lng": 106.93706,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN AKSI DAMAI BELA PALESTINA • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 9 Juni 2024 • ⏲️ : Pukul 08.00s/d 12.00 • 📍: alun alun kota Sukabumi - balaikota Sukab"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN AKSI DAMAI BELA PALESTINA • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 9 Juni 2024 • ⏲️ : Pukul 08.00s/d 12.00 • 📍: alun alun kota Sukabumi - balaikota Sukab",
+    "kelurahan": "Cikole"
   },
   {
     "id": 147,
@@ -3545,12 +3766,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "Wilayah Kec. Citamiang, Kota Sukabumi",
-    "lat": -6.9298,
-    "lng": 106.92194,
+    "lat": -6.93451,
+    "lng": 106.93013,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PENJEMPUTAN ORANG SAKIT TERLANTAR • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkannya kegiatan • Pemohon : Bu Ida sibat Citamiang • 📆 : Jumat 7 Juni 2024 • ⏲️ : Pukul 14.00 s/d 14.45 WIB"
+    "summary": "PENJEMPUTAN ORANG SAKIT TERLANTAR • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkannya kegiatan • Pemohon : Bu Ida sibat Citamiang • 📆 : Jumat 7 Juni 2024 • ⏲️ : Pukul 14.00 s/d 14.45 WIB",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 145,
@@ -3561,12 +3783,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.9251,
-    "lng": 106.91092,
+    "lat": -6.93293,
+    "lng": 106.92377,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "KEGIATAN • Sosialisasi dasar pertolongan pertama dan bantuan hidup dasar bagi kader PKK dan posyandu SE kelurahan benteng • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan"
+    "summary": "KEGIATAN • Sosialisasi dasar pertolongan pertama dan bantuan hidup dasar bagi kader PKK dan posyandu SE kelurahan benteng • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 146,
@@ -3575,14 +3798,15 @@ window.PMI_DATA = [
     "month": "2024-06",
     "title": "LAYANAN PMI KOTA SUKABUMI🚨",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Cikole",
+    "kecamatan": "Gunungpuyuh",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.91435,
-    "lng": 106.93296,
+    "lat": -6.90733,
+    "lng": 106.91165,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PENJEMPUTAN PASIEN PULANG DARI RS • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin 3 Juni 2024 • ⏲️ : Pukul 17.00 s/d 18.30 • 📍: Ruang anggrek atas RSUD Syamsudin SH ke jl karang tengah karamat"
+    "summary": "PENJEMPUTAN PASIEN PULANG DARI RS • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin 3 Juni 2024 • ⏲️ : Pukul 17.00 s/d 18.30 • 📍: Ruang anggrek atas RSUD Syamsudin SH ke jl karang tengah karamat",
+    "kelurahan": "Karang Tengah"
   },
   {
     "id": 144,
@@ -3593,12 +3817,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cibeureum",
     "location": "Wilayah Kec. Cibeureum, Kota Sukabumi",
-    "lat": -6.94292,
-    "lng": 106.9488,
+    "lat": -6.93176,
+    "lng": 106.94615,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN COKLAT KITA SILATURAHMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 2 Juni 2024 • ⏲️ : Pukul 13.00 s/d Selesai • PERSONIL YANG BERTUGAS"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN COKLAT KITA SILATURAHMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 2 Juni 2024 • ⏲️ : Pukul 13.00 s/d Selesai • PERSONIL YANG BERTUGAS",
+    "kelurahan": "Cibeureum Hilir"
   },
   {
     "id": 143,
@@ -3609,12 +3834,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "KEJADIAN",
-    "lat": -6.92298,
-    "lng": 106.92597,
+    "lat": -6.91559,
+    "lng": 106.94069,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Kebakaran • PENYEBAB • Masih dalam pemeriksaan • DAMPAK • TB Panca Daya • Gudang Penyimpanan rumah gadai • LOKASI KEJADIAN • Toko Material Panca Daya jl Ra Kosasih Kel Cisarua Kec Cikole"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Kebakaran • PENYEBAB • Masih dalam pemeriksaan • DAMPAK • TB Panca Daya • Gudang Penyimpanan rumah gadai • LOKASI KEJADIAN • Toko Material Panca Daya jl Ra Kosasih Kel Cisarua Kec Cikole",
+    "kelurahan": "Cisarua"
   },
   {
     "id": 142,
@@ -3625,12 +3851,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Warudoyong",
     "location": "Ponpes Baitul Hamdi",
-    "lat": -6.93101,
-    "lng": 106.91303,
+    "lat": -6.92411,
+    "lng": 106.91767,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Doa Bersama anak yatim dan piatu ponpes Baitul Hamdi • TEMPAT KEGIATAN • Ponpes Baitul Hamdi • WAKTU GIAT • Jumat / 24 Mei 2024 • Pukul 16.00 s/d 17.00 WIB • 1. Kepala Markas • 2. Dinar Mochamad"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Doa Bersama anak yatim dan piatu ponpes Baitul Hamdi • TEMPAT KEGIATAN • Ponpes Baitul Hamdi • WAKTU GIAT • Jumat / 24 Mei 2024 • Pukul 16.00 s/d 17.00 WIB • 1. Kepala Markas • 2. Dinar Mochamad",
+    "kelurahan": "Benteng"
   },
   {
     "id": 140,
@@ -3641,12 +3868,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Area PSDA provinsi Jabar sungai Cimandiri , jubleg",
-    "lat": -6.92401,
-    "lng": 106.90463,
+    "lat": -6.92307,
+    "lng": 106.91607,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Latihan gabungan potensi SAR FKP3D Sukabumi Raya Sesetan • TEMPAT KEGIATAN • Area PSDA provinsi Jabar sungai Cimandiri , jubleg • WAKTU GIAT • Rabu - kamis / 22 - 23 Mei 2024 • PERSONIL 6 orang"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Latihan gabungan potensi SAR FKP3D Sukabumi Raya Sesetan • TEMPAT KEGIATAN • Area PSDA provinsi Jabar sungai Cimandiri , jubleg • WAKTU GIAT • Rabu - kamis / 22 - 23 Mei 2024 • PERSONIL 6 orang",
+    "kelurahan": "Benteng"
   },
   {
     "id": 141,
@@ -3657,12 +3885,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Area PSDA provinsi Jabar sungai Cimandiri , jubleg",
-    "lat": -6.92235,
-    "lng": 106.91667,
+    "lat": -6.92502,
+    "lng": 106.91305,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Pemberian materi basic first aider pada kegiatan Latihan gabungan potensi SAR FKP3D Sukabumi Raya Sesetan • TEMPAT KEGIATAN • Area PSDA provinsi Jabar sungai Cimandiri , jubleg • WAKTU GIAT • Rabu / 22 Mei 2024"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Pemberian materi basic first aider pada kegiatan Latihan gabungan potensi SAR FKP3D Sukabumi Raya Sesetan • TEMPAT KEGIATAN • Area PSDA provinsi Jabar sungai Cimandiri , jubleg • WAKTU GIAT • Rabu / 22 Mei 2024",
+    "kelurahan": "Benteng"
   },
   {
     "id": 138,
@@ -3673,12 +3902,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Markas PMI kota Sukabumi",
-    "lat": -6.93512,
-    "lng": 106.91614,
+    "lat": -6.92317,
+    "lng": 106.91531,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Sosialisasi dan simulasi SPAB DAN PRB • TEMPAT KEGIATAN • Markas PMI kota Sukabumi • WAKTU GIAT • Selasa / 21 Mei 2024 • PERSONIL 2 orang • STAF : Dinar Mochamad Januarianto • Khoirul Anam (KSR)"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Sosialisasi dan simulasi SPAB DAN PRB • TEMPAT KEGIATAN • Markas PMI kota Sukabumi • WAKTU GIAT • Selasa / 21 Mei 2024 • PERSONIL 2 orang • STAF : Dinar Mochamad Januarianto • Khoirul Anam (KSR)",
+    "kelurahan": "Benteng"
   },
   {
     "id": 139,
@@ -3689,12 +3919,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Wilayah Kelurahan Cikole",
-    "lat": -6.91355,
-    "lng": 106.9245,
+    "lat": -6.91289,
+    "lng": 106.93682,
     "liters": 0,
     "kk": 9,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Warga yg terdampak Banjir • TEMPAT KEGIATAN • Wilayah Kelurahan Cikole • WAKTU GIAT • Selasa / 21 Mei 2024 • Pukul 10.30 • PERSONIL 1 orang • STAF • 1. Wawan Ruswandi"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Distribusi Bantuan Untuk Warga yg terdampak Banjir • TEMPAT KEGIATAN • Wilayah Kelurahan Cikole • WAKTU GIAT • Selasa / 21 Mei 2024 • Pukul 10.30 • PERSONIL 1 orang • STAF • 1. Wawan Ruswandi",
+    "kelurahan": "Cikole"
   },
   {
     "id": 137,
@@ -3705,12 +3936,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Balaikota Sukabumi",
-    "lat": -6.92098,
-    "lng": 106.93319,
+    "lat": -6.92141,
+    "lng": 106.92751,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI KEBANGKITAN NASIONAL TAHUN 2024 TINGKAT KOTA SUKABUMI • TEMPAT KEGIATAN • Balaikota Sukabumi • WAKTU GIAT • Senin / 20 Mei 2024 • PENGURUS YANG HADIR • KETUA PMI KOTA SUKABUMI • Ketua Bidang PB @⁨Haji Imron Dishub⁩"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI KEBANGKITAN NASIONAL TAHUN 2024 TINGKAT KOTA SUKABUMI • TEMPAT KEGIATAN • Balaikota Sukabumi • WAKTU GIAT • Senin / 20 Mei 2024 • PENGURUS YANG HADIR • KETUA PMI KOTA SUKABUMI • Ketua Bidang PB @⁨Haji Imron Dishub⁩",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 136,
@@ -3721,12 +3953,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Aula dada Rosada PMI kota bandung",
-    "lat": -6.92512,
-    "lng": 106.9193,
+    "lat": -6.92644,
+    "lng": 106.91535,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • KSR BERBINCANG • TEMPAT KEGIATAN • Aula dada Rosada PMI kota bandung • WAKTU GIAT • Minggu / 19 Mei 2024 • PERSONIL 3 orang • STAF pendampin : Dinar Mochamad Januarianto • indra Gunawan (KSR)"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • KSR BERBINCANG • TEMPAT KEGIATAN • Aula dada Rosada PMI kota bandung • WAKTU GIAT • Minggu / 19 Mei 2024 • PERSONIL 3 orang • STAF pendampin : Dinar Mochamad Januarianto • indra Gunawan (KSR)",
+    "kelurahan": "Benteng"
   },
   {
     "id": 135,
@@ -3737,12 +3970,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93692,
-    "lng": 106.90871,
+    "lat": -6.93314,
+    "lng": 106.92379,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN GATHERING KARYAWAN KEMENHUB • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu 18 mei 2024 • ⏲️ : Pukul 09.00 s/d Selesai • 📍: Situgunung suspention bridge"
+    "summary": "SIAGA PERTOLONGAN PERTAMA KEGIATAN GATHERING KARYAWAN KEMENHUB • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu 18 mei 2024 • ⏲️ : Pukul 09.00 s/d Selesai • 📍: Situgunung suspention bridge",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 132,
@@ -3753,12 +3987,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Gunungpuyuh",
     "location": "Banjir limpasan",
-    "lat": -6.91791,
-    "lng": 106.90263,
+    "lat": -6.91535,
+    "lng": 106.91542,
     "liters": 0,
     "kk": 1,
     "jiwa": 5,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam dalam proses asse"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam dalam proses asse",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 133,
@@ -3769,12 +4004,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.92585,
-    "lng": 106.93233,
+    "lat": -6.91365,
+    "lng": 106.93787,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RSI Asyifa • PEMOHON/PENELEPON • Dadan • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH • NAMA • Ny. Erni • USIA • +- 30 th • WAKTU • Kamis , 16 Mei 2024 • Pukul 20.03 WIB"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RSI Asyifa • PEMOHON/PENELEPON • Dadan • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH • NAMA • Ny. Erni • USIA • +- 30 th • WAKTU • Kamis , 16 Mei 2024 • Pukul 20.03 WIB",
+    "kelurahan": "Cikole"
   },
   {
     "id": 134,
@@ -3785,12 +4021,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Gunungpuyuh",
     "location": "Banjir limpasan",
-    "lat": -6.91379,
-    "lng": 106.91519,
+    "lat": -6.91369,
+    "lng": 106.91727,
     "liters": 0,
     "kk": 1,
     "jiwa": 5,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam dalam proses asse"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam dalam proses asse",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 131,
@@ -3801,12 +4038,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Markas PMI kota Sukabumi",
-    "lat": -6.92564,
-    "lng": 106.91266,
+    "lat": -6.92544,
+    "lng": 106.91644,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Sosialisasi dan simulasi SPAB DAN PRB • TEMPAT KEGIATAN • Markas PMI kota Sukabumi • WAKTU GIAT • Rabu / 14Mei 2024 • PERSONIL 3 orang • STAF : Dinar Mochamad Januarianto • indra Gunawan (KSR)"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Sosialisasi dan simulasi SPAB DAN PRB • TEMPAT KEGIATAN • Markas PMI kota Sukabumi • WAKTU GIAT • Rabu / 14Mei 2024 • PERSONIL 3 orang • STAF : Dinar Mochamad Januarianto • indra Gunawan (KSR)",
+    "kelurahan": "Benteng"
   },
   {
     "id": 130,
@@ -3817,12 +4055,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93484,
-    "lng": 106.90876,
+    "lat": -6.93408,
+    "lng": 106.92282,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ECOMANIA CUP IX 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 09 mei 2024 • ⏲️ : Pukul 09.00 s/d Selesai"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ECOMANIA CUP IX 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 09 mei 2024 • ⏲️ : Pukul 09.00 s/d Selesai",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 129,
@@ -3833,12 +4072,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "BPBD Kota Sukabumi",
-    "lat": -6.91933,
-    "lng": 106.91951,
+    "lat": -6.92374,
+    "lng": 106.91588,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Rencana penanggulangan kedaruratan bencana (RKPB) Kota Sukabumi • TEMPAT KEGIATAN • BPBD Kota Sukabumi • WAKTU GIAT • Jumat / 3 Mei 2024 • PERSONIL 1 orang • STAF : Dinar Mochamad Januarianto"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Rencana penanggulangan kedaruratan bencana (RKPB) Kota Sukabumi • TEMPAT KEGIATAN • BPBD Kota Sukabumi • WAKTU GIAT • Jumat / 3 Mei 2024 • PERSONIL 1 orang • STAF : Dinar Mochamad Januarianto",
+    "kelurahan": "Benteng"
   },
   {
     "id": 128,
@@ -3849,12 +4089,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Lapang Merdeka Kota Sukabumi",
-    "lat": -6.92029,
-    "lng": 106.94007,
+    "lat": -6.92102,
+    "lng": 106.92651,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI PENDIDIKAN NASIONAL TINGKAT KOTA SUKABUMI TAHUN 2024 • TEMPAT KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU GIAT • Rabu / 2 Mei 2024 • PERSONIL 10 orang • STAF • 1. Dinar Mochamad Januarianto"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • UPACARA HARI PENDIDIKAN NASIONAL TINGKAT KOTA SUKABUMI TAHUN 2024 • TEMPAT KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU GIAT • Rabu / 2 Mei 2024 • PERSONIL 10 orang • STAF • 1. Dinar Mochamad Januarianto",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 127,
@@ -3865,12 +4106,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92537,
-    "lng": 106.90956,
+    "lat": -6.9356,
+    "lng": 106.92376,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS PERINGATAN HARI BURUH INTERNASIONAL TINGKAT KOTA SUKABUMI DI KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS PERINGATAN HARI BURUH INTERNASIONAL TINGKAT KOTA SUKABUMI DI KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 126,
@@ -3881,12 +4123,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.91862,
-    "lng": 106.91318,
+    "lat": -6.93042,
+    "lng": 106.92355,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu ,28 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu ,28 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 124,
@@ -3897,12 +4140,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93036,
-    "lng": 106.91382,
+    "lat": -6.93324,
+    "lng": 106.92377,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu ,27 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu ,27 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 125,
@@ -3913,12 +4157,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "1. Ra Al hidayah kp Bantar panjang 1/9 Kel sukakarya kec warudoyong",
-    "lat": -6.9289,
-    "lng": 106.91025,
+    "lat": -6.93281,
+    "lng": 106.92486,
     "liters": 0,
     "kk": 1,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • DISTRIBUSI BANTUAN LOGISTIK • LOKASI • 1. Ra Al hidayah kp Bantar panjang 1/9 Kel sukakarya kec warudoyong • WAKTU GIAT • Sabtu , 27 April 2024 • JENIS BANTUAN • 2 Paket Hygiene Kit • PENERIMA MANFAAT"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • DISTRIBUSI BANTUAN LOGISTIK • LOKASI • 1. Ra Al hidayah kp Bantar panjang 1/9 Kel sukakarya kec warudoyong • WAKTU GIAT • Sabtu , 27 April 2024 • JENIS BANTUAN • 2 Paket Hygiene Kit • PENERIMA MANFAAT",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 122,
@@ -3929,12 +4174,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93224,
-    "lng": 106.90866,
+    "lat": -6.9333,
+    "lng": 106.92247,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat ,26 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat ,26 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 123,
@@ -3945,12 +4191,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "1 (3 KK 9 jiwa) sudah surut",
-    "lat": -6.93055,
-    "lng": 106.90426,
+    "lat": -6.92633,
+    "lng": 106.9156,
     "liters": 0,
     "kk": 3,
     "jiwa": 9,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir dan tembok roboh • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam "
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir dan tembok roboh • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam ",
+    "kelurahan": "Benteng"
   },
   {
     "id": 121,
@@ -3961,12 +4208,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93059,
-    "lng": 106.90483,
+    "lat": -6.9336,
+    "lng": 106.92346,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 25 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN AMBULANS ADBIS CUP 2024 UNIVERSITAS MUHAMMADIYAH SUKABUMI • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 25 April 2024 • ⏲️ : Pukul 09.00 s/d Selesai",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 120,
@@ -3977,12 +4225,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93224,
-    "lng": 106.9132,
+    "lat": -6.9335,
+    "lng": 106.92363,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 21 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 21 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 119,
@@ -3993,12 +4242,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92296,
-    "lng": 106.91306,
+    "lat": -6.9337,
+    "lng": 106.92327,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat, 19 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat, 19 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 118,
@@ -4009,12 +4259,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92588,
-    "lng": 106.91214,
+    "lat": -6.93089,
+    "lng": 106.92417,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis, 18 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis, 18 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 117,
@@ -4025,12 +4276,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92455,
-    "lng": 106.91105,
+    "lat": -6.93252,
+    "lng": 106.92369,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Rabu , 17 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Rabu , 17 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 116,
@@ -4041,12 +4293,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92908,
-    "lng": 106.91805,
+    "lat": -6.93335,
+    "lng": 106.92379,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin 15 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Senin 15 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 115,
@@ -4057,12 +4310,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92825,
-    "lng": 106.91928,
+    "lat": -6.93226,
+    "lng": 106.92361,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 14 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Minggu 14 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 114,
@@ -4073,12 +4327,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92507,
-    "lng": 106.91884,
+    "lat": -6.92987,
+    "lng": 106.92349,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu 13 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Sabtu 13 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 113,
@@ -4089,12 +4344,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92485,
-    "lng": 106.91417,
+    "lat": -6.93276,
+    "lng": 106.92383,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat 12 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jumat 12 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 112,
@@ -4105,12 +4361,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92061,
-    "lng": 106.90736,
+    "lat": -6.93212,
+    "lng": 106.9237,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 11 April 2024 • ⏲️ : Pukul 09.00 - 17.00"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS KAWASAN WISATA SANTA SEA WATERPARK • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis 11 April 2024 • ⏲️ : Pukul 09.00 - 17.00",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 111,
@@ -4121,12 +4378,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Jl Arif Rahman hakim no 51 depan gang haji sidik belakang",
-    "lat": -6.92683,
-    "lng": 106.91255,
+    "lat": -6.92194,
+    "lng": 106.91721,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SIAGA MALAM TAKBIR DAN PERAYAAN HARI RAYA IDUL FITRI 1445 H/2024 • PROSES RESPON • Unit Ambulans PMI sedang melakukan mobile • waktu kejadian: Sekitar +- Pukul 22.50 WIB • waktu penanganan: Pukul 22.50 - 22.59"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • SIAGA MALAM TAKBIR DAN PERAYAAN HARI RAYA IDUL FITRI 1445 H/2024 • PROSES RESPON • Unit Ambulans PMI sedang melakukan mobile • waktu kejadian: Sekitar +- Pukul 22.50 WIB • waktu penanganan: Pukul 22.50 - 22.59",
+    "kelurahan": "Benteng"
   },
   {
     "id": 110,
@@ -4137,12 +4395,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Cikole",
     "location": "Plaza Balaikota Sukabumi",
-    "lat": -6.92327,
-    "lng": 106.93799,
+    "lat": -6.92128,
+    "lng": 106.92811,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • APEL SIAGA MALAM TAKBIR DAN PERAYAAN IDUL FITRI 1445 H TINGKAT KOTA SUKABUMI • TEMPAT KEGIATAN • Plaza Balaikota Sukabumi • WAKTU GIAT • Selasa / 9 April 2024 • PERSONIL 20 orang • Pengurus • Ketua PMI kota Sukabumi"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • APEL SIAGA MALAM TAKBIR DAN PERAYAAN IDUL FITRI 1445 H TINGKAT KOTA SUKABUMI • TEMPAT KEGIATAN • Plaza Balaikota Sukabumi • WAKTU GIAT • Selasa / 9 April 2024 • PERSONIL 20 orang • Pengurus • Ketua PMI kota Sukabumi",
+    "kelurahan": "Gunung Parang"
   },
   {
     "id": 107,
@@ -4153,12 +4412,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.92266,
-    "lng": 106.94238,
+    "lat": -6.91265,
+    "lng": 106.93696,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • UPDATE PUKUL: 09.37 WIB"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • UPDATE PUKUL: 09.37 WIB",
+    "kelurahan": "Cikole"
   },
   {
     "id": 108,
@@ -4169,12 +4429,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93589,
-    "lng": 106.91013,
+    "lat": -6.93328,
+    "lng": 106.92369,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jum'at, 05 April 2024"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Jum'at, 05 April 2024",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 109,
@@ -4185,12 +4446,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.9272,
-    "lng": 106.90534,
+    "lat": -6.93266,
+    "lng": 106.92367,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Rumah duka di jl benteng kidul RT 02 RW 07 Kel benteng • PEMOHON/PENELEPON • Pa Ismail acus (PMI kecamatan warudoyong) • LOKASI PENGANTARAN • TPU di jl Caringin ngumbang"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Rumah duka di jl benteng kidul RT 02 RW 07 Kel benteng • PEMOHON/PENELEPON • Pa Ismail acus (PMI kecamatan warudoyong) • LOKASI PENGANTARAN • TPU di jl Caringin ngumbang",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 105,
@@ -4201,12 +4463,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92035,
-    "lng": 106.92215,
+    "lat": -6.93474,
+    "lng": 106.92375,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis, 04 April 2024"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • 📆 : Kamis, 04 April 2024",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 106,
@@ -4217,12 +4480,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93016,
-    "lng": 106.91795,
+    "lat": -6.933,
+    "lng": 106.92367,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • Update pukul : 21.48 WIB"
+    "summary": "SIAGA PERTOLONGAN PERTAMA DAN PELAYANAN AMBULANS OPERASI KETUPAT LODAYA (SIAGA LEBARAN) TAHUN 2024 • Mohon ijin Pengurus, Staff Markas, staff UDD, Senior dan rekan-rekan Relawan, melaporkan kegiatan • Update pukul : 21.48 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 104,
@@ -4233,12 +4497,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Aula Rekonfu Polres Sukabumi Kota",
-    "lat": -6.93045,
-    "lng": 106.91764,
+    "lat": -6.92291,
+    "lng": 106.91315,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Rakor Linsek OPS Ketupat Lodaya 2024 • TEMPAT KEGIATAN • Aula Rekonfu Polres Sukabumi Kota • WAKTU GIAT • Senin / 1 April 2024 • PERSONIL 1 orang • STAF : Dinar Mochamad Januarianto • ARAHAN"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • Rakor Linsek OPS Ketupat Lodaya 2024 • TEMPAT KEGIATAN • Aula Rekonfu Polres Sukabumi Kota • WAKTU GIAT • Senin / 1 April 2024 • PERSONIL 1 orang • STAF : Dinar Mochamad Januarianto • ARAHAN",
+    "kelurahan": "Benteng"
   },
   {
     "id": 103,
@@ -4249,12 +4514,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Gunungpuyuh",
     "location": "Depan mesjid agung kota Sukabumi",
-    "lat": -6.90652,
-    "lng": 106.91105,
+    "lat": -6.91662,
+    "lng": 106.91708,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • PENELPON / PEMOHON • Kang Hisyam Anggota damkar Melalui Hotline PMI kota Sukabumi • KEJADIAN • LAKA LANTAS TUNGGAL • LOKASI • Depan mesjid agung kota Sukabumi • WAKTU GIAT • Minggu , 31 Maret 2024"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • PENELPON / PEMOHON • Kang Hisyam Anggota damkar Melalui Hotline PMI kota Sukabumi • KEJADIAN • LAKA LANTAS TUNGGAL • LOKASI • Depan mesjid agung kota Sukabumi • WAKTU GIAT • Minggu , 31 Maret 2024",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 102,
@@ -4265,12 +4531,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.92408,
-    "lng": 106.91756,
+    "lat": -6.92586,
+    "lng": 106.91721,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • RS Hermina Sukabumi • PEMOHON/PENELEPON • Rifan Zaenal (bolu) anggota KSR kota Sukabumi • LOKASI PENGANTARAN • Rumah Duka di Jl lingkar Sukaraja • WAKTU"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • RS Hermina Sukabumi • PEMOHON/PENELEPON • Rifan Zaenal (bolu) anggota KSR kota Sukabumi • LOKASI PENGANTARAN • Rumah Duka di Jl lingkar Sukaraja • WAKTU",
+    "kelurahan": "Benteng"
   },
   {
     "id": 101,
@@ -4281,12 +4548,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Universitas Lingga buana PGRI Kota Sukabumi",
-    "lat": -6.92204,
-    "lng": 106.91555,
+    "lat": -6.92407,
+    "lng": 106.91642,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENDAMPINGAN TIM PP DAN AMBULANS DCDC NGABUBURIT 2024 • TEMPAT KEGIATAN • Universitas Lingga buana PGRI Kota Sukabumi • WAKTU GIAT • Selasa, 26 Maret 2024 • PENERIMA MANFAAT • Penonton DCDC ngabuburit 2024"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENDAMPINGAN TIM PP DAN AMBULANS DCDC NGABUBURIT 2024 • TEMPAT KEGIATAN • Universitas Lingga buana PGRI Kota Sukabumi • WAKTU GIAT • Selasa, 26 Maret 2024 • PENERIMA MANFAAT • Penonton DCDC ngabuburit 2024",
+    "kelurahan": "Benteng"
   },
   {
     "id": 100,
@@ -4295,14 +4563,15 @@ window.PMI_DATA = [
     "month": "2024-03",
     "title": "GIAT AMBULANS RUJUKAN",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Cibeureum",
     "location": "PENJEMPUTAN",
-    "lat": -6.91769,
-    "lng": 106.93651,
+    "lat": -6.93933,
+    "lng": 106.95702,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT AMBULANS RUJUKAN • LOKASI PENJEMPUTAN • Jl Babakan sirna 07/03 Kel benteng • PEMOHON/PENELEPON • Endang Sumarni (anak pasien) • LOKASI RUJUKAN • RSUD SYAMSUDIN SH • WAKTU • Selasa / 18 Maret 2024 pukul 21.00 WIB"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT AMBULANS RUJUKAN • LOKASI PENJEMPUTAN • Jl Babakan sirna 07/03 Kel benteng • PEMOHON/PENELEPON • Endang Sumarni (anak pasien) • LOKASI RUJUKAN • RSUD SYAMSUDIN SH • WAKTU • Selasa / 18 Maret 2024 pukul 21.00 WIB",
+    "kelurahan": "Babakan"
   },
   {
     "id": 99,
@@ -4311,14 +4580,15 @@ window.PMI_DATA = [
     "month": "2024-03",
     "title": "PELATIHAN PERTOLONGAN PERTAMA BAGI BEM SEKOLAH VOKASI IPB UNIVERSITY",
     "category": "Kebencanaan & ERU",
-    "kecamatan": "Gunungpuyuh",
+    "kecamatan": "Cibeureum",
     "location": "Gedung Akademik IPB Sukabumi",
-    "lat": -6.91627,
-    "lng": 106.9046,
+    "lat": -6.93125,
+    "lng": 106.95622,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PELATIHAN PERTOLONGAN PERTAMA BAGI BEM SEKOLAH VOKASI IPB UNIVERSITY • TEMPAT KEGIATAN • Gedung Akademik IPB Sukabumi • WAKTU GIAT • Sabtu / 16 Maret 2024 • FASILITATOR • Dinar Mochamad Januarianto"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PELATIHAN PERTOLONGAN PERTAMA BAGI BEM SEKOLAH VOKASI IPB UNIVERSITY • TEMPAT KEGIATAN • Gedung Akademik IPB Sukabumi • WAKTU GIAT • Sabtu / 16 Maret 2024 • FASILITATOR • Dinar Mochamad Januarianto",
+    "kelurahan": "Babakan"
   },
   {
     "id": 98,
@@ -4329,12 +4599,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.91137,
-    "lng": 106.93412,
+    "lat": -6.91288,
+    "lng": 106.93595,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN PASIEN • LOKASI PENJEMPUTAN • Gd HM muraz RSUD SYAMSUDIN SH • PEMOHON/PENELEPON • Kang Yudi staf udd • LOKASI PENGANTARAN • Rumah pasien di jl pasir Parigi • WAKTU • Kamis / 14 Maret 2024 pukul 20.30 WIB"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN PASIEN • LOKASI PENJEMPUTAN • Gd HM muraz RSUD SYAMSUDIN SH • PEMOHON/PENELEPON • Kang Yudi staf udd • LOKASI PENGANTARAN • Rumah pasien di jl pasir Parigi • WAKTU • Kamis / 14 Maret 2024 pukul 20.30 WIB",
+    "kelurahan": "Cikole"
   },
   {
     "id": 97,
@@ -4345,12 +4616,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "RUANG TAMU UNIVERSITAS MUHAMMADIYAH SUKABUMI",
-    "lat": -6.92708,
-    "lng": 106.91081,
+    "lat": -6.92456,
+    "lng": 106.91528,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENANDATANGANAN KERJASAMA DENGAN FAKULTAS KESEHATAN UNIVERSITAS MUHAMMADIYAH • TEMPAT KEGIATAN • RUANG TAMU UNIVERSITAS MUHAMMADIYAH SUKABUMI • WAKTU GIAT • Senin/ 4 Maret 2024 • Pendampingan"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENANDATANGANAN KERJASAMA DENGAN FAKULTAS KESEHATAN UNIVERSITAS MUHAMMADIYAH • TEMPAT KEGIATAN • RUANG TAMU UNIVERSITAS MUHAMMADIYAH SUKABUMI • WAKTU GIAT • Senin/ 4 Maret 2024 • Pendampingan",
+    "kelurahan": "Benteng"
   },
   {
     "id": 96,
@@ -4361,12 +4633,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Baros",
     "location": "Kp pangkalan RT 1/7 kec Baros",
-    "lat": -6.95494,
-    "lng": 106.94157,
+    "lat": -6.96166,
+    "lng": 106.94368,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Evakuasi ular masuk kandang bebek • DAMPAK • Satu ular masuk ke kandang bebek • LOKASI • Kp pangkalan RT 1/7 kec Baros • WAKTU GIAT • Jumat , 1 Maret 2024 • GIAT PMI • Assessment"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Evakuasi ular masuk kandang bebek • DAMPAK • Satu ular masuk ke kandang bebek • LOKASI • Kp pangkalan RT 1/7 kec Baros • WAKTU GIAT • Jumat , 1 Maret 2024 • GIAT PMI • Assessment",
+    "kelurahan": "Baros"
   },
   {
     "id": 94,
@@ -4377,12 +4650,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Lapang Futsal SMPN 7 Kota Sukabumi",
-    "lat": -6.93773,
-    "lng": 106.91484,
+    "lat": -6.9229,
+    "lng": 106.91534,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENDAMPINGAN TIM PP DAN AMBULANS SPIRTUS CHAMPIONSHIP SMPN 7 KOTA SUKABUMI (Turnamen Futsal antar SD/MI / Sederajat tingkat ko/kab) • TEMPAT KEGIATAN • Lapang Futsal SMPN 7 Kota Sukabumi • WAKTU GIAT"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENDAMPINGAN TIM PP DAN AMBULANS SPIRTUS CHAMPIONSHIP SMPN 7 KOTA SUKABUMI (Turnamen Futsal antar SD/MI / Sederajat tingkat ko/kab) • TEMPAT KEGIATAN • Lapang Futsal SMPN 7 Kota Sukabumi • WAKTU GIAT",
+    "kelurahan": "Benteng"
   },
   {
     "id": 95,
@@ -4391,14 +4665,15 @@ window.PMI_DATA = [
     "month": "2024-02",
     "title": "GIAT PENGANTARAN PASIEN",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.91004,
-    "lng": 106.93016,
+    "lat": -6.93452,
+    "lng": 106.92391,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN PASIEN • LOKASI PENJEMPUTAN • PEMOHON/PENELEPON • Kang Dani Sibat Warudoyong • LOKASI PENGANTARAN • RSUD Syamsudin SH • WAKTU • Senin / 26 Januari 2024 pukul 15.30 WIB • Penerima manfaat"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN PASIEN • LOKASI PENJEMPUTAN • PEMOHON/PENELEPON • Kang Dani Sibat Warudoyong • LOKASI PENGANTARAN • RSUD Syamsudin SH • WAKTU • Senin / 26 Januari 2024 pukul 15.30 WIB • Penerima manfaat",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 93,
@@ -4409,12 +4684,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Area Camping Ground Pemda - pondok halimun",
-    "lat": -6.92252,
-    "lng": 106.91566,
+    "lat": -6.92429,
+    "lng": 106.91528,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENDAMPINGAN TIM PP DAN AMBULANS • TEMPAT KEGIATAN • Area Camping Ground Pemda - pondok halimun • WAKTU GIAT • Sabtu - Minggu / 24 - 25 Februari 2024 • PENERIMA MANFAAT • Peserta EKSMA II (eksekursi mahasiswa) Manajemen Universit"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • PENDAMPINGAN TIM PP DAN AMBULANS • TEMPAT KEGIATAN • Area Camping Ground Pemda - pondok halimun • WAKTU GIAT • Sabtu - Minggu / 24 - 25 Februari 2024 • PENERIMA MANFAAT • Peserta EKSMA II (eksekursi mahasiswa) Manajemen Universit",
+    "kelurahan": "Benteng"
   },
   {
     "id": 92,
@@ -4425,12 +4701,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Baros",
     "location": "1. Kp pangkalan RT 1 RW 6 Kel sudajaya hilir",
-    "lat": -6.96111,
-    "lng": 106.92861,
+    "lat": -6.95713,
+    "lng": 106.92186,
     "liters": 0,
     "kk": 2,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • KEGIATAN • DISTRIBUSI BANTUAN LOGISTIK • LOKASI • 1. Kp pangkalan RT 1 RW 6 Kel sudajaya hilir • 2. Kp pangkalan RT 1 RW 7 Kel jayamekar • WAKTU GIAT • Sabtu , 17 Februari 2024 • 17.00 - 17.30 WIB • JENIS BANTUAN"
+    "summary": "PMI KOTA SUKABUMI • KEGIATAN • DISTRIBUSI BANTUAN LOGISTIK • LOKASI • 1. Kp pangkalan RT 1 RW 6 Kel sudajaya hilir • 2. Kp pangkalan RT 1 RW 7 Kel jayamekar • WAKTU GIAT • Sabtu , 17 Februari 2024 • 17.00 - 17.30 WIB • JENIS BANTUAN",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 91,
@@ -4441,12 +4718,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "terdampak",
-    "lat": -6.92578,
-    "lng": 106.92476,
+    "lat": -6.93543,
+    "lng": 106.92939,
     "liters": 0,
     "kk": 2,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam hal ini dalam pro"
+    "summary": "EMERGENCY RESPON UNIT PMI KOTA SUKABUMI • KEJADIAN • Banjir • PENYEBAB • Hujan dengan intensitas lebat dengan frekuensi waktu yang cukup lama mengakibatkan luapan air dibeberapa titik kota Sukabumi, PMI kota Sukabumi membantu pemerintah dalam hal ini dalam pro",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 90,
@@ -4457,12 +4735,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Citamiang",
     "location": "Wilayah Kec. Citamiang, Kota Sukabumi",
-    "lat": -6.94035,
-    "lng": 106.92075,
+    "lat": -6.93676,
+    "lng": 106.92779,
     "liters": 0,
     "kk": 4,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan Logistik Untuk Korban bencana kebakaran di GG Semar Kel Citamiang Kec Citamiang • JENIS BANTUAN • 4 Paket Hygine kit • GIAT PMI • Mendistribusikan Bantuan logistik • WAKTU KEGIATAN"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan Logistik Untuk Korban bencana kebakaran di GG Semar Kel Citamiang Kec Citamiang • JENIS BANTUAN • 4 Paket Hygine kit • GIAT PMI • Mendistribusikan Bantuan logistik • WAKTU KEGIATAN",
+    "kelurahan": "Citamiang"
   },
   {
     "id": 89,
@@ -4471,14 +4750,15 @@ window.PMI_DATA = [
     "month": "2024-02",
     "title": "GIAT PENGANTARAN JENAZAH",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.92262,
-    "lng": 106.9378,
+    "lat": -6.93301,
+    "lng": 106.92311,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Instalansi Jenazah RSUD SYAMSUDIN SH • PEMOHON/PENELEPON • Pa Ismail acus / pengurus PMI Kec Warudoyong • LOKASI PENGANTARAN • Rumah Duka di Jl Saniin GG mesjid Kel benteng Kec warudoyon"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Instalansi Jenazah RSUD SYAMSUDIN SH • PEMOHON/PENELEPON • Pa Ismail acus / pengurus PMI Kec Warudoyong • LOKASI PENGANTARAN • Rumah Duka di Jl Saniin GG mesjid Kel benteng Kec warudoyon",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 88,
@@ -4489,12 +4769,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "PENANGANGAN",
-    "lat": -6.93062,
-    "lng": 106.91965,
+    "lat": -6.92751,
+    "lng": 106.92324,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "EMERGENCY RESPON PMI KOTA SUKABUMI • PENELPON • kang Riga , Pers • KORBAN/PENYINTAS • Staf Sekda Kota Sukabumi • LOKASI PENANGANGAN • PMI KOTA SUKABUMI • TKP Laka • Di pertigaan jalan nyomplong • WAKTU • Senin / 29 Januari 2024 Pukul 11.50"
+    "summary": "EMERGENCY RESPON PMI KOTA SUKABUMI • PENELPON • kang Riga , Pers • KORBAN/PENYINTAS • Staf Sekda Kota Sukabumi • LOKASI PENANGANGAN • PMI KOTA SUKABUMI • TKP Laka • Di pertigaan jalan nyomplong • WAKTU • Senin / 29 Januari 2024 Pukul 11.50",
+    "kelurahan": "Nyomplong"
   },
   {
     "id": 87,
@@ -4505,12 +4786,13 @@ window.PMI_DATA = [
     "category": "Sosial & Kemanusiaan",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.9269,
-    "lng": 106.91162,
+    "lat": -6.93295,
+    "lng": 106.92318,
     "liters": 0,
     "kk": 45,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan Logistik Untuk Korban bencana angin Puting beliung di jl Parahita kp Cibitung Kel Cibereum Hilir Kec Cibereum Kota Sukabumi • JENIS BANTUAN • 45 Paket Hygine kit • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan Logistik Untuk Korban bencana angin Puting beliung di jl Parahita kp Cibitung Kel Cibereum Hilir Kec Cibereum Kota Sukabumi • JENIS BANTUAN • 45 Paket Hygine kit • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 86,
@@ -4521,12 +4803,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93279,
-    "lng": 106.91237,
+    "lat": -6.93278,
+    "lng": 106.92359,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Belukar Camp Pondok Halimun • NAMA KEGIATAN • BLUE CAMP HIMPUNAN MAHASISWA TEKNIK INFORMATIKA UNIVERSITAS GUNADARMA • WAKTU • Jumat - Minggu/ 26 - 28 Januari 2024 • GIAT PMI • Siaga tim pertolongan pertama"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Belukar Camp Pondok Halimun • NAMA KEGIATAN • BLUE CAMP HIMPUNAN MAHASISWA TEKNIK INFORMATIKA UNIVERSITAS GUNADARMA • WAKTU • Jumat - Minggu/ 26 - 28 Januari 2024 • GIAT PMI • Siaga tim pertolongan pertama",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 85,
@@ -4537,12 +4820,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93155,
-    "lng": 106.91269,
+    "lat": -6.93274,
+    "lng": 106.92372,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Bumi Mandiri Sukabumi Kadudampit • NAMA KEGIATAN • Pendampingan Tim Pertolongan Pertama Karyawan Napoly Furniture Sukabumi • WAKTU • Minggu , 21 Januari 2024 • Pukul 09.00 - 16.00 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Bumi Mandiri Sukabumi Kadudampit • NAMA KEGIATAN • Pendampingan Tim Pertolongan Pertama Karyawan Napoly Furniture Sukabumi • WAKTU • Minggu , 21 Januari 2024 • Pukul 09.00 - 16.00 WIB • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 84,
@@ -4553,12 +4837,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.92162,
-    "lng": 106.94263,
+    "lat": -6.91228,
+    "lng": 106.93633,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RUMAH PASIEN DI KP NAGRAK TAMAN BAHAGIA • PEMOHON/PENELEPON • H Suranto • TEMPAT RUJUKAN: RSUD SYAMSUDIN SH • NAMA • USIA • +- 55 tahun • WAKTU • Kamis , 18 Januari 2024"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RUMAH PASIEN DI KP NAGRAK TAMAN BAHAGIA • PEMOHON/PENELEPON • H Suranto • TEMPAT RUJUKAN: RSUD SYAMSUDIN SH • NAMA • USIA • +- 55 tahun • WAKTU • Kamis , 18 Januari 2024",
+    "kelurahan": "Cikole"
   },
   {
     "id": 83,
@@ -4569,12 +4854,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.93056,
-    "lng": 106.90902,
+    "lat": -6.92391,
+    "lng": 106.91702,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Rumah duka jenazah di Parung seah • PEMOHON/PENELEPON • Ketua bidang PB / kepala dinas perhubungan kota Sukabumi @⁨Haji Imron Dishub⁩ • LOKASI PENGANTARAN"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT PENGANTARAN JENAZAH • LOKASI PENJEMPUTAN • Rumah duka jenazah di Parung seah • PEMOHON/PENELEPON • Ketua bidang PB / kepala dinas perhubungan kota Sukabumi @⁨Haji Imron Dishub⁩ • LOKASI PENGANTARAN",
+    "kelurahan": "Benteng"
   },
   {
     "id": 82,
@@ -4585,12 +4871,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.92554,
-    "lng": 106.92897,
+    "lat": -6.91622,
+    "lng": 106.93616,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RUANG REKONFU RS SETUKPA BHAYANGKARA • PEMOHON/PENELEPON • Pa Nanang BPBD (Kaka ipar pasien) • TEMPAT RUJUKAN: RSUD SYAMSUDIN SH • NAMA • USIA • +- 35 tahun"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RUANG REKONFU RS SETUKPA BHAYANGKARA • PEMOHON/PENELEPON • Pa Nanang BPBD (Kaka ipar pasien) • TEMPAT RUJUKAN: RSUD SYAMSUDIN SH • NAMA • USIA • +- 35 tahun",
+    "kelurahan": "Cikole"
   },
   {
     "id": 80,
@@ -4601,12 +4888,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.91477,
-    "lng": 106.93031,
+    "lat": -6.91374,
+    "lng": 106.9295,
     "liters": 0,
     "kk": 5,
     "jiwa": 11,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan Logistik Untuk Korban Rumah Kebakaran di GG Kaswari 05/05 Kel selabatu kec cikole • JENIS BANTUAN • 8 box Hygine Kits • WAKTU KEGIATAN • Minggu , 14 Januari 2024 • Pukul 13.00 Wib"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Distribusi Bantuan Logistik Untuk Korban Rumah Kebakaran di GG Kaswari 05/05 Kel selabatu kec cikole • JENIS BANTUAN • 8 box Hygine Kits • WAKTU KEGIATAN • Minggu , 14 Januari 2024 • Pukul 13.00 Wib",
+    "kelurahan": "Selabatu"
   },
   {
     "id": 81,
@@ -4617,12 +4905,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Gunungpuyuh",
     "location": "Sungai Cipelang area pabrik es saripetojo",
-    "lat": -6.9126,
-    "lng": 106.91499,
+    "lat": -6.91395,
+    "lng": 106.91737,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Evakuasi 2 orang terjebak di sungai • LOKASI • Sungai Cipelang area pabrik es saripetojo • WAKTU • Minggu , 14 Januari 2024 • WAKTU RESPON • 20.24 WIB • Kronologis Kejadian"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Evakuasi 2 orang terjebak di sungai • LOKASI • Sungai Cipelang area pabrik es saripetojo • WAKTU • Minggu , 14 Januari 2024 • WAKTU RESPON • 20.24 WIB • Kronologis Kejadian",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 79,
@@ -4633,12 +4922,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "GG Kaswari 05/05 Kel selabatu kec cikole",
-    "lat": -6.92237,
-    "lng": 106.94224,
+    "lat": -6.91212,
+    "lng": 106.93068,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran rumah • LOKASI • GG Kaswari 05/05 Kel selabatu kec cikole • WAKTU • Jumat, 12 Januari 2024 • WAKTU RESPON • 18.00 WIB • PENYEBAB • Kebakaran lahan masih dalam penyelidikan l"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran rumah • LOKASI • GG Kaswari 05/05 Kel selabatu kec cikole • WAKTU • Jumat, 12 Januari 2024 • WAKTU RESPON • 18.00 WIB • PENYEBAB • Kebakaran lahan masih dalam penyelidikan l",
+    "kelurahan": "Selabatu"
   },
   {
     "id": 78,
@@ -4649,12 +4939,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.92537,
-    "lng": 106.91924,
+    "lat": -6.9321,
+    "lng": 106.9251,
     "liters": 0,
     "kk": 0,
     "jiwa": 2,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl Nagrak taman bahagia Kel benteng kec warudoyong • PEMOHON/PENELEPON • H Suranto • TEMPAT RUJUKAN • RS KARTIKA KASIH • NAMA • USIA • +- 40 tahun • WAKTU"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl Nagrak taman bahagia Kel benteng kec warudoyong • PEMOHON/PENELEPON • H Suranto • TEMPAT RUJUKAN • RS KARTIKA KASIH • NAMA • USIA • +- 40 tahun • WAKTU",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 75,
@@ -4663,14 +4954,15 @@ window.PMI_DATA = [
     "month": "2023-12",
     "title": "GIAT CREW AMBULANCE",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Baros",
     "location": "PENJEMPUTAN",
-    "lat": -6.92775,
-    "lng": 106.93452,
+    "lat": -6.96142,
+    "lng": 106.94377,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Perum baros kencana blok 2 • PEMOHON/PENELEPON • Kang Januar (staf udd PMI ) • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH • NAMA • Tn Rian • USIA • +- 30 tahun • WAKTU"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Perum baros kencana blok 2 • PEMOHON/PENELEPON • Kang Januar (staf udd PMI ) • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH • NAMA • Tn Rian • USIA • +- 30 tahun • WAKTU",
+    "kelurahan": "Baros"
   },
   {
     "id": 76,
@@ -4681,12 +4973,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92455,
-    "lng": 106.91833,
+    "lat": -6.93246,
+    "lng": 106.92404,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • OPROOM SEKRETARIAT DAERAH KOTA SUKABUMI • NAMA KEGIATAN • APEL GELAR PASUKAN TINGKAT KOTA SUKABUMI DALAM RANGKA PENGAMANAN TAHUN BARU 2024 • WAKTU • Minggu , 31 Desember 2023 • GIAT PMI • Siaga ambulance"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • OPROOM SEKRETARIAT DAERAH KOTA SUKABUMI • NAMA KEGIATAN • APEL GELAR PASUKAN TINGKAT KOTA SUKABUMI DALAM RANGKA PENGAMANAN TAHUN BARU 2024 • WAKTU • Minggu , 31 Desember 2023 • GIAT PMI • Siaga ambulance",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 77,
@@ -4697,12 +4990,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.9188,
-    "lng": 106.91822,
+    "lat": -6.93255,
+    "lng": 106.92304,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "<Media omitted> • PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Minggu/ 31 Desember 2023 • Updat pukul : 18.43 WIB"
+    "summary": "<Media omitted> • PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Minggu/ 31 Desember 2023 • Updat pukul : 18.43 WIB",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 74,
@@ -4713,12 +5007,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93229,
-    "lng": 106.92223,
+    "lat": -6.93239,
+    "lng": 106.92323,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Sabtu / 30 Desember 2023 • Updat pukul : 09.22 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Sabtu / 30 Desember 2023 • Updat pukul : 09.22 WIB • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 73,
@@ -4729,12 +5024,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92991,
-    "lng": 106.91556,
+    "lat": -6.93079,
+    "lng": 106.92302,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Jumat / 29 Desember 2023 • Updat pukul : 08.26 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Jumat / 29 Desember 2023 • Updat pukul : 08.26 WIB • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 72,
@@ -4745,12 +5041,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92171,
-    "lng": 106.91328,
+    "lat": -6.93428,
+    "lng": 106.92454,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Rabu / 27 Desember 2023 • Updat pukul : 08.24 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Rabu / 27 Desember 2023 • Updat pukul : 08.24 WIB • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 71,
@@ -4761,12 +5058,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93229,
-    "lng": 106.9181,
+    "lat": -6.93352,
+    "lng": 106.92256,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Selasa / 26 Desember 2023 • Updat pukul : 08.11 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Selasa / 26 Desember 2023 • Updat pukul : 08.11 WIB • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 70,
@@ -4777,12 +5075,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92815,
-    "lng": 106.90602,
+    "lat": -6.93369,
+    "lng": 106.92436,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Senin / 25 Desember 2023 • Updat pukul : 08.22 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Senin / 25 Desember 2023 • Updat pukul : 08.22 WIB • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 69,
@@ -4793,12 +5092,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92614,
-    "lng": 106.91649,
+    "lat": -6.93471,
+    "lng": 106.92305,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Minggu/ 24 Desember 2023 • Updat pukul : 09.49 WIB • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Posko utama gedung juang Kota Sukabumi • NAMA KEGIATAN • Siaga OPS lilin Lodaya NATARU tahun 2023 tingkat kota Sukabumi • WAKTU • Minggu/ 24 Desember 2023 • Updat pukul : 09.49 WIB • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 67,
@@ -4809,12 +5109,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.9184,
-    "lng": 106.93067,
+    "lat": -6.9107,
+    "lng": 106.93743,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • GEDUNG ANYELIR RSUD SYAMSUDIN SH • PEMOHON/PENELEPON • Ibu Inez • TUJUAN • NAMA • Tn Iskandar • USIA • +- 70 th • WAKTU • Sabtu , 23 Desember 2023 • Pukul 13.15 WIB"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • GEDUNG ANYELIR RSUD SYAMSUDIN SH • PEMOHON/PENELEPON • Ibu Inez • TUJUAN • NAMA • Tn Iskandar • USIA • +- 70 th • WAKTU • Sabtu , 23 Desember 2023 • Pukul 13.15 WIB",
+    "kelurahan": "Cikole"
   },
   {
     "id": 68,
@@ -4825,12 +5126,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.93223,
-    "lng": 106.91069,
+    "lat": -6.92344,
+    "lng": 106.91499,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RUANG MINA ABUDZAR RSI ASSYIFA • PEMOHON/PENELEPON • Istri pasien • TUJUAN • Rumah Pasien Di perum karang kencana blok A 20 • NAMA • USIA • +- 70 th • WAKTU"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RUANG MINA ABUDZAR RSI ASSYIFA • PEMOHON/PENELEPON • Istri pasien • TUJUAN • Rumah Pasien Di perum karang kencana blok A 20 • NAMA • USIA • +- 70 th • WAKTU",
+    "kelurahan": "Benteng"
   },
   {
     "id": 64,
@@ -4839,14 +5141,15 @@ window.PMI_DATA = [
     "month": "2023-12",
     "title": "PLt KETUA PMI KOTA SUKABUMI DAN JAJARAN PENGURUS PMI KOTA SUKABUMI",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cibeureum",
+    "kecamatan": "Baros",
     "location": "Wilayah Kec. Cibeureum, Kota Sukabumi",
-    "lat": -6.94427,
-    "lng": 106.95782,
+    "lat": -6.95493,
+    "lng": 106.92136,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "NAMA KEGIATAN • APEL GELAR PASUKAN OPERASI LILIN LODAYA 2023 TINGKAT POLRES SUKABUMI KOTA • LOKASI KEGIATAN • Lapangan terminal type A • WAKTU • Rabu , 21 Desember 2023 • PENGURUS PENDAMPING • Ketua Bidang PB : H Imran Whardani"
+    "summary": "NAMA KEGIATAN • APEL GELAR PASUKAN OPERASI LILIN LODAYA 2023 TINGKAT POLRES SUKABUMI KOTA • LOKASI KEGIATAN • Lapangan terminal type A • WAKTU • Rabu , 21 Desember 2023 • PENGURUS PENDAMPING • Ketua Bidang PB : H Imran Whardani",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 65,
@@ -4857,12 +5160,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92841,
-    "lng": 106.92036,
+    "lat": -6.93269,
+    "lng": 106.92323,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Terminal type A kota Sukabumi • NAMA KEGIATAN • APEL GELAR PASUKAN OPERASI LILIN LODAYA 2023 TINGKAT POLRES SUKABUMI KOTA DALAM RANGKA PENGAMANAN NATAL 2023 DAN TAHUN BARU 2024 • WAKTU • Kamis , 21 Desember 2023"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Terminal type A kota Sukabumi • NAMA KEGIATAN • APEL GELAR PASUKAN OPERASI LILIN LODAYA 2023 TINGKAT POLRES SUKABUMI KOTA DALAM RANGKA PENGAMANAN NATAL 2023 DAN TAHUN BARU 2024 • WAKTU • Kamis , 21 Desember 2023",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 66,
@@ -4871,14 +5175,15 @@ window.PMI_DATA = [
     "month": "2023-12",
     "title": "GIAT CREW AMBULANCE",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Gunungpuyuh",
+    "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.92079,
-    "lng": 106.91069,
+    "lat": -6.92357,
+    "lng": 106.91478,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl benteng kidul • PEMOHON/PENELEPON • Ketua PMI (H. Suranto) • TEMPAT RUJUKAN • RS SETUKPA BHAYANGKARA • NAMA • USIA • +- 11 bulan • WAKTU • Kamis , 21 Desember 2023"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl benteng kidul • PEMOHON/PENELEPON • Ketua PMI (H. Suranto) • TEMPAT RUJUKAN • RS SETUKPA BHAYANGKARA • NAMA • USIA • +- 11 bulan • WAKTU • Kamis , 21 Desember 2023",
+    "kelurahan": "Benteng"
   },
   {
     "id": 62,
@@ -4889,12 +5194,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.91696,
-    "lng": 106.94001,
+    "lat": -6.91662,
+    "lng": 106.93648,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • PEMOHON/PENELEPON • Ibu Inez • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH • NAMA • Tn Iskandar • USIA • +- 70 th • WAKTU • Rabu , 20 Desember 2023 • Pukul 09.15 WIB"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • PEMOHON/PENELEPON • Ibu Inez • TEMPAT RUJUKAN • RSUD SYAMSUDIN SH • NAMA • Tn Iskandar • USIA • +- 70 th • WAKTU • Rabu , 20 Desember 2023 • Pukul 09.15 WIB",
+    "kelurahan": "Cikole"
   },
   {
     "id": 63,
@@ -4905,12 +5211,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.92148,
-    "lng": 106.90726,
+    "lat": -6.92435,
+    "lng": 106.91621,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Perum karang kencana blok 20 no 16 • PEMOHON/PENELEPON • Ketua PMI • TEMPAT RUJUKAN • RSI ASSYIFA • NAMA • USIA • +- 70 th • WAKTU • Selasa , 19 Desember 2023"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Perum karang kencana blok 20 no 16 • PEMOHON/PENELEPON • Ketua PMI • TEMPAT RUJUKAN • RSI ASSYIFA • NAMA • USIA • +- 70 th • WAKTU • Selasa , 19 Desember 2023",
+    "kelurahan": "Benteng"
   },
   {
     "id": 60,
@@ -4921,12 +5228,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92887,
-    "lng": 106.92275,
+    "lat": -6.93245,
+    "lng": 106.92273,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Lapang Manunggal Kodim 0607 / Kota Sukabumi • NAMA KEGIATAN • APEL SIAGA DALAM RANGKA MENGHADAPI BENCANA ALAM WILAYAH KODAM III/SILIWANGI • WAKTU • Jumat , 8 Desember 2023 • GIAT PMI • Siaga ambulance"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Lapang Manunggal Kodim 0607 / Kota Sukabumi • NAMA KEGIATAN • APEL SIAGA DALAM RANGKA MENGHADAPI BENCANA ALAM WILAYAH KODAM III/SILIWANGI • WAKTU • Jumat , 8 Desember 2023 • GIAT PMI • Siaga ambulance",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 61,
@@ -4937,12 +5245,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.9251,
-    "lng": 106.91445,
+    "lat": -6.93376,
+    "lng": 106.92317,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "NAMA KEGIATAN • APEL SIAGA DALAM RANGKA MENGHADAPI BENCANA ALAM DI WILAYAH KODAM III/ SILIWANGI • LOKASI KEGIATAN • Lapang manunggal kodim 0607/kota Sukabumi • WAKTU • Jumat , 8 Desember 2023 • PENGURUS PENDAMPING • Ketua Bidang PB : H Imran Whardani"
+    "summary": "NAMA KEGIATAN • APEL SIAGA DALAM RANGKA MENGHADAPI BENCANA ALAM DI WILAYAH KODAM III/ SILIWANGI • LOKASI KEGIATAN • Lapang manunggal kodim 0607/kota Sukabumi • WAKTU • Jumat , 8 Desember 2023 • PENGURUS PENDAMPING • Ketua Bidang PB : H Imran Whardani",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 59,
@@ -4953,12 +5262,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.92298,
-    "lng": 106.92793,
+    "lat": -6.9117,
+    "lng": 106.93685,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RSUD Syamsudin SH • PEMOHON/PENELEPON • Keluarga pasien ibu tine • TUJUAN • Rumah Pasien • NAMA • USIA • +- 63 th • WAKTU • Rabu , 6 Desember 2023 • Penerima manfaat"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RSUD Syamsudin SH • PEMOHON/PENELEPON • Keluarga pasien ibu tine • TUJUAN • Rumah Pasien • NAMA • USIA • +- 63 th • WAKTU • Rabu , 6 Desember 2023 • Penerima manfaat",
+    "kelurahan": "Cikole"
   },
   {
     "id": 58,
@@ -4969,12 +5279,13 @@ window.PMI_DATA = [
     "category": "Fogging & Lingkungan",
     "kecamatan": "Warudoyong",
     "location": "Kantor Dinas Perhubungan Kota Sukabumi",
-    "lat": -6.92278,
-    "lng": 106.90782,
+    "lat": -6.92436,
+    "lng": 106.91515,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT : pelayanan fogging • LOKASI • Kantor Dinas Perhubungan Kota Sukabumi • WAKTU • Sabtu / 2 Desember 2023 • TIBA DI LOKASI : 08.45 WIB • WAKTU GIAT • 1. 09.15 - 10.30 WIB • PENERIMA MANFAAT • Kantor Dinas Perhubungan Kota Sukabumi"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT : pelayanan fogging • LOKASI • Kantor Dinas Perhubungan Kota Sukabumi • WAKTU • Sabtu / 2 Desember 2023 • TIBA DI LOKASI : 08.45 WIB • WAKTU GIAT • 1. 09.15 - 10.30 WIB • PENERIMA MANFAAT • Kantor Dinas Perhubungan Kota Sukabumi",
+    "kelurahan": "Benteng"
   },
   {
     "id": 56,
@@ -4985,12 +5296,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92591,
-    "lng": 106.9192,
+    "lat": -6.93349,
+    "lng": 106.92334,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "NAMA KEGIATAN • SEMINAR PERINGATAN HARI AIDS SEDUNIA • LOKASI KEGIATAN • Ball room hotel horison Sukabumi • WAKTU • Jumat , 1 Desember 2023 • GIAT PLT KETUA PMI • 1. Menghadiri kegiatan seminar peringatan hari Aids sedunia tingkat kota Sukabumi"
+    "summary": "NAMA KEGIATAN • SEMINAR PERINGATAN HARI AIDS SEDUNIA • LOKASI KEGIATAN • Ball room hotel horison Sukabumi • WAKTU • Jumat , 1 Desember 2023 • GIAT PLT KETUA PMI • 1. Menghadiri kegiatan seminar peringatan hari Aids sedunia tingkat kota Sukabumi",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 57,
@@ -4999,14 +5311,15 @@ window.PMI_DATA = [
     "month": "2023-12",
     "title": "GIAT CREW AMBULANCE",
     "category": "Ambulans & Siaga Medis",
-    "kecamatan": "Cikole",
+    "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.90799,
-    "lng": 106.9328,
+    "lat": -6.93153,
+    "lng": 106.92402,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RSUD Syamsudin SH • PEMOHON/PENELEPON • Dani (Relawan sibat kecamatan warudoyong ) • TUJUAN • Rumah Pasien • NAMA • USIA • +- 63 th • WAKTU • Jumat , 1 Desember 2023"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • RSUD Syamsudin SH • PEMOHON/PENELEPON • Dani (Relawan sibat kecamatan warudoyong ) • TUJUAN • Rumah Pasien • NAMA • USIA • +- 63 th • WAKTU • Jumat , 1 Desember 2023",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 55,
@@ -5017,12 +5330,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93458,
-    "lng": 106.90769,
+    "lat": -6.9306,
+    "lng": 106.92357,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "NAMA KEGIATAN • Bimtek pendataan relawan PMI provinsi Jawa Barat • LOKASI KEGIATAN • Aula PMI provinsi Jawa Barat • WAKTU • Rabu , 29 November 2023 pukul 10.00 s/d 16.30 WIB • GIAT • 1. Melakukan aktivasi email tim database relawan PMI provinsi Jawa"
+    "summary": "NAMA KEGIATAN • Bimtek pendataan relawan PMI provinsi Jawa Barat • LOKASI KEGIATAN • Aula PMI provinsi Jawa Barat • WAKTU • Rabu , 29 November 2023 pukul 10.00 s/d 16.30 WIB • GIAT • 1. Melakukan aktivasi email tim database relawan PMI provinsi Jawa",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 54,
@@ -5033,12 +5347,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Baros",
     "location": "Wilayah Kec. Baros, Kota Sukabumi",
-    "lat": -6.9619,
-    "lng": 106.94682,
+    "lat": -6.96058,
+    "lng": 106.92585,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Pangkalan, Rt/Rw.02/07 Kel.Jayamekar Kec.Baros • NAMA KEGIATAN • Snake Rescue 🐍 • WAKTU • Sabtu, 18 November 2023 (pukul 21.00 s.d 22.08 WIB) • GIAT PMI • Siaga posko PMI • 1. Nur iman • 2. Anam"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Pangkalan, Rt/Rw.02/07 Kel.Jayamekar Kec.Baros • NAMA KEGIATAN • Snake Rescue 🐍 • WAKTU • Sabtu, 18 November 2023 (pukul 21.00 s.d 22.08 WIB) • GIAT PMI • Siaga posko PMI • 1. Nur iman • 2. Anam",
+    "kelurahan": "Jayamekar"
   },
   {
     "id": 53,
@@ -5049,12 +5364,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cibeureum",
     "location": "Kejadian: jln cibuntu RT 02 ,RT 03 RW 01 kelurahan Sindang palay kecamatan Cibeureum kota ",
-    "lat": -6.94274,
-    "lng": 106.9508,
+    "lat": -6.95413,
+    "lng": 106.9487,
     "liters": 0,
     "kk": 1,
     "jiwa": 6,
-    "summary": "Perihal : Banjir limpasan • Waktu Kejadian: Jum'at tanggal 24 November 2023 ±pukul 15.30 WIB • Waktu Penanganan: Jum'at tanggal 24 November 2023 pukul 17.06 WIB • Tempat Kejadian: jln cibuntu RT 02 ,RT 03 RW 01 kelurahan Sindang palay kecamatan Cibeureum kota "
+    "summary": "Perihal : Banjir limpasan • Waktu Kejadian: Jum'at tanggal 24 November 2023 ±pukul 15.30 WIB • Waktu Penanganan: Jum'at tanggal 24 November 2023 pukul 17.06 WIB • Tempat Kejadian: jln cibuntu RT 02 ,RT 03 RW 01 kelurahan Sindang palay kecamatan Cibeureum kota ",
+    "kelurahan": "Sindangpalay"
   },
   {
     "id": 52,
@@ -5070,7 +5386,8 @@ window.PMI_DATA = [
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "NAMA KEGIATAN • LATIHAN GABUNGAN PMR WORA MADYA KOTA DAN KABUPATEN SUKABUMI • LOKASI KEGIATAN • Aula SMKN 1 KOTA SUKABUMI • WAKTU • Sabtu , 4 November 2023 • GIAT PLT KETUA PMI • 1. Memberi sambutan dan Membuka kegiatan latihan gabungan PMR tingkat kota dan ka"
+    "summary": "NAMA KEGIATAN • LATIHAN GABUNGAN PMR WORA MADYA KOTA DAN KABUPATEN SUKABUMI • LOKASI KEGIATAN • Aula SMKN 1 KOTA SUKABUMI • WAKTU • Sabtu , 4 November 2023 • GIAT PLT KETUA PMI • 1. Memberi sambutan dan Membuka kegiatan latihan gabungan PMR tingkat kota dan ka",
+    "kelurahan": "Luar Kota / TDB"
   },
   {
     "id": 49,
@@ -5081,12 +5398,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.91489,
-    "lng": 106.94139,
+    "lat": -6.91429,
+    "lng": 106.93743,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Upacara Peringatan Hari Sumpah Pemuda Tahun 2023 Tingkat Kota Sukabumi • LOKASI KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU • Sabtu , 28 Oktober 2023 • GIAT PMI • 1. Menjadi Peserta Upacara"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Upacara Peringatan Hari Sumpah Pemuda Tahun 2023 Tingkat Kota Sukabumi • LOKASI KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU • Sabtu , 28 Oktober 2023 • GIAT PMI • 1. Menjadi Peserta Upacara",
+    "kelurahan": "Cikole"
   },
   {
     "id": 50,
@@ -5097,12 +5415,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.92324,
-    "lng": 106.94064,
+    "lat": -6.91334,
+    "lng": 106.93747,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "NAMA KEGIATAN • Upacara Peringatan Hari Sumpah Pemuda Tahun 2023 Tingkat Kota Sukabumi • LOKASI KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU • Sabtu , 28 Oktober 2023 • GIAT PLT KETUA PMI • 1. Menghadiri Undangan Hari Sumpah Pemuda Tahun 2023 Tingkat Kota S"
+    "summary": "NAMA KEGIATAN • Upacara Peringatan Hari Sumpah Pemuda Tahun 2023 Tingkat Kota Sukabumi • LOKASI KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU • Sabtu , 28 Oktober 2023 • GIAT PLT KETUA PMI • 1. Menghadiri Undangan Hari Sumpah Pemuda Tahun 2023 Tingkat Kota S",
+    "kelurahan": "Cikole"
   },
   {
     "id": 51,
@@ -5113,12 +5432,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Komplek Danalaga Sqware Pajagalan Kelurahan Nyomplong Kecamatan Warudoyong",
-    "lat": -6.92141,
-    "lng": 106.91473,
+    "lat": -6.93167,
+    "lng": 106.92262,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Rumah Perkumpulan Yong Chun Sukabumi • LOKASI • Komplek Danalaga Sqware Pajagalan Kelurahan Nyomplong Kecamatan Warudoyong • WAKTU • Sabtu, 28 Oktober 2023"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Rumah Perkumpulan Yong Chun Sukabumi • LOKASI • Komplek Danalaga Sqware Pajagalan Kelurahan Nyomplong Kecamatan Warudoyong • WAKTU • Sabtu, 28 Oktober 2023",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 48,
@@ -5129,12 +5449,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.9315,
-    "lng": 106.91932,
+    "lat": -6.93036,
+    "lng": 106.92386,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • MTSN 1 kota Sukabumi • NAMA KEGIATAN • Pelatihan SPAB bagi peserta LDKS OSIS dan MPK MTSN 1 Kota Sukabumi • WAKTU • Jumat / 27 Oktober 2023 pukul 08.00 - 10.00 WIB • MATERI YANG DISAMPAIKAN • Pengantar terminologi bencana"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • MTSN 1 kota Sukabumi • NAMA KEGIATAN • Pelatihan SPAB bagi peserta LDKS OSIS dan MPK MTSN 1 Kota Sukabumi • WAKTU • Jumat / 27 Oktober 2023 pukul 08.00 - 10.00 WIB • MATERI YANG DISAMPAIKAN • Pengantar terminologi bencana",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 45,
@@ -5145,12 +5466,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92117,
-    "lng": 106.9139,
+    "lat": -6.93106,
+    "lng": 106.92378,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • lapang rizzy Azahra, Selabintana , Sukabumi • NAMA KEGIATAN • Pendampingan tim medis pelaksanaan manasik haji RA SE kota Sukabumi • WAKTU • Kamis , 26 oktober 2023 (pukul 09.00 s.d 12.00 WIB)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • lapang rizzy Azahra, Selabintana , Sukabumi • NAMA KEGIATAN • Pendampingan tim medis pelaksanaan manasik haji RA SE kota Sukabumi • WAKTU • Kamis , 26 oktober 2023 (pukul 09.00 s.d 12.00 WIB)",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 46,
@@ -5161,12 +5483,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93143,
-    "lng": 106.90557,
+    "lat": -6.93165,
+    "lng": 106.92489,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Kamis, 26 oktober 2023 (pukul 12.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Kamis, 26 oktober 2023 (pukul 12.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 47,
@@ -5177,12 +5500,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Cikundul Girang RW 07 Kelurahan Cikundul Kecamatan Lembursitu",
-    "lat": -6.96273,
-    "lng": 106.90957,
+    "lat": -6.96385,
+    "lng": 106.88495,
     "liters": 5000,
     "kk": 70,
     "jiwa": 330,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Cikundul Girang RW 07 Kelurahan Cikundul Kecamatan Lembursitu • JUMLAH LITER AIR • 5.000 Liter • JUMLAH PERJALANAN • 1 Trip • PENERIMA MANFAAT • /+ 70 KK (RT 01, 02,/RW 7) • Total : 70 KK • /+ 330 Jiwa (RT 01, 02/RW 7)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Cikundul Girang RW 07 Kelurahan Cikundul Kecamatan Lembursitu • JUMLAH LITER AIR • 5.000 Liter • JUMLAH PERJALANAN • 1 Trip • PENERIMA MANFAAT • /+ 70 KK (RT 01, 02,/RW 7) • Total : 70 KK • /+ 330 Jiwa (RT 01, 02/RW 7)",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 43,
@@ -5193,12 +5517,13 @@ window.PMI_DATA = [
     "category": "Relawan & Edukasi",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93599,
-    "lng": 106.92052,
+    "lat": -6.93262,
+    "lng": 106.9247,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • SMK N 2 Kota Sukabumi • NAMA KEGIATAN • TAGANA MASUK SEKOLAH • WAKTU • Rabu , 25 • Oktober 2023 • GIAT PMI • menghadiri undangan Tagana masuk sekolah • 1. Sekretaris PMI kota Sukabumi @6281911818979"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • SMK N 2 Kota Sukabumi • NAMA KEGIATAN • TAGANA MASUK SEKOLAH • WAKTU • Rabu , 25 • Oktober 2023 • GIAT PMI • menghadiri undangan Tagana masuk sekolah • 1. Sekretaris PMI kota Sukabumi @6281911818979",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 44,
@@ -5209,12 +5534,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92571,
-    "lng": 106.90746,
+    "lat": -6.93274,
+    "lng": 106.9237,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Rabu, 25 oktober 2023 (pukul 12.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Rabu, 25 oktober 2023 (pukul 12.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 42,
@@ -5225,12 +5551,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.95956,
-    "lng": 106.903,
+    "lat": -6.96183,
+    "lng": 106.88868,
     "liters": 15000,
     "kk": 302,
     "jiwa": 968,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp Joglo RW 03 Kel Cikundul kecamatan lembursitu • kp baru Cikundul RW 08 Kel Cikundul kecamatan lembursitu • kp Cibodas RW 01 Kel Cikundul kecamatan lembursitu • JUMLAH LITER AIR • 15.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp Joglo RW 03 Kel Cikundul kecamatan lembursitu • kp baru Cikundul RW 08 Kel Cikundul kecamatan lembursitu • kp Cibodas RW 01 Kel Cikundul kecamatan lembursitu • JUMLAH LITER AIR • 15.000 Liter",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 41,
@@ -5241,12 +5568,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93386,
-    "lng": 106.92148,
+    "lat": -6.9326,
+    "lng": 106.92407,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Senin 23 oktober 2023 (pukul 12.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Senin 23 oktober 2023 (pukul 12.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 40,
@@ -5257,12 +5585,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92406,
-    "lng": 106.90866,
+    "lat": -6.93304,
+    "lng": 106.92317,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Sabtu 22 oktober 2023 (pukul 08.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Sabtu 22 oktober 2023 (pukul 08.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 39,
@@ -5273,12 +5602,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92243,
-    "lng": 106.91115,
+    "lat": -6.9334,
+    "lng": 106.92393,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Sabtu 21 oktober 2023 (pukul 08.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Gelanggang Olahraga Surya kencana Sukabumi • NAMA KEGIATAN • Pendampingan tim medis Liga Futsal Sukabumi • WAKTU • Sabtu 21 oktober 2023 (pukul 08.00 s.d 17.00 WIB) • GIAT PMI • Standby ambulans",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 37,
@@ -5289,12 +5619,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92768,
-    "lng": 106.90846,
+    "lat": -6.93426,
+    "lng": 106.92476,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Bumi perkemahan situ gunung • NAMA KEGIATAN • Pendampingan tim medis pada kegiatan PTO SMKN 2 Kota sukabumi • WAKTU • 18 oktober 2023 sd 19 oktober 2023 pukul.(17:00 sd 10:00) • GIAT PMI • Standby ambulans"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Bumi perkemahan situ gunung • NAMA KEGIATAN • Pendampingan tim medis pada kegiatan PTO SMKN 2 Kota sukabumi • WAKTU • 18 oktober 2023 sd 19 oktober 2023 pukul.(17:00 sd 10:00) • GIAT PMI • Standby ambulans",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 38,
@@ -5305,12 +5636,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93062,
-    "lng": 106.91427,
+    "lat": -6.93506,
+    "lng": 106.92415,
     "liters": 5000,
     "kk": 70,
     "jiwa": 469,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Jl. Dwikora RT 4 dan 5 RW 3 • JUMLAH LITER AIR • 5.000 Liter • JUMLAH PERJALANAN • 1 Trip • PENERIMA MANFAAT • Total : 70 KK • Total : 469 jiwa • WAKTU • Kamis , 19 Oktober 2023 • GIAT PMI"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Jl. Dwikora RT 4 dan 5 RW 3 • JUMLAH LITER AIR • 5.000 Liter • JUMLAH PERJALANAN • 1 Trip • PENERIMA MANFAAT • Total : 70 KK • Total : 469 jiwa • WAKTU • Kamis , 19 Oktober 2023 • GIAT PMI",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 36,
@@ -5321,12 +5653,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "PENJEMPUTAN",
-    "lat": -6.91831,
-    "lng": 106.94043,
+    "lat": -6.91471,
+    "lng": 106.93946,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl Cisarua batas samping kecamatan Sukabumi • PEMOHON/PENELEPON • Ahmad Januar (karyawan udd PMI kota Sukabumi) • TEMPAT RUJUKAN • RS Syamsudin SH • NAMA"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Jl Cisarua batas samping kecamatan Sukabumi • PEMOHON/PENELEPON • Ahmad Januar (karyawan udd PMI kota Sukabumi) • TEMPAT RUJUKAN • RS Syamsudin SH • NAMA",
+    "kelurahan": "Cisarua"
   },
   {
     "id": 35,
@@ -5337,12 +5670,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92989,
-    "lng": 106.90744,
+    "lat": -6.93282,
+    "lng": 106.9245,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Lapang Manunggal Kodim 0607 / Kota Sukabumi • NAMA KEGIATAN • APEL GELAR PASUKAN OPERASI MANTAPBRATHA LODAYA PEMILU 2023 - 2024 • WAKTU • Selasa, 17 Oktober 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Lapang Manunggal Kodim 0607 / Kota Sukabumi • NAMA KEGIATAN • APEL GELAR PASUKAN OPERASI MANTAPBRATHA LODAYA PEMILU 2023 - 2024 • WAKTU • Selasa, 17 Oktober 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 33,
@@ -5353,12 +5687,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92912,
-    "lng": 106.91841,
+    "lat": -6.93094,
+    "lng": 106.92348,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • MICROSOFT TEAMS • NAMA KEGIATAN • BIMTEK DREF OPERASI KEKERINGAN SECARA HYBRID (DARING) • WAKTU • Rabu / 11 Oktober 2023 • Sesi II (13.00 - 16.00) • Materi comunity engagement and acountability (CEA) Dinar Mochamad"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • MICROSOFT TEAMS • NAMA KEGIATAN • BIMTEK DREF OPERASI KEKERINGAN SECARA HYBRID (DARING) • WAKTU • Rabu / 11 Oktober 2023 • Sesi II (13.00 - 16.00) • Materi comunity engagement and acountability (CEA) Dinar Mochamad",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 34,
@@ -5369,12 +5704,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93404,
-    "lng": 106.91601,
+    "lat": -6.93501,
+    "lng": 106.92322,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Terminal Type A Kota Sukabumi • NAMA KEGIATAN • Pelatihan dasar sewaktu pertolongan pertama bagi anggota / personil terminal type a KH Ahmad Sanusi kota Sukabumi kementerian perhubungan wilayah IX Jawa Barat"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Terminal Type A Kota Sukabumi • NAMA KEGIATAN • Pelatihan dasar sewaktu pertolongan pertama bagi anggota / personil terminal type a KH Ahmad Sanusi kota Sukabumi kementerian perhubungan wilayah IX Jawa Barat",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 32,
@@ -5385,12 +5721,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92219,
-    "lng": 106.9165,
+    "lat": -6.93493,
+    "lng": 106.92395,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • MICROSOFT TEAMS • NAMA KEGIATAN • BIMTEK DREF OPERASI KEKERINGAN SECARA HYBRID (DARING) • WAKTU • Selasa / 10 Oktober 2023 • Sesi I (09.00 - 12.00) MHPSS \"mental health psikososial support service (Dinar Mochamad)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • MICROSOFT TEAMS • NAMA KEGIATAN • BIMTEK DREF OPERASI KEKERINGAN SECARA HYBRID (DARING) • WAKTU • Selasa / 10 Oktober 2023 • Sesi I (09.00 - 12.00) MHPSS \"mental health psikososial support service (Dinar Mochamad)",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 31,
@@ -5401,12 +5738,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92958,
-    "lng": 106.9124,
+    "lat": -6.93068,
+    "lng": 106.92326,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • MICROSOFT TEAMS • NAMA KEGIATAN • BIMTEK DREF OPERASI KEKERINGAN SECARA HYBRID (DARING) • WAKTU • Senin - Jumat / 9 - 13 Oktober 2023 • Sesi I (09.00 - 12.00) materi PMER dan pengolahan data (Dinar Mochamad)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • MICROSOFT TEAMS • NAMA KEGIATAN • BIMTEK DREF OPERASI KEKERINGAN SECARA HYBRID (DARING) • WAKTU • Senin - Jumat / 9 - 13 Oktober 2023 • Sesi I (09.00 - 12.00) materi PMER dan pengolahan data (Dinar Mochamad)",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 30,
@@ -5417,12 +5755,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Baros",
     "location": "Baros Kencana RT 01 RW 14 Kelurahan Baros Kecamatan Baros",
-    "lat": -6.96033,
-    "lng": 106.93393,
+    "lat": -6.95944,
+    "lng": 106.94678,
     "liters": 10000,
     "kk": 170,
     "jiwa": 665,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Baros Kencana RT 01 RW 14 Kelurahan Baros Kecamatan Baros • Kp. Legok Caringin RW 18 Kelurahan Baros Kecamatan Baros • Jl. Sukamaju RW 09 Kelurahan Baros Kecamatan Baros • JUMLAH LITER AIR • 10.000 Liter"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Baros Kencana RT 01 RW 14 Kelurahan Baros Kecamatan Baros • Kp. Legok Caringin RW 18 Kelurahan Baros Kecamatan Baros • Jl. Sukamaju RW 09 Kelurahan Baros Kecamatan Baros • JUMLAH LITER AIR • 10.000 Liter",
+    "kelurahan": "Baros"
   },
   {
     "id": 29,
@@ -5433,12 +5772,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "Kp. Cikundul Girang RT 03 RW 07 Kelurahan Cikundul Kecamatan Lembursitu, Kota Sukabumi",
-    "lat": -6.96509,
-    "lng": 106.9155,
+    "lat": -6.96256,
+    "lng": 106.88437,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Lahan • LOKASI • Kp. Cikundul Girang RT 03 RW 07 Kelurahan Cikundul Kecamatan Lembursitu, Kota Sukabumi • WAKTU • Selasa, 26 September 2023"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Lahan • LOKASI • Kp. Cikundul Girang RT 03 RW 07 Kelurahan Cikundul Kecamatan Lembursitu, Kota Sukabumi • WAKTU • Selasa, 26 September 2023",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 28,
@@ -5449,12 +5789,13 @@ window.PMI_DATA = [
     "category": "Fogging & Lingkungan",
     "kecamatan": "Warudoyong",
     "location": "Kampus Universitas Muhammadiyah Sukabumi",
-    "lat": -6.92152,
-    "lng": 106.91612,
+    "lat": -6.92668,
+    "lng": 106.91631,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT : pelayanan fogging • LOKASI • Kampus Universitas Muhammadiyah Sukabumi • WAKTU • Sabtu / 23 September 2023 • TIBA DI LOKASI : 10.30 WIB • WAKTU GIAT • 1. 10.45 - 11.45 WIB • GIAT PMI • pelayanan fogging"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT : pelayanan fogging • LOKASI • Kampus Universitas Muhammadiyah Sukabumi • WAKTU • Sabtu / 23 September 2023 • TIBA DI LOKASI : 10.30 WIB • WAKTU GIAT • 1. 10.45 - 11.45 WIB • GIAT PMI • pelayanan fogging",
+    "kelurahan": "Benteng"
   },
   {
     "id": 27,
@@ -5465,12 +5806,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.95938,
-    "lng": 106.89855,
+    "lat": -6.96724,
+    "lng": 106.88403,
     "liters": 10000,
     "kk": 175,
     "jiwa": 897,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Jl. Proklamasi RT 01-04 RW 09 Kelurahan Cikundul Kec. Lembursitu • JUMLAH LITER AIR • 10.000 Liter • JUMLAH PERJALANAN • 2 Trip • PENERIMA MANFAAT • /+ 50 KK (RT 03) • /+ 35 KK (RT 01)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Jl. Proklamasi RT 01-04 RW 09 Kelurahan Cikundul Kec. Lembursitu • JUMLAH LITER AIR • 10.000 Liter • JUMLAH PERJALANAN • 2 Trip • PENERIMA MANFAAT • /+ 50 KK (RT 03) • /+ 35 KK (RT 01)",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 26,
@@ -5479,14 +5821,15 @@ window.PMI_DATA = [
     "month": "2023-09",
     "title": "Kp. Rawabungur, Kp. Limusnunggal RW 06 dan Kp. Cipanengah RW 03 Kelurahan Sindangsari Kecamatan Lembursitu",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Lembursitu",
+    "kecamatan": "Cibeureum",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.95626,
-    "lng": 106.9083,
+    "lat": -6.94861,
+    "lng": 106.94117,
     "liters": 5000,
     "kk": 65,
     "jiwa": 263,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Rawabungur, Kp. Limusnunggal RW 06 dan Kp. Cipanengah RW 03 Kelurahan Sindangsari Kecamatan Lembursitu • PENERIMA MANFAAT : 5.000 L • /+ 45 KK (RW 06) • /+ 20 KK (RW 03) • Total : 65 KK"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Rawabungur, Kp. Limusnunggal RW 06 dan Kp. Cipanengah RW 03 Kelurahan Sindangsari Kecamatan Lembursitu • PENERIMA MANFAAT : 5.000 L • /+ 45 KK (RW 06) • /+ 20 KK (RW 03) • Total : 65 KK",
+    "kelurahan": "Limusnunggal"
   },
   {
     "id": 25,
@@ -5497,12 +5840,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.96239,
-    "lng": 106.90541,
+    "lat": -6.9508,
+    "lng": 106.91596,
     "liters": 5000,
     "kk": 125,
     "jiwa": 622,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Lemburpasir RW 05 dan Kp. Rawabungur RW 06 Kelurahan Sindangsari Kecamatan Lembursitu • PENERIMA MANFAAT : 5.000 L • /+ 25 KK Kp. Lemburpasir • /+ 100 KK Kp. Rawabungur • Total : 125 KK"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Lemburpasir RW 05 dan Kp. Rawabungur RW 06 Kelurahan Sindangsari Kecamatan Lembursitu • PENERIMA MANFAAT : 5.000 L • /+ 25 KK Kp. Lemburpasir • /+ 100 KK Kp. Rawabungur • Total : 125 KK",
+    "kelurahan": "Sindangsari"
   },
   {
     "id": 24,
@@ -5513,12 +5857,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92202,
-    "lng": 106.92138,
+    "lat": -6.93303,
+    "lng": 106.92232,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Stadion Suryakencana Kota Sukabumi • NAMA KEGIATAN • Konser Musik Metal Terbesar Di Sukabumi • \"SUKABUMI EUNDEUR\" • WAKTU • Minggu , 17 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Stadion Suryakencana Kota Sukabumi • NAMA KEGIATAN • Konser Musik Metal Terbesar Di Sukabumi • \"SUKABUMI EUNDEUR\" • WAKTU • Minggu , 17 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 23,
@@ -5529,12 +5874,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "PENJEMPUTAN",
-    "lat": -6.924,
-    "lng": 106.90973,
+    "lat": -6.93285,
+    "lng": 106.92332,
     "liters": 0,
     "kk": 0,
     "jiwa": 1,
-    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Kp benteng Brunei RW 09 Kel benteng kec warudoyong • PEMOHON/PENELEPON • Siti Syafira (sibat kec warudoyong) • TEMPAT RUJUKAN • RS Kartika Kasih • NAMA • Ny Esa Riawidiarti"
+    "summary": "POSKO PMI KOTA SUKABUMI • GIAT CREW AMBULANCE • LOKASI PENJEMPUTAN • Kp benteng Brunei RW 09 Kel benteng kec warudoyong • PEMOHON/PENELEPON • Siti Syafira (sibat kec warudoyong) • TEMPAT RUJUKAN • RS Kartika Kasih • NAMA • Ny Esa Riawidiarti",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 22,
@@ -5545,12 +5891,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93082,
-    "lng": 106.91196,
+    "lat": -6.93246,
+    "lng": 106.92381,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • Shalat Istisqa Tingkat Kota Sukabumi • WAKTU • Jumat , 14 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama • Siaga Mobil Tanki untuk Wudhu Para Jamaah Shala"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Lapang Merdeka Kota Sukabumi • NAMA KEGIATAN • Shalat Istisqa Tingkat Kota Sukabumi • WAKTU • Jumat , 14 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama • Siaga Mobil Tanki untuk Wudhu Para Jamaah Shala",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 19,
@@ -5561,12 +5908,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92824,
-    "lng": 106.90773,
+    "lat": -6.93073,
+    "lng": 106.92341,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Universitas Nusa Putra • NAMA KEGIATAN • Team Medis MABIM Nusa Putra • WAKTU • Rabu , 13 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama • 1. Dinar Mochamad/ Driver"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Universitas Nusa Putra • NAMA KEGIATAN • Team Medis MABIM Nusa Putra • WAKTU • Rabu , 13 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama • 1. Dinar Mochamad/ Driver",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 20,
@@ -5577,12 +5925,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Cibeureum",
     "location": "Wilayah Kec. Cibeureum, Kota Sukabumi",
-    "lat": -6.94312,
-    "lng": 106.96302,
+    "lat": -6.9525,
+    "lng": 106.95044,
     "liters": 5000,
     "kk": 123,
     "jiwa": 404,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Perum Sindangpalay RT 01 RW 05, Perum Villa Dream Valley RT 02 RW 06 dan Kp. Cibuntu RT 02 RW 01 Kelurahan Sindangpalay Kec. Cibereum • PENERIMA MANFAAT : 5.000 L • 30 kk RT 01 RW 05 (Perum Sindangpalay)"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Perum Sindangpalay RT 01 RW 05, Perum Villa Dream Valley RT 02 RW 06 dan Kp. Cibuntu RT 02 RW 01 Kelurahan Sindangpalay Kec. Cibereum • PENERIMA MANFAAT : 5.000 L • 30 kk RT 01 RW 05 (Perum Sindangpalay)",
+    "kelurahan": "Sindangpalay"
   },
   {
     "id": 21,
@@ -5593,12 +5942,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Lembursitu",
     "location": "Jl. Kibitay, Kp. Leuwi helang, Rt04/07, kel. Situmekar, Kec. Lembursitu, Kota Sukabumi, Ja",
-    "lat": -6.95393,
-    "lng": 106.90876,
+    "lat": -6.96531,
+    "lng": 106.88555,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Lahan Kebun Bambu • LOKASI • Jl. Kibitay, Kp. Leuwi helang, Rt04/07, kel. Situmekar, Kec. Lembursitu, Kota Sukabumi, Jawa Barat 43169 • WAKTU"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Lahan Kebun Bambu • LOKASI • Jl. Kibitay, Kp. Leuwi helang, Rt04/07, kel. Situmekar, Kec. Lembursitu, Kota Sukabumi, Jawa Barat 43169 • WAKTU",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 16,
@@ -5609,12 +5959,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.93217,
-    "lng": 106.91913,
+    "lat": -6.93126,
+    "lng": 106.92297,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Universitas Nusa Putra • NAMA KEGIATAN • Team Medis MABIM Nusa Putra • WAKTU • Selasa, 12 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama • 1. Rifan/ Driver • 2 Nur Iman"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Universitas Nusa Putra • NAMA KEGIATAN • Team Medis MABIM Nusa Putra • WAKTU • Selasa, 12 September 2023 • GIAT PMI • Siaga ambulance • Siaga team pertolongan pertama • 1. Rifan/ Driver • 2 Nur Iman",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 17,
@@ -5625,12 +5976,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92274,
-    "lng": 106.91039,
+    "lat": -6.93049,
+    "lng": 106.92344,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Ruper Badan Perencanaan Pembangunan Daerah Kota Sukabumi • NAMA KEGIATAN • Rapat evaluasi siaga kekeringan dan air bersih kota Sukabumi • WAKTU • Selasa, 12 September 2023 • GIAT PMI • mengikuti rapat evaluasi siaga kekeringan"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Ruper Badan Perencanaan Pembangunan Daerah Kota Sukabumi • NAMA KEGIATAN • Rapat evaluasi siaga kekeringan dan air bersih kota Sukabumi • WAKTU • Selasa, 12 September 2023 • GIAT PMI • mengikuti rapat evaluasi siaga kekeringan",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 18,
@@ -5641,12 +5993,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Gunungpuyuh",
     "location": "Jl Merbabu RT 003 RW 010 Kel Karang Tengah kecamatan gunung puyuh kota Sukabumi",
-    "lat": -6.91803,
-    "lng": 106.90894,
+    "lat": -6.90467,
+    "lng": 106.91218,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran lahan rumpun bambu • LOKASI • Jl Merbabu RT 003 RW 010 Kel Karang Tengah kecamatan gunung puyuh kota Sukabumi • WAKTU • Selasa 12 September 2023"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran lahan rumpun bambu • LOKASI • Jl Merbabu RT 003 RW 010 Kel Karang Tengah kecamatan gunung puyuh kota Sukabumi • WAKTU • Selasa 12 September 2023",
+    "kelurahan": "Karang Tengah"
   },
   {
     "id": 15,
@@ -5657,12 +6010,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Cikole",
     "location": "Jl Ciaul pasir RT 004 RW 009 Kel Subang jaya kecamatan Cikole kota Sukabumi",
-    "lat": -6.91014,
-    "lng": 106.93037,
+    "lat": -6.91408,
+    "lng": 106.93634,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Gedung Pusat Penampungan Pusat Terlantar (Pusat Orang Terlantar) • LOKASI • Jl Ciaul pasir RT 004 RW 009 Kel Subang jaya kecamatan Cikole kota Sukabumi"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran Gedung Pusat Penampungan Pusat Terlantar (Pusat Orang Terlantar) • LOKASI • Jl Ciaul pasir RT 004 RW 009 Kel Subang jaya kecamatan Cikole kota Sukabumi",
+    "kelurahan": "Cikole"
   },
   {
     "id": 13,
@@ -5673,12 +6027,13 @@ window.PMI_DATA = [
     "category": "Fogging & Lingkungan",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92307,
-    "lng": 106.90973,
+    "lat": -6.9316,
+    "lng": 106.92296,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Danau batu karut • NAMA KEGIATAN • Aksi bersih Danau Batur karut bekerjasama dengan komunitas donor Indonesia • WAKTU • Minggu / 10 September 2023 • GIAT PMI • membantu pembersihan menggunakan perahu"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Danau batu karut • NAMA KEGIATAN • Aksi bersih Danau Batur karut bekerjasama dengan komunitas donor Indonesia • WAKTU • Minggu / 10 September 2023 • GIAT PMI • membantu pembersihan menggunakan perahu",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 14,
@@ -5689,12 +6044,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Warudoyong",
     "location": "Jl Pajagalan depan triqool Cars wash Kel nyomplong kec warudoyong",
-    "lat": -6.9279,
-    "lng": 106.9116,
+    "lat": -6.93195,
+    "lng": 106.92391,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon laka lantas • PENELEPON • Hamami / Karyawan dinas perhubungan • LOKASI • Jl Pajagalan depan triqool Cars wash Kel nyomplong kec warudoyong • HARI/TANGGAL"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon laka lantas • PENELEPON • Hamami / Karyawan dinas perhubungan • LOKASI • Jl Pajagalan depan triqool Cars wash Kel nyomplong kec warudoyong • HARI/TANGGAL",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 12,
@@ -5705,12 +6061,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Baros",
     "location": "Wilayah Kec. Baros, Kota Sukabumi",
-    "lat": -6.95357,
-    "lng": 106.93362,
+    "lat": -6.95391,
+    "lng": 106.92142,
     "liters": 5000,
     "kk": 140,
     "jiwa": 360,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Wilayah RT 01, 02 RW 08 Kp. Cibodas Kel. Sudajaya Hilir Kec. Baros Kota Sukabumi • PENERIMA MANFAAT : 5000 L • 140 kk • 360 Jiwa • WAKTU • Jum'at, 08 September 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Wilayah RT 01, 02 RW 08 Kp. Cibodas Kel. Sudajaya Hilir Kec. Baros Kota Sukabumi • PENERIMA MANFAAT : 5000 L • 140 kk • 360 Jiwa • WAKTU • Jum'at, 08 September 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L",
+    "kelurahan": "Sudajaya Hilir"
   },
   {
     "id": 11,
@@ -5721,12 +6078,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92594,
-    "lng": 106.91417,
+    "lat": -6.93441,
+    "lng": 106.92356,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • Nama coffe • NAMA KEGIATAN • Pemanasan Infosmi x Nama Festival • WAKTU • Jumat / 9 September 2023 • GIAT PMI • Standby Ambulance • Siaga Pertolongan Pertama • MOBILISASI Ambulance PERSONIL : 4 orang"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • Nama coffe • NAMA KEGIATAN • Pemanasan Infosmi x Nama Festival • WAKTU • Jumat / 9 September 2023 • GIAT PMI • Standby Ambulance • Siaga Pertolongan Pertama • MOBILISASI Ambulance PERSONIL : 4 orang",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 10,
@@ -5737,12 +6095,13 @@ window.PMI_DATA = [
     "category": "Kebencanaan & ERU",
     "kecamatan": "Gunungpuyuh",
     "location": "Jl kabandungan RT 4 RW 8 (pinggir perumahan royal kabandungan) Kel karamat kec gunung puyu",
-    "lat": -6.90709,
-    "lng": 106.91705,
+    "lat": -6.91549,
+    "lng": 106.91649,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran lahan • LOKASI • Jl kabandungan RT 4 RW 8 (pinggir perumahan royal kabandungan) Kel karamat kec gunung puyuh • WAKTU • Rabu 6 September 2023"
+    "summary": "POSKO PMI KOTA SUKABUMI • Sub Emergency Respon Unit • GIAT • Respon kejadian kebakaran lahan • LOKASI • Jl kabandungan RT 4 RW 8 (pinggir perumahan royal kabandungan) Kel karamat kec gunung puyuh • WAKTU • Rabu 6 September 2023",
+    "kelurahan": "Gunung Puyuh"
   },
   {
     "id": 8,
@@ -5753,12 +6112,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.96387,
-    "lng": 106.90336,
+    "lat": -6.96398,
+    "lng": 106.9048,
     "liters": 5000,
     "kk": 110,
     "jiwa": 550,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Cipanengah hilir RT 01,02,03,04 RW 04 Kel Situmekar Kec Lembursitu • PENERIMA MANFAAT : 5.000 Liter • 110 kk • 550 Jiwa • WAKTU • Senin , 4 September 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Cipanengah hilir RT 01,02,03,04 RW 04 Kel Situmekar Kec Lembursitu • PENERIMA MANFAAT : 5.000 Liter • 110 kk • 550 Jiwa • WAKTU • Senin , 4 September 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L",
+    "kelurahan": "Cipanengah"
   },
   {
     "id": 9,
@@ -5769,12 +6129,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.95206,
-    "lng": 106.90359,
+    "lat": -6.96308,
+    "lng": 106.90644,
     "liters": 5000,
     "kk": 110,
     "jiwa": 550,
-    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Cipanengah hilir RT 01,02,03,04 RW 04 Kel Situmekar Kec Lembursitu • PENERIMA MANFAAT : 5.000 Liter • 110 kk • 550 Jiwa • WAKTU • Senin , 4 September 2023 • GIAT PMI"
+    "summary": "Bismillah • PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Cipanengah hilir RT 01,02,03,04 RW 04 Kel Situmekar Kec Lembursitu • PENERIMA MANFAAT : 5.000 Liter • 110 kk • 550 Jiwa • WAKTU • Senin , 4 September 2023 • GIAT PMI",
+    "kelurahan": "Cipanengah"
   },
   {
     "id": 7,
@@ -5785,12 +6146,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.92566,
-    "lng": 106.91569,
+    "lat": -6.93533,
+    "lng": 106.92367,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI • GOR Merdeka • NAMA KEGIATAN • Kejuaraan paku bumi open (SOBO3) • WAKTU • Sabtu/ 02 September 2023 (pukul 07.30 WIB) • GIAT PMI • Standby Ambulance • Siaga Pertolongan Pertama • MOBILISASI Ambulance PERSONIL : 4 orang"
+    "summary": "PMI KOTA SUKABUMI • LOKASI • GOR Merdeka • NAMA KEGIATAN • Kejuaraan paku bumi open (SOBO3) • WAKTU • Sabtu/ 02 September 2023 (pukul 07.30 WIB) • GIAT PMI • Standby Ambulance • Siaga Pertolongan Pertama • MOBILISASI Ambulance PERSONIL : 4 orang",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 6,
@@ -5801,12 +6163,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Lembursitu",
     "location": "Wilayah Kec. Lembursitu, Kota Sukabumi",
-    "lat": -6.95965,
-    "lng": 106.91085,
+    "lat": -6.96795,
+    "lng": 106.88653,
     "liters": 5000,
     "kk": 71,
     "jiwa": 226,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Cibodas RT 02 RW 01 Kel. Cikundul Kec. Lembursitu • PENERIMA MANFAAT : 5.000 Liter • 71 kk • 226 Jiwa • WAKTU • Jumat, 1 September 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Cibodas RT 02 RW 01 Kel. Cikundul Kec. Lembursitu • PENERIMA MANFAAT : 5.000 Liter • 71 kk • 226 Jiwa • WAKTU • Jumat, 1 September 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L",
+    "kelurahan": "Lembursitu"
   },
   {
     "id": 5,
@@ -5817,12 +6180,13 @@ window.PMI_DATA = [
     "category": "Distribusi Air Bersih",
     "kecamatan": "Citamiang",
     "location": "Wilayah Kec. Citamiang, Kota Sukabumi",
-    "lat": -6.93484,
-    "lng": 106.92576,
+    "lat": -6.93331,
+    "lng": 106.93751,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Ruang rapat BPBD kota Sukabumi jl letda T Asmita , Kel nanggeleng kec Citamiang • NAMA KEGIATAN • Rapat Koordinasi Teknis Siaga Bencana kekeringan tingkat kota Sukabumi • WAKTU • Kamis , 31 Agustus 2023"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Ruang rapat BPBD kota Sukabumi jl letda T Asmita , Kel nanggeleng kec Citamiang • NAMA KEGIATAN • Rapat Koordinasi Teknis Siaga Bencana kekeringan tingkat kota Sukabumi • WAKTU • Kamis , 31 Agustus 2023",
+    "kelurahan": "Nanggeleng"
   },
   {
     "id": 4,
@@ -5833,12 +6197,13 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Warudoyong",
     "location": "Wilayah Kec. Warudoyong, Kota Sukabumi",
-    "lat": -6.9301,
-    "lng": 106.90666,
+    "lat": -6.93246,
+    "lng": 106.92425,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl. Cikiray, RW03, Kel. Kebonjati, Kec. Cikole Kota Sukabumi • NAMA KEGIATAN • Pendampingan tim medis pada kegiatan Bazar UMKM Cikiray Merdeka • WAKTU • Minggu/ 27 Agustus 2023 (pukul 08.00 s.d"
+    "summary": "PMI KOTA SUKABUMI • LOKASI GIAT • Jl. Cikiray, RW03, Kel. Kebonjati, Kec. Cikole Kota Sukabumi • NAMA KEGIATAN • Pendampingan tim medis pada kegiatan Bazar UMKM Cikiray Merdeka • WAKTU • Minggu/ 27 Agustus 2023 (pukul 08.00 s.d",
+    "kelurahan": "Warudoyong"
   },
   {
     "id": 2,
@@ -5847,14 +6212,15 @@ window.PMI_DATA = [
     "month": "2023-08",
     "title": "Kp. Babakan Bandung RT 0 RW 01 Kel. Subang Jaya Kec. Cikole",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Cikole",
+    "kecamatan": "Cibeureum",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.9205,
-    "lng": 106.94086,
+    "lat": -6.93425,
+    "lng": 106.95631,
     "liters": 5000,
     "kk": 58,
     "jiwa": 290,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Babakan Bandung RT 0 RW 01 Kel. Subang Jaya Kec. Cikole • PENERIMA MANFAAT : 5000 L • 58 kk • 290 Jiwa • WAKTU • Jum'at, 25 Agustus 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Babakan Bandung RT 0 RW 01 Kel. Subang Jaya Kec. Cikole • PENERIMA MANFAAT : 5000 L • 58 kk • 290 Jiwa • WAKTU • Jum'at, 25 Agustus 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L",
+    "kelurahan": "Babakan"
   },
   {
     "id": 3,
@@ -5863,14 +6229,15 @@ window.PMI_DATA = [
     "month": "2023-08",
     "title": "Kp. Babakan Bandung RT 07 RW 01 Kel. Subang Jaya Kec. Cikole",
     "category": "Distribusi Air Bersih",
-    "kecamatan": "Cikole",
+    "kecamatan": "Cibeureum",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.90928,
-    "lng": 106.93264,
+    "lat": -6.93457,
+    "lng": 106.95633,
     "liters": 5000,
     "kk": 62,
     "jiwa": 310,
-    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Babakan Bandung RT 07 RW 01 Kel. Subang Jaya Kec. Cikole • PENERIMA MANFAAT : 5000 L • 62 kk • 310 Jiwa • WAKTU • Jum'at, 25 Agustus 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L"
+    "summary": "PMI KOTA SUKABUMI • LOKASI DISTRIBUSI • Kp. Babakan Bandung RT 07 RW 01 Kel. Subang Jaya Kec. Cikole • PENERIMA MANFAAT : 5000 L • 62 kk • 310 Jiwa • WAKTU • Jum'at, 25 Agustus 2023 • GIAT PMI • Pendustribusian Air Bersih 5000 L",
+    "kelurahan": "Babakan"
   },
   {
     "id": 1,
@@ -5881,11 +6248,12 @@ window.PMI_DATA = [
     "category": "Ambulans & Siaga Medis",
     "kecamatan": "Cikole",
     "location": "Wilayah Kec. Cikole, Kota Sukabumi",
-    "lat": -6.92087,
-    "lng": 106.93135,
+    "lat": -6.91351,
+    "lng": 106.93744,
     "liters": 0,
     "kk": 0,
     "jiwa": 0,
-    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Upacara Peringatan HUT RI KE-78 Tingkat Kota Sukabumi • LOKASI KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU • Kamis, 17 Agustus 2023 • GIAT PMI • 1. Menjadi Peserta Upacara • 2. Menurunkan Tim Pertolongan Pertama & Ambula"
+    "summary": "PMI KOTA SUKABUMI • NAMA KEGIATAN • Upacara Peringatan HUT RI KE-78 Tingkat Kota Sukabumi • LOKASI KEGIATAN • Lapang Merdeka Kota Sukabumi • WAKTU • Kamis, 17 Agustus 2023 • GIAT PMI • 1. Menjadi Peserta Upacara • 2. Menurunkan Tim Pertolongan Pertama & Ambula",
+    "kelurahan": "Cikole"
   }
 ];

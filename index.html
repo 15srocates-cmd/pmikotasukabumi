@@ -30,16 +30,6 @@
           <option value="2023">Tahun 2023</option>
         </select>
 
-        <select id="filterCategory" class="filter-select" aria-label="Filter Kategori">
-          <option value="all">Semua Layanan</option>
-          <option value="Kebencanaan & ERU">Kebencanaan & ERU</option>
-          <option value="Distribusi Air Bersih">Distribusi Air Bersih</option>
-          <option value="Ambulans & Siaga Medis">Ambulans & Siaga Medis</option>
-          <option value="Fogging & Lingkungan">Fogging & Lingkungan</option>
-          <option value="Sosial & Kemanusiaan">Sosial & Kemanusiaan</option>
-          <option value="Relawan & Edukasi">Relawan & Edukasi</option>
-        </select>
-
         <select id="filterKecamatan" class="filter-select" aria-label="Filter Kecamatan">
           <option value="all">Semua Wilayah</option>
           <option value="Cikole">Kec. Cikole</option>
@@ -115,13 +105,66 @@
           </div>
         </div>
         <div id="map"></div>
-        <div class="map-legend">
-          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-bencana)"></i>Kebencanaan & ERU</span>
-          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-air)"></i>Air Bersih</span>
-          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-medis)"></i>Ambulans & Siaga Medis</span>
-          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-fogging)"></i>Fogging & Lingkungan</span>
-          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-sosial)"></i>Sosial & Kemanusiaan</span>
-          <span class="legend-item"><i class="legend-dot" style="background: var(--cat-relawan)"></i>Relawan & Edukasi</span>
+
+        <!-- Checkbox Filter Layanan di Bawah Peta -->
+        <div class="map-controls-box">
+          <div class="map-controls-header">
+            <span class="map-controls-title">Filter Layanan (centang yang ingin ditampilkan):</span>
+            <div class="map-controls-actions">
+              <button type="button" id="btnCheckAll" class="btn-mini">Pilih Semua</button>
+              <button type="button" id="btnUncheckAll" class="btn-mini">Kosongkan</button>
+            </div>
+          </div>
+          <div class="service-checkboxes" id="serviceCheckboxes">
+            <label class="service-check">
+              <input type="checkbox" value="Kebencanaan & ERU" checked />
+              <i class="legend-dot" style="background: var(--cat-bencana)"></i>
+              <span>Kebencanaan & ERU</span>
+              <em class="check-count" data-count-for="Kebencanaan & ERU">0</em>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" value="Distribusi Air Bersih" checked />
+              <i class="legend-dot" style="background: var(--cat-air)"></i>
+              <span>Distribusi Air Bersih</span>
+              <em class="check-count" data-count-for="Distribusi Air Bersih">0</em>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" value="Ambulans & Siaga Medis" checked />
+              <i class="legend-dot" style="background: var(--cat-medis)"></i>
+              <span>Ambulans & Siaga Medis</span>
+              <em class="check-count" data-count-for="Ambulans & Siaga Medis">0</em>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" value="Fogging & Lingkungan" checked />
+              <i class="legend-dot" style="background: var(--cat-fogging)"></i>
+              <span>Fogging & Lingkungan</span>
+              <em class="check-count" data-count-for="Fogging & Lingkungan">0</em>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" value="Sosial & Kemanusiaan" checked />
+              <i class="legend-dot" style="background: var(--cat-sosial)"></i>
+              <span>Sosial & Kemanusiaan</span>
+              <em class="check-count" data-count-for="Sosial & Kemanusiaan">0</em>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" value="Relawan & Edukasi" checked />
+              <i class="legend-dot" style="background: var(--cat-relawan)"></i>
+              <span>Relawan & Edukasi</span>
+              <em class="check-count" data-count-for="Relawan & Edukasi">0</em>
+            </label>
+          </div>
+
+          <!-- Indikator Warna Peta Berdasarkan Jumlah Layanan -->
+          <div class="choropleth-legend">
+            <span class="choropleth-label">Indikator Warna Kelurahan (Jumlah Layanan):</span>
+            <div class="choropleth-steps">
+              <span class="ch-step"><i style="background:#e2e8f0"></i>0</span>
+              <span class="ch-step"><i style="background:#fef08a"></i>1–3</span>
+              <span class="ch-step"><i style="background:#fdba74"></i>4–9</span>
+              <span class="ch-step"><i style="background:#f97316"></i>10–24</span>
+              <span class="ch-step"><i style="background:#b91c1c"></i>25+</span>
+            </div>
+          </div>
         </div>
       </div>
 
