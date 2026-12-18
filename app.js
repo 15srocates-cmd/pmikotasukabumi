@@ -28,12 +28,66 @@
   const elFeedStatus = document.getElementById("feedStatus");
   const elLoadMore = document.getElementById("btnLoadMore");
 
+  const KEC_COLORS = {
+    Cikole: "#ef4444",
+    Citamiang: "#f59e0b",
+    Gunungpuyuh: "#8b5cf6",
+    Lembursitu: "#0ea5e9",
+    Baros: "#10b981",
+    Cibeureum: "#14b8a6",
+    Warudoyong: "#ec4899",
+  };
+
   // Google Maps state
   let map = null;
   let infoWindow = null;
   let markers = [];
   const markerById = new Map();
   let latestItems = [];
+  let showBoundaries = true;
+  const elToggleKel = document.getElementById("toggleKelurahan");
+  const elHoverKel = document.getElementById("hoverKelBadge");
+
+  function normalizeKec(name) {
+    return String(name || "").toLowerCase().replace(/\s+/g, "");
+  }
+
+  function applyBoundaryStyle() {
+    if (!map) return;
+    const selectedKec = state.kecamatan !== "all" ? normalizeKec(state.kecamatan) : null;
+
+    map.data.setStyle((feature) => {
+      if (!showBoundaries) {
+        return { visible: false };
+      }
+      const kecRaw = feature.getProperty("kecamatan") || "";
+      const kecNorm = normalizeKec(kecRaw);
+      const baseColor = KEC_COLORS[kecRaw] || KEC_COLORS[Object.keys(KEC_COLORS).find((k) => normalizeKec(k) === kecNorm)] || "#475569";
+
+      if (selectedKec) {
+        const isMatch = kecNorm === selectedKec;
+        return {
+          visible: true,
+          fillColor: isMatch ? "#c8102e" : baseColor,
+          fillOpacity: isMatch ? 0.24 : 0.04,
+          strokeColor: isMatch ? "#c8102e" : "#64748b",
+          strokeWeight: isMatch ? 2.2 : 1,
+          strokeOpacity: isMatch ? 0.95 : 0.35,
+          zIndex: isMatch ? 2 : 1,
+        };
+      }
+
+      return {
+        visible: true,
+        fillColor: baseColor,
+        fillOpacity: 0.13,
+        strokeColor: "#334155",
+        strokeWeight: 1.3,
+        strokeOpacity: 0.72,
+        zIndex: 1,
+      };
+    });
+  }
 
   window.gm_authFailure = function () {
     const mapEl = document.getElementById("map");
@@ -53,8 +107,67 @@
       fullscreenControl: true,
     });
     infoWindow = new google.maps.InfoWindow();
+
+    // Load 33 Kelurahan boundaries of Kota Sukabumi
+    if (window.PMI_KELURAHAN) {
+      map.data.addGeoJson(window.PMI_KELURAHAN);
+      applyBoundaryStyle();
+
+      map.data.addListener("mouseover", (event) => {
+        map.data.overrideStyle(event.feature, {
+          fillOpacity: 0.32,
+          strokeColor: "#c8102e",
+          strokeWeight: 2.5,
+          strokeOpacity: 1,
+        });
+        if (elHoverKel) {
+          const kel = event.feature.getProperty("kelurahan") || "";
+          const kec = event.feature.getProperty("kecamatan") || "";
+          elHoverKel.textContent = `Kel. ${kel} • Kec. ${kec}`;
+          elHoverKel.style.display = "inline-block";
+        }
+      });
+
+      map.data.addListener("mouseout", (event) => {
+        map.data.revertStyle(event.feature);
+        if (elHoverKel) elHoverKel.style.display = "none";
+      });
+
+      map.data.addListener("click", (event) => {
+        const kel = event.feature.getProperty("kelurahan") || "";
+        const kec = event.feature.getProperty("kecamatan") || "";
+        const kecNorm = normalizeKec(kec);
+        const kelLower = kel.toLowerCase();
+        const kecCount = latestItems.filter((x) => normalizeKec(x.kecamatan) === kecNorm).length;
+        const kelCount = latestItems.filter(
+          (x) => (x.location || "").toLowerCase().includes(kelLower) || (x.summary || "").toLowerCase().includes(kelLower)
+        ).length;
+
+        infoWindow.setContent(`
+          <div style="font-family: Inter, sans-serif; min-width: 190px; padding: 2px;">
+            <div style="font-size:11px; font-weight:700; color:#c8102e; text-transform:uppercase; letter-spacing:0.04em;">Batas Administrasi</div>
+            <div style="font-size:14px; font-weight:800; color:#0f172a; margin:2px 0;">Kel. ${escapeHtml(kel)}</div>
+            <div style="font-size:12px; color:#475569; margin-bottom:6px;">Kecamatan ${escapeHtml(kec)}, Kota Sukabumi</div>
+            <div style="font-size:11.5px; color:#334155; background:#f8fafc; border:1px solid #e2e8f0; border-radius:6px; padding:5px 8px;">
+              Aksi di Kec. ${escapeHtml(kec)}: <strong>${fmtNum(kecCount)}</strong><br/>
+              Tercatat menyebut Kel. ${escapeHtml(kel)}: <strong>${fmtNum(kelCount)}</strong>
+            </div>
+          </div>
+        `);
+        infoWindow.setPosition(event.latLng);
+        infoWindow.open(map);
+      });
+    }
+
     renderMap(latestItems);
   };
+
+  if (elToggleKel) {
+    elToggleKel.addEventListener("change", () => {
+      showBoundaries = elToggleKel.checked;
+      applyBoundaryStyle();
+    });
+  }
 
   // Charts
   let trendChart = null;
@@ -340,6 +453,7 @@
   function updateAll() {
     const items = getFilteredData();
     renderKPIs(items);
+    applyBoundaryStyle();
     renderMap(items);
     renderCharts(items);
     renderFeed(items);

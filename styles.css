@@ -270,6 +270,26 @@ body {
   display: inline-block;
 }
 
+.toggle-boundary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle-boundary input {
+  accent-color: var(--pmi-red);
+  cursor: pointer;
+}
+
 /* Charts Column */
 .charts-stack {
   display: flex;

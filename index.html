@@ -105,7 +105,14 @@
             <h2 class="card-title">Peta Sebaran Aksi Kemanusiaan Kota Sukabumi</h2>
             <p class="card-subtitle">Klik titik lokasi untuk melihat detail laporan kegiatan</p>
           </div>
-          <span class="metric-pill" id="mapCountBadge">0 titik tampil</span>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <label class="toggle-boundary" for="toggleKelurahan">
+              <input type="checkbox" id="toggleKelurahan" checked />
+              <span>Batas Kelurahan (33)</span>
+            </label>
+            <span class="metric-pill" id="hoverKelBadge" style="display:none; background:#fee2e2; color:#991b1b;"></span>
+            <span class="metric-pill" id="mapCountBadge">0 titik tampil</span>
+          </div>
         </div>
         <div id="map"></div>
         <div class="map-legend">
@@ -198,6 +205,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
   <script src="data.js"></script>
+  <script src="kelurahan.js"></script>
   <script src="app.js"></script>
   <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAX51Dr3Tg6Pn2AjkJNMZ1FZI4iIozFx4Q&callback=initGoogleMap" async defer></script>
 </body>
